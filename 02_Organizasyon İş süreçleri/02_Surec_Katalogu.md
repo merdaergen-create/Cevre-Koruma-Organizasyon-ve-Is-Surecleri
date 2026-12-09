@@ -174,3 +174,34 @@ Bu katalog, depodaki süreç şemalarını ve talimatları önerilen organizasyo
 | ÇED belgesi Ek-1 / Ek-2 süreçleri – 30.1.4.2 / 30.1.4.3 | P06 |
 | İlaçlama ve Dezenfeksiyon İşlemleri – 30.1.5 | P16 |
 | Eğitim materyallerinin hazırlanması – 30.2.2.3 | P19 |
+
+
+## E. Denetim sonrası eklenen ve netleştirilen süreçler
+
+### P22. Belediye tesisleri için çevre yönetimi, izin ve uygunluk takibi
+**Süreç sahibi:** Çevre Yönetimi ve Uyum Şube Müdürlüğü – Çevre Yönetimi ve İzinler Birimi.  
+**Başlangıç:** Belediyenin sahip olduğu/işlettiği yeni tesis veya faaliyet, izin/lisans yenileme tarihi, mevzuat değişikliği, ölçüm sonucu ya da uygunsuzluk.  
+**Akış:** Tesis-faaliyet envanteri ve izin koşulları oluşturulur → izin, lisans, beyan, ölçüm ve yenileme takvimi tesis sahibi birimle eşleştirilir → teknik başvuru ekleri hazırlanır → yetkili Çevre İl Müdürlüğü/Bakanlık sistemine başvuru ve ek bilgi takibi yapılır → izin koşulları işletme talimatı ve sözleşmelere aktarılır → ölçüm/beyan/atık kayıtları izlenir → sapma için düzeltici iş açılır ve kapanış kanıtı doğrulanır.  
+**Ortaklar:** Tesis sahibi şubeler, İmar/Fen/Etüt-Proje, yüklenici, akredite laboratuvar, Çevre İl Müdürlüğü ve Bakanlık.  
+**Çıktı:** Tesis bazlı çevre izin/uyum envanteri, takvim, başvuru/izleme ve düzeltici faaliyet kayıtları.  
+**Yetki sınırı:** Belediye dosyayı hazırlar ve koşulları uygular; izin/lisans kararını mevzuatla yetkili idare verir.
+
+### P23. Mahalli Çevre Kurulu gündem, karar ve uygulama takibi
+**Süreç sahibi:** Çevre Yönetimi ve Uyum Şube Müdürlüğü; sekretarya ve temsilci rolü Valilik/İl Müdürlüğünün güncel düzenlemesine göre doğrulanır.  
+**Başlangıç:** Mahalli Çevre Kurulu gündem çağrısı, Daireyi ilgilendiren konu/karar taslağı veya belediyeye yükümlülük getiren kurul kararı.  
+**Akış:** Konu sahibi teknik birim gündem ihtiyacını ve dayanaklarını hazırlar → görev/yetki, hukuki dayanak ve etkilenen paydaşlar incelenir → belediye görüşü konsolide edilir → resmi yazıyla sekretaryaya iletilir ve toplantı/tutanak takibi yapılır → kurul kararındaki belediye yükümlülüğü, sorumlu birim ve terminlere ayrılır → iş emri ve uygulama kanıtı alınır → sonuç yetkili kuruma bildirilip karar dosyası kapatılır.  
+**Ortaklar:** Valilik, Çevre Şehircilik ve İklim Değişikliği İl Müdürlüğü, ilgili Bakanlık birimleri, diğer il kurumları, ilçe belediyeleri ve Büyükşehir daireleri.  
+**Çıktı:** Gündem/görüş dosyası, toplantı ve karar kaydı, sorumlu-termin çizelgesi ve uygulama kapanışı.  
+**Yetki sınırı:** Kurul kararı, sekretarya ve belediye adına temsil yetkisi yürürlükteki mevzuat/yetkilendirmeye göre doğrulanır; belediye yalnızca kendisine düşen kararları uygular.
+
+## Süreç denetimi sonucunda ayrıntılandırılan adımlar
+
+Adım bazında sorumlular [Süreç Adımları ve Sorumluluk Matrisi](06_Surec_Adim_Sorumluluk_Matrisi.md) içinde atanmıştır. Özellikle:
+- **P12:** arıtma çamuru analizinin uygunluk kontrolü, uygun değilse ret; sözleşme; aktarma istasyonu ve araç giriş kontrolü; atık türüne göre sanayi/evsel/organik ayrımı; makbuz/tahakkuk; brüt-dara-net tartım ve komposta yönlendirme.
+- **P14:** kompostta günlük sıcaklık, haftalık aktarma, eleme ile 30 mm ve 20 mm tane boyutu kararları; biyogazda yüklenici üretim/şebeke adımı, aylık ölçüm, tahakkuk ve Mali Hizmetlere bildirim.
+- **P15:** üretici talebi ve sözleşme, toplama planı, üreticinin atığı taşıma koşuluna getirmesi, lisanslı araç/tesis, sterilizasyon uygunluk kontrolü ve kalıntının P12'ye devri.
+- **P16:** belediye tesis listesinin temini, aylık program, daire taleplerinin plana alınması, uygulama kaydı ve olağanüstü değişiklikler.
+- **P18:** Büyükşehir yol/güzergâh sorumluluğu doğrulaması, saha inceleme, plan uygunluk döngüsü, PERAŞ/yüklenici uygulaması, yeterlilik kontrolü, tekrar iş, hakediş inceleme ve ödeme dosyasının Mali Hizmetlere gönderimi.
+- **P06:** belediye kurum görüşü ile yetkili idarenin ÇED kararı birbirinden ayrılmıştır.
+
+Bu belge operasyon tasarımıdır. Yasal süre, imza/harcama yetkisi, güncel yetki devri, kullanılan form kodu ve resmi kurul sekretaryası uygulamaya geçmeden kurumun yürürlükteki mevzuat ve yetki belgeleriyle doğrulanmalıdır.
