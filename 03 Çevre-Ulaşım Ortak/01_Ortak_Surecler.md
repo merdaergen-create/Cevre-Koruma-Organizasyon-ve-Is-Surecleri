@@ -88,3 +88,16 @@ Ana kayıt numarası; işin teknik sahibi; katkı veren daire; lokasyon/koordina
 - Ulaşım, Çevrenin temizlik, hafriyat, atık kabul veya çevre tesis kararını üstlenmez. Çevre de Ulaşımın trafik planı, yol izni veya UKOME karar yetkisini üstlenmez.
 - İzin, kurul kararı, yaptırım, ihale, kabul ve ödeme yalnızca ilgili mevzuat ve güncel imza/yetki düzenine göre yapılır.
 - Bu metin süreç eşleştirme taslağıdır; resmileştirme öncesi ilgili süreç sahipleri ve yetkili makamlarca gözden geçirilmelidir.
+
+
+## Ortak form ve kayıt eşlemesi
+
+| Ortak süreç | Kullanılacak ortak form | Ulaşımın mevcut kontrollü formu/bağlantısı |
+|---|---|---|
+| ÇU-01 Talep, olay ve resmi yazı | CKK.FR.001 Başvuru ve İş Havale Formu | ID-04 kayıt/EBYS adımı; kurumun mevcut EBYS kayıt ve başvuru formu korunur |
+| ÇU-02 Trafiği etkileyen planlı çevre saha işi | CKK.FR.002 Trafik Etki ve Ortak Saha Koordinasyon Kontrolü | Gerektiğinde D37.FR.099 veya D37.FR.101 başvuru; güncel sürüm Ulaşım biriminden alınır |
+| ÇU-03 Trafik kazası sonrası döküntü/kirlilik | CKK.FR.003 Trafik Olayı ve Döküntü/Kirlilik Müdahale Formu | TP-06/TKM kendi olay kaydı ve trafik normale dönüş kanıtını ayrıca tutar |
+| ÇU-04 Satın alma, sözleşme, teknik kontrol ve kabul | CKK.FR.016 ihtiyaç/teknik kabul; CKK.FR.010 hakediş kontrolü | Ulaşım ID-01/ID-02 kendi idari, sözleşme ve mali kayıtlarını sürdürür |
+| ÇU-05 Bütçe, performans ve faaliyet raporu | CKK.FR.015 Yıllık Plan ve Aylık Performans İzleme | Ulaşım ID-03 göstergeleri ve kaynak verisi kendi veri sahibi tarafından teyit edilir |
+
+CKK formları ortak koordinasyon ve Çevre iş adımını kaydeder. Ulaşımın resmi başvuru/izin, TKM, UKOME, teknik kabul ve ödeme kayıtlarının yerine geçmez. Kullanımda iki daire aynı ana iş numarasını referans gösterir; her daire kendi adımının kanıtını kendi kayıt sisteminde saklar.
