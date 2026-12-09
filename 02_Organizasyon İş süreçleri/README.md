@@ -69,3 +69,8 @@ Süreç seti P01–P23 olarak güncellenmiştir. Her adımın sorumlu şube/biri
 - [Birim sahipli görsel süreç akışları](05_Surec_Akis_Diyagramlari.md): P12, P14, P15, P16, P18, P22 ve P23'ün operasyonel karar yolları birim adıyla gösterilir.
 
 **Okuma sırası:** 02 katalog (sürecin amacı ve kapsamı) → 06 matris (her adımın sahibi ve kaydı) → 05 görseller (karar ve geri dönüş yolları) → 03 kurum arayüzleri (ortakların görev/karar sınırı) → 04 KPI/uygulama (ölçme ve devreye alma).
+
+
+## Süreç formları
+
+P01–P23 süreç adımlarına bağlı doldurulabilir form taslakları [04 Formlar](../04%20Formlar/README.md) klasöründedir. Form kataloğu her formu süreç kodu, kullanım adımı, sorumlu birim ve kayıt çıktısıyla eşleştirir. Taslak kodları resmi doküman numarası değildir; yayımlamadan önce mevcut D30.FR kayıtları ve doküman kontrol sistemiyle mükerrerlik kontrolü yapılmalıdır.
