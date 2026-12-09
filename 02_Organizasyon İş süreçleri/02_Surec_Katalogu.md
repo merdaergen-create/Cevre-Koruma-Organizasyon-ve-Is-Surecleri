@@ -2,6 +2,8 @@
 
 Bu katalog, depodaki süreç şemalarını ve talimatları önerilen organizasyon sahipliğiyle birleştirir. Her sürecin tek bir birincil sahibi vardır. Ortak kurumların katkısı, ilgili süreç kartında ve ortak iş akışları dosyasında tanımlanır.
 
+**Görsel akışlar:** [Süreç Akış Diyagramları](05_Surec_Akis_Diyagramlari.md) dosyasında P01–P21 süreçleri görsel olarak gösterilmiştir.
+
 ## A. Yönetim ve destek süreçleri
 
 ### P01. Yıllık iş programı, hedef ve kaynak planlama
