@@ -58,3 +58,13 @@ flowchart LR
 7. Onaylanan süreç sürümünü yayımla; her mevzuat veya teşkilat değişikliğinde etki analiziyle güncelle.
 
 **Önemli:** Bu dosyalar operasyon tasarımıdır. Şube kurulması, yetki devri, imza/harcama yetkisi ve mevzuat değişikliği ayrı resmî onay süreçleri gerektirir.
+
+
+## Denetim sonrası sürüm ve sorumluluk matrisi
+
+Süreç seti P01–P23 olarak güncellenmiştir. Her adımın sorumlu şube/birim, katkı veren iç/dış paydaş, üretilmesi gereken kayıt ve karar kapısı [Süreç Adımları ve Sorumluluk Matrisi](06_Surec_Adim_Sorumluluk_Matrisi.md) dosyasındadır. P22 belediye tesislerinin çevre yönetimi/izin uyumunu; P23 Mahalli Çevre Kurulu gündem ve karar uygulama takibini kapsar.
+
+- [Süreç adımları ve sorumluluk matrisi](06_Surec_Adim_Sorumluluk_Matrisi.md): P01–P23 için adım bazında görev, paydaş, kayıt ve karar sınırı.
+- [Birim sahipli görsel süreç akışları](05_Surec_Akis_Diyagramlari.md): P12, P14, P15, P16, P18, P22 ve P23'ün operasyonel karar yolları birim adıyla gösterilir.
+
+**Okuma sırası:** 02 katalog (sürecin amacı ve kapsamı) → 06 matris (her adımın sahibi ve kaydı) → 05 görseller (karar ve geri dönüş yolları) → 03 kurum arayüzleri (ortakların görev/karar sınırı) → 04 KPI/uygulama (ölçme ve devreye alma).
