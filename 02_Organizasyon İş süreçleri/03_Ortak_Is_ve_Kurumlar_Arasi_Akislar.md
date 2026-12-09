@@ -98,3 +98,8 @@ Her ortak faaliyette tek bir Büyükşehir süreç sahibi bulunur. Adımın fiil
 - Sonuç, başvuru sahibine/ilgili kuruma geri bildirim ve kapanış tarihi
 
 Hayvan sağlığı ve klinik faaliyetler Veteriner İşleri Dairesi görev alanında kalır. Sıfır atık ve iklim politikası ilgili dairenin sorumluluğundadır. Çevre Koruma ve Kontrol; kendi atık tesisi/bertaraf, hafriyat, cadde temizliği, izin-uyum ve vektör işlerini yürütür. Gürültü ve benzeri denetimler, güncel yetki devri ve yerel düzenleme yazılı olarak doğrulanmadan bu daireye atanmaz.
+
+
+## Ulaşım Dairesi ile ayrıntılı süreç ve pozisyon eşleştirmesi
+
+Cadde temizliği, hafriyat, trafik etkili saha çalışması, olay müdahalesi, ortak idari işler ve raporlama için süreç adımları ve pozisyon eşleştirmesi [03 Çevre-Ulaşım Ortak klasöründe](../03%20%C3%87evre-Ula%C5%9F%C4%B1m%20Ortak/README.md) yer alır. Ulaşımın yol/trafik yetkisi ile Çevrenin temizlik, atık ve hafriyat sorumluluğu ayrı süreç sahiplerinde korunur.
