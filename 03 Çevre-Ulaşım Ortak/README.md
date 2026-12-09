@@ -32,3 +32,14 @@ Bu klasör, mevcut Çevre süreç envanterindeki görevleri Ulaşım Dairesi iş
 - [Daire geneli ortak pozisyon ilkeleri](https://github.com/merdaergen-create/Ulasim_Dairesi_Is_Analizi/blob/main/09_yalin_pozisyonlari/09_ortak_pozisyonlar_ve_kadro_ilkeleri.md)
 
 **Yetki ve uygulama notu:** Trafik planı/yol izni Ulaşımın ilgili teknik sürecinde; temizlik, hafriyat, atık yönetimi ve çevre saha uygulaması Çevrenin ilgili sürecinde yürütülür. UKOME/kurul, resmi izin, imza, satın alma, teknik kabul ve ödeme yetkileri mevcut mevzuat ve imza düzenine tabidir.
+
+
+## Ortak süreçlerde kullanılacak formlar
+
+- [Trafik etkisi ve ortak saha koordinasyon kontrolü — CKK.FR.002](../04%20Formlar/CKK.FR.002_Trafik_Etki_ve_Ortak_Saha_Koordinasyonu.md): P17/P18 işinin yol, şerit, yaya veya toplu taşıma etkisini tarar; trafik etkisi varsa Ulaşım teknik incelemesine bağlar.
+- [Trafik olayı ve döküntü/kirlilik müdahalesi — CKK.FR.003](../04%20Formlar/CKK.FR.003_Trafik_Olayi_Dokuntu_Mudahale.md): Çevrenin temizlik/atık adımı ile Ulaşım TKM trafik yönetimi adımını aynı olay numarası altında izler.
+- [Başvuru ve iş havale — CKK.FR.001](../04%20Formlar/CKK.FR.001_Basvuru_ve_Is_Havale_Formu.md): Çevre P03 ve Ulaşım ID-04 arasında tek ana kayıt ve karşılıklı iş adımlarını ilişkilendirir.
+- [Teknik gerçekleşme ve hakediş — CKK.FR.010](../04%20Formlar/CKK.FR.010_Teknik_Gerceklesme_ve_Hakedis.md) ile [satın alma/teknik kabul — CKK.FR.016](../04%20Formlar/CKK.FR.016_Satin_Alma_Ihtiyac_ve_Teknik_Kabul.md): ÇU-04 işlerinde teknik kabulü idari/mali dosya ve ödeme yetkisinden ayırır.
+- [Yıllık plan ve performans izleme — CKK.FR.015](../04%20Formlar/CKK.FR.015_Yillik_Plan_Aylik_Performans.md): Çevre P01/P21 ile Ulaşım ID-03 verilerinin kaynağını ve teyidini izler.
+
+**Ulaşım formlarıyla birlikte kullanım:** D37.FR.099 ve D37.FR.101 yol daraltma başvuru formları aynen Ulaşım Dairesinin güncel kontrollü kopyasından alınır, gerekiyorsa CKK.FR.002'ye eklenir. Bu klasör D37 başvuru formlarını kopyalamaz veya revize etmez. Her daire kendi yetki ve kayıt sistemindeki adımı yürütür.
