@@ -37,6 +37,7 @@ flowchart LR
 - [Süreç Kataloğu](02_Surec_Katalogu.md): Daire görevlerinin tamamı için süreç sahibi, tetikleyici, ana adımlar, ortak kurumlar ve kapanış çıktısı.
 - [Birimler ve kurumlar arası ortak iş akışları](03_Ortak_Is_ve_Kurumlar_Arasi_Akislar.md): Şubeler, diğer daireler, il müdürlükleri, Bakanlıklar ve diğer paydaşlarla çalışmanın arayüzleri.
 - [Süreç kontrolü, göstergeler ve uygulama sırası](04_Surec_Kontrol_KPI_ve_Uygulama.md): Süreç formları, kontrol kapıları, performans göstergeleri, gecikme yönetimi ve uygulanabilir geçiş planı.
+- [Çevre-Ulaşım ortak işleri](../03%20%C3%87evre-Ula%C5%9F%C4%B1m%20Ortak/README.md): Ulaşım süreç kodları ve pozisyonlarıyla ayrıntılı eşleştirme.
 
 ## Neden bu şekilde tasarlandı?
 
