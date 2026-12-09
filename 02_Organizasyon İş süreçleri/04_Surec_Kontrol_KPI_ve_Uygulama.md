@@ -108,3 +108,36 @@ Süreçlere ortak olarak aşağıdaki kayıtlar bağlanmalıdır. Formların ayr
 - Cadde/Bulvar Güzergâh, Vardiya ve Saha Kontrol Formu
 
 Mevcut depoda bulunan D30.FR ve talimat kayıtları kontrol edilmeden aynı amaçlı yeni form açılmamalıdır. Önce mevcut kayıt korunur, eksik alan varsa kontrollü revizyon yapılır.
+
+
+## 7. P01–P23 gösterge sahipleri ve denetim kapsamı
+
+Aşağıdaki göstergelerde **veri sahibi** ilgili teknik birimdir; SMÇVB veri tanımı, doğrulama ve raporlamayı koordine eder. Hedef değerler, ilk ölçüm dönemi tamamlanıp başlangıç verisi doğrulanmadan sabitlenmemelidir.
+
+| Süreç | Veri sahibi | Ek gösterge / kontrol |
+|---|---|---|
+| P01 | SMÇVB + İMİŞ | Hedef/kaynak gerçekleşme oranı; zamanında sapma aksiyonu |
+| P02 | SMÇVB | Mevzuat değişikliğinin etkilenen dokümana aktarılma süresi; güncel yetki belgesi kapsaması |
+| P03 | SMÇVB | Yasal sürede yanıt; yanlış yönlendirme; kapanış kanıtı tamlığı |
+| P04 | Talep sahibi şube + İMİŞ | Şartname/kabul dosyası tamlığı; tekrar iş ve sözleşme performansı |
+| P05 | İMİŞ + İnsan Kaynakları | Eğitim materyalinin teknik onayı; katılım ve yeterlilik tamlığı |
+| P06 | ÇED Birimi | Süresinde kurum görüşü; iç görüşlerin kapanış oranı; karar/yükümlülük aktarımı |
+| P07 | ÇİYD | Yetki dayanağı kayıtlı denetim; delil/numune zinciri tamlığı; düzeltici faaliyet kapanışı |
+| P08 | APK | Veri tamlığı; karakterizasyon dönemi ve kapasite tahmini doğruluğu |
+| P09 | AİL | Yer/proje/izin/kabul kapılarının tamamlanma oranı |
+| P10 | AİL | Giriş-çıkış/hedef tesis tonaj eşleşmesi; duruş ve ret kayıtları |
+| P11 | BTİ + ÇYİ | Tesis izleme ve izin koşulu kayıtlarının zamanında kapanması |
+| P12 | BTİ | Analiz/kabul/ret gerekçesi tamlığı; tartım ve tür bazlı bertaraf mutabakatı |
+| P13 | BTİ | Öncelikli alanların ıslahı; kapanış ve izleme kanıtı |
+| P14 | GKB + BTİ | Kompost sıcaklık/eleme çizelgesi; biyogaz aylık ölçüm-tahakkuk mutabakatı |
+| P15 | TAH | Üretici-sözleşme-toplama-tesis kayıt zinciri; uygun sterilizasyon sonucu |
+| P16 | VM | Aylık plan gerçekleşmesi; ürün/uygulayıcı/form kayıt tamlığı; etkinlik değerlendirmesi |
+| P17 | HİBS + Saha Denetimi + GDS | HYBS izin-taşıma-teslim eşleşmesi; kaçak döküm kapanış süresi |
+| P18 | SPT + AMSK + İMİŞ | Programlı güzergâhın gerçekleşmesi; yeterlilik/tekrar iş; hakediş dosyası tamlığı |
+| P19 | ÇYİ + içerik sahibi birim | Katılım, materyal sürüm kontrolü ve geri bildirim değerlendirmesi |
+| P20 | Olay sahibi şube | İlk müdahale süresi; bildirim tamlığı; güvenli hizmete dönüş ve kök neden kapanışı |
+| P21 | SMÇVB | Veri kaynağı doğruluğu; zamanında gösterge/aksiyon raporu |
+| P22 | ÇYİ + tesis sahibi birim | Tesis izin envanteri/takvimi kapsamı; süre dolmadan yenileme; izin koşulu uygunsuzluk kapanışı |
+| P23 | ÇYİ + karar sahibi teknik birim | Kurul kararlarının sorumlu/terminle dağıtımı; belediye yükümlülüğü zamanında kapanışı |
+
+Adım bazında sorumlu, katkı veren kurum, kayıt ve karar kapısı için [Süreç Adımları ve Sorumluluk Matrisi](06_Surec_Adim_Sorumluluk_Matrisi.md) esas alınır. Yeni kurulan P22 ve P23 de aylık yönetim izlemesine dahil edilir.
