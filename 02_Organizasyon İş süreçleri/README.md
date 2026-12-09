@@ -32,6 +32,8 @@ flowchart LR
 
 ## Klasör içeriği
 
+- [Görsel süreç akış diyagramları](05_Surec_Akis_Diyagramlari.md): P01–P21 süreçlerini ana akış ve kurumlar arası karar noktalarıyla görselleştirir.
+
 - [Süreç Kataloğu](02_Surec_Katalogu.md): Daire görevlerinin tamamı için süreç sahibi, tetikleyici, ana adımlar, ortak kurumlar ve kapanış çıktısı.
 - [Birimler ve kurumlar arası ortak iş akışları](03_Ortak_Is_ve_Kurumlar_Arasi_Akislar.md): Şubeler, diğer daireler, il müdürlükleri, Bakanlıklar ve diğer paydaşlarla çalışmanın arayüzleri.
 - [Süreç kontrolü, göstergeler ve uygulama sırası](04_Surec_Kontrol_KPI_ve_Uygulama.md): Süreç formları, kontrol kapıları, performans göstergeleri, gecikme yönetimi ve uygulanabilir geçiş planı.
