@@ -34,3 +34,16 @@ Ulaşım Dairesinin **D37.FR.099 Yol Daraltma Müracaat Dilekçesi** ve **D37.FR
 2. Konum ve zaman kaydını; gerekiyorsa koordinat, yol/varlık referansı ve fotoğraf numarasıyla birlikte tutun.
 3. Birden fazla daire katılıyorsa ana kayıt numarasını ve her dairenin kendi iş adımı/kanıtını gösterin. Bir dairenin kaydı diğer dairenin onayını yerine geçirmez.
 4. Yetkili makam, süre, saklama süresi, resmi form kodu ve imza sırası yürürlükteki mevzuat/yetki belgesiyle teyit edilmelidir.
+
+
+## İlave süreç kayıtları
+
+| Kod / form | Süreç ve kullanım adımı | Sorumlu birim |
+|---|---|---|
+| [CKK.FR.017 Mevzuat, Yetki ve Doküman Değişikliği](CKK.FR.017_Mevzuat_Yetki_Dokuman_Degisikligi.md) | P02 / Mevzuat ve yetki değişikliği, etki analizi, revizyon ve duyuru | SMÇVB + etkilenen birim |
+| [CKK.FR.018 ÇED/PTD/ÇBD Görüş Konsolidasyonu](CKK.FR.018_CED_Kurum_Gorusu_Konsolidasyon.md) | P06 / Dosya tamlık, iç görüş, konsolidasyon, imza ve nihai karar takibi | ÇED ve Kurum Görüşleri Birimi |
+| [CKK.FR.019 Atık Karakterizasyonu ve Kapasite](CKK.FR.019_Atik_Karakterizasyon_Ornekleme_Kapasite.md) | P08 / Veri toplama, numune zinciri, analiz ve kapasite hesabı | Atık Planlama ve Karakterizasyon Birimi |
+| [CKK.FR.020 Atık Tesisi Proje ve Devreye Alma](CKK.FR.020_Tesis_Proje_Devreye_Alma_Kontrol.md) | P09/P11 / Yer seçimi, proje/izin, yapım, kabul ve işletmeye devir | Aktarma İstasyonları ve Lojistik / Bertaraf Tesisleri İşletme |
+| [CKK.FR.021 Tesis Günlük İşletme ve Çevre Kontrolü](CKK.FR.021_Tesis_Gunluk_Isletme_Cevre_Kontrol.md) | P10/P11/P12 / Günlük işletme, güvenlik, çevresel kontrol ve arıza takibi | Aktarma İstasyonları ve Lojistik / Bertaraf Tesisleri İşletme |
+| [CKK.FR.022 Kompost Parti İşletme Kaydı](CKK.FR.022_Kompost_Parti_Isletme_Kaydi.md) | P14 / Günlük sıcaklık, aktarma, eleme, tane boyutu ve ürün/kalıntı kapanışı | Geri Kazanım, Kompost ve Biyogaz Birimi |
+| [CKK.FR.023 Biyogaz Ölçüm ve Tahakkuk](CKK.FR.023_Biyogaz_Aylik_Olculum_Tahakkuk.md) | P14 / Aylık üretim, şebeke ölçümü, tahakkuk ve mali mutabakat | Sözleşme sahibi teknik birim + Mali Hizmetler |
