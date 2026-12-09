@@ -70,3 +70,31 @@ Bu dosyada “ortak çalışma”, birden fazla birimin katkı vermesi anlamına
 - İlçe belediyesi veya yüklenici kendi görev alanındaki işlemlerin kayıt ve doğruluğundan sorumludur.
 
 Bu ayrım, belediye adına verilmiş görüşün başka idarenin izni/kararı gibi sunulmasını ve dış kurum bekleyen işlerin görünmez şekilde gecikmesini önler.
+
+
+## Adım sahipliği ve kurumlar arası karar sınırları
+
+Her ortak faaliyette tek bir Büyükşehir süreç sahibi bulunur. Adımın fiili sahibi ve beklenen çıktı [Süreç Adımları ve Sorumluluk Matrisi](06_Surec_Adim_Sorumluluk_Matrisi.md) içinde P01–P23 kodlarıyla tanımlanmıştır. Aşağıdaki eşleştirme işin başka kuruma devredilmiş gibi görünmesini engeller:
+
+| Arayüz | Büyükşehir içi işlem sahibi | Dış/ortak tarafın rolü | Karar/çıktı sınırı |
+|---|---|---|---|
+| ÇED ve proje görüşleri | ÇED ve Kurum Görüşleri Birimi | Bakanlık/Valilik/Çevre İl Müdürlüğü dosya ve toplantı sürecini yürütür; proje sahibi teknik veriyi sağlar; diğer daireler kendi uzman görüşünü verir | Belediye görüşünü hazırlar; ÇED kararı yetkili idareye aittir |
+| Çevre izin ve uyum (P22) | Çevre Yönetimi ve İzinler Birimi ve tesis sahibi şube | İl Müdürlüğü/Bakanlık izin sistemini ve yetkili incelemeyi yürütür; laboratuvar ölçüm yapar | Tesis koşullarını belediye uygular; izin/lisans kararını yetkili idare verir |
+| Mahalli Çevre Kurulu (P23) | Çevre Yönetimi ve Uyum Şube Müdürlüğü | Valilik/İl Müdürlüğü sekretaryası ve kurul üyeleri güncel düzenlemeye göre çalışır | Belediye kendi görüşünü, temsilini ve karar yükümlülüklerini takip eder |
+| Tıbbi atık | Tıbbi Atık Hizmetleri Birimi | Üretici doğru ayırma ve teslimi; lisanslı yüklenici toplama/taşıma/işlemeyi yapar; İl Sağlık ve Çevre İl Müdürlüğü kendi denetim/yetkisini yürütür | Belediye hizmet zinciri, kayıt ve sözleşme kontrolünden sorumlu; sağlık hizmeti sunmaz |
+| Vektör/biyosidal saha uygulaması | Vektörle Mücadele ve Biyosidal Uygulama Birimi | İl Sağlık Müdürlüğü teknik/izin-yeterlilik arayüzü; Veteriner İşleri hayvan sağlığı/klinik görevleri; tesis sahibi alan erişimi | Vektör uygulaması çevre dairesinde, veteriner sağlık hizmetleri Veteriner İşleri Dairesinde |
+| İlçe atık ve aktarma/bertaraf | Atık Planlama, Aktarma ve Bertaraf birimleri | İlçe belediyesi kaynağında toplama ve sevk; taşıyıcı; tesis işletmecisi | Protokol ve mevzuat sınırında tartım, kabul ve tesis hizmeti; sorumluluklar kayıtta ayrılır |
+| Hafriyat izin/kaçak döküm | Hafriyat İzin ve Bilgi Sistemi; Saha Denetimi; Geri Kazanım ve Depolama Sahaları | İlçe, Zabıta/kolluk, taşıyıcı ve yetkili çevre idaresi | HYBS izni ve saha kanıtı belediyece; yetkili idari yaptırım ilgili mevzuat makamınca |
+| Cadde/bulvar ve etkinlik temizliği | Saha Programlama; Araç-Makine ve Saha Kontrol | PERAŞ/yüklenici hizmet verir; etkinlik sahibi daire ve Ulaşım erişim/plan koordinasyonu yapar | Büyükşehir sorumluluk alanı ve saha gerçekleşmesi doğrulanır; teknik hakediş incelenir, ödeme dosyası Mali Hizmetlere iletilir |
+| Bütçe, satın alma ve hakediş | Talep sahibi teknik şube + İdari ve Mali İşler Şefliği | Destek/Satın Alma, Mali Hizmetler, Hukuk ve komisyonlar yetkili idari/mali kontrolü yapar | Teknik gerçekleşme talep sahibi şubede; mali/ihale yetkisi ilgili yetkili birimdedir |
+
+### Kurumlar arası her iş için zorunlu kayıt alanları
+- Gönderilen yazı/iş emri, muhatap, EBYS numarası ve gönderim tarihi
+- İstenen katkı türü: görüş, veri, izin, karar, saha desteği veya hizmet
+- Yasal/kurumsal yanıt süresi ve bekleme başlangıç-bitiş tarihi
+- İçeride hazırlayan birim, teknik kontrol eden şube ve imza makamı
+- Gelen yanıtın süreçte doğurduğu görev, sorumlu, termin ve kanıt
+- Yanıt gelmediğinde hatırlatma/escalation ve yetkili makama bildirim kaydı
+- Sonuç, başvuru sahibine/ilgili kuruma geri bildirim ve kapanış tarihi
+
+Hayvan sağlığı ve klinik faaliyetler Veteriner İşleri Dairesi görev alanında kalır. Sıfır atık ve iklim politikası ilgili dairenin sorumluluğundadır. Çevre Koruma ve Kontrol; kendi atık tesisi/bertaraf, hafriyat, cadde temizliği, izin-uyum ve vektör işlerini yürütür. Gürültü ve benzeri denetimler, güncel yetki devri ve yerel düzenleme yazılı olarak doğrulanmadan bu daireye atanmaz.
