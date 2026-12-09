@@ -174,3 +174,120 @@ flowchart TB
 - Süreç kartındaki ayrıntılı adımlar, belgeler ve ortaklar esas alınır; diyagram kısa görsel özettir.
 - Uygulamaya geçerken diyagramın her kutusu için işlem sahibi, form/sistem kaydı, karar/onay makamı, süre ve istisna yolu yazılmalıdır.
 - Dış kurumun görüş/izin/karar adımı bekleniyorsa bekleme başlangıç ve bitiş tarihi ayrıca kaydedilmelidir.
+
+
+## 12. Diyagram kutularının birim sahipliği
+
+Aşağıdaki akışlar depo süreç görsellerinde bulunan karar adımlarını korur; her kutuda sorumlu birim yazılıdır. Adımların kayıt, ortak ve onay ayrıntısı için [sorumluluk matrisi](06_Surec_Adim_Sorumluluk_Matrisi.md) esas alınır.
+
+### P12 — Tehlikeli olmayan katı atık kabul ve bertaraf
+
+```mermaid
+flowchart TB
+    A["Talep ve analiz: Bertaraf Tesisleri İşletme"] --> B{"Analiz/kabul uygun mu? BTİ"}
+    B -->|"Hayır"| C["Ret gerekçesi ve bildirim: BTİ"]
+    B -->|"Evet"| D["Sözleşme/kabul koşulu: BTİ + İdari-Mali"]
+    D --> E{"Aktarma gerekiyor mu? AİL"}
+    E -->|"Evet"| F["En yakın istasyonda kontrol ve transfer: AİL"]
+    E -->|"Hayır"| G["Araç tesise giriş kontrolü: BTİ"]
+    F --> G
+    G --> H{"Atık türü ve kriter uygun mu? BTİ"}
+    H -->|"Hayır"| C
+    H -->|"Sanayi"| I["Makbuz/ücret ve tartım: BTİ + İdari-Mali"]
+    H -->|"Evsel"| J["Boşaltım ve brüt-dara-net tartım: BTİ"]
+    H -->|"Organik"| K["Kompost kabulüne yönlendir: GKB"]
+```
+
+### P14 — Kompost ve biyogaz
+
+```mermaid
+flowchart TB
+    A["Girdi kabulü ve ayıklama: GKB"] --> B["Parçalama, yığın oluşturma ve homojenleştirme: GKB"]
+    B --> C["Günlük sıcaklık ve yığın yönetimi: GKB"]
+    C --> D["Eleme ve 30 mm kontrolü: GKB"]
+    D --> E{"30 mm üstü mü?"}
+    E -->|"Evet"| B
+    E -->|"Hayır"| F["İkinci aşama yığın, sıcaklık ve haftalık aktarma: GKB"]
+    F --> G{"20 mm üstü mü?"}
+    G -->|"Evet"| F
+    G -->|"Hayır"| H["Kompost ürün kaydı ve kalite kontrolü: GKB"]
+    I["Depo gazı toplama: BTİ + yüklenici"] --> J["Elektrik üretimi/şebeke: yüklenici"]
+    J --> K["Aylık ölçüm ve üretim raporu: yüklenici"]
+    K --> L["Tahakkuk ve Mali Hizmetlere bildirim: BTİ"]
+```
+
+### P15 — Tıbbi atık
+
+```mermaid
+flowchart TB
+    A["Talep ve sözleşme: Tıbbi Atık Hizmetleri"] --> B["Toplama planına ekle: Tıbbi Atık Hizmetleri"]
+    B --> C["Atığı üreticiden al: lisanslı yüklenici"]
+    C --> D{"Ambalaj ve taşıma koşulu uygun mu? TAH kontrolü"}
+    D -->|"Hayır"| E["Ret ve üreticiye düzeltme: TAH"]
+    E --> C
+    D -->|"Evet"| F["Lisanslı araçla sterilizasyona taşı: yüklenici"]
+    F --> G["Sterilize et ve doğrula: lisanslı tesis"]
+    G --> H{"Sterilizasyon uygun mu? TAH doğrular"}
+    H -->|"Hayır"| G
+    H -->|"Evet"| I["Kalıntıyı P12 bertaraf akışına aktar: TAH + BTİ"]
+```
+
+### P16 — Aylık vektör ve dezenfeksiyon programı
+
+```mermaid
+flowchart TB
+    A["Tesis listesi ve daire talepleri: VM"] --> B["Aylık program: VM"]
+    B --> C["Ürün, ekip ve güvenlik kontrolü: VM"]
+    C --> D["Saha erişimi ve uygulama emri: VM + tesis sahibi"]
+    D --> E["İlaçlama/dezenfeksiyon: VM ekibi"]
+    E --> F["İşlem formu ve değişiklik kaydı: VM"]
+    F --> G["Etkinlik değerlendirmesi: VM + ilgili kurum"]
+```
+
+### P18 — Cadde temizliği, saha yeterliliği ve hakediş
+
+```mermaid
+flowchart TB
+    A["Talep/rutin/etkinlik kaydı: SMÇVB"] --> B["Yol ve görev alanı kontrolü: SPT"]
+    B --> C["Saha inceleme ve güzergâh: AMSK"]
+    C --> D["Temizlik programı ve uygunluk kontrolü: SPT"]
+    D --> E["Plana göre temizlik: PERAŞ/yüklenici"]
+    E --> F{"Saha işi yeterli mi? AMSK"}
+    F -->|"Hayır"| G["Tekrar iş emri: SPT"]
+    G --> E
+    F -->|"Evet"| H["Hakediş ve gerçekleşme eki: SPT + AMSK"]
+    H --> I["Hakediş inceleme/imza: yetkili kontrol ve CBTŞ Müdürü"]
+    I --> J["Ödeme dosyası: İdari-Mali → Mali Hizmetler"]
+```
+
+### P22 — Belediye tesisleri çevre izin/uyum takibi
+
+```mermaid
+flowchart TB
+    A["Tesis envanteri ve izin takvimi: ÇYİ"] --> B["Teknik dosya: tesis sahibi birim + ÇYİ"]
+    B --> C["Başvuru ve ek bilgi takibi: ÇYİ"]
+    C --> D["İzin/lisans kararı: yetkili İl Müdürlüğü/Bakanlık"]
+    D --> E["Koşulları işletmeye aktar: tesis sahibi birim"]
+    E --> F["Ölçüm, beyan ve kayıt kontrolü: tesis sahibi + ÇYİ"]
+    F --> G{"Uygunsuzluk var mı?"}
+    G -->|"Evet"| H["Düzeltici iş ve kapanış kanıtı: tesis sahibi + ÇYİ"]
+    H --> F
+    G -->|"Hayır"| I["Uyum kaydını kapat: ÇYİ"]
+```
+
+### P23 — Mahalli Çevre Kurulu kararı
+
+```mermaid
+flowchart TB
+    A["Gündem ihtiyacı ve teknik dayanak: konu sahibi birim"] --> B["Yetki/hukuk incelemesi: ÇYİ + Hukuk"]
+    B --> C["Belediye görüşü ve resmi iletim: ÇYİ"]
+    C --> D["Kurul/sekretarya kararı: yetkili Valilik/İl Müdürlüğü"]
+    D --> E["Belediye yükümlülüğü ve sorumlu/termin: ÇYİ + SMÇVB"]
+    E --> F["Uygulama kanıtı: atanmış teknik birim"]
+    F --> G["Sonuç bildirimi ve arşiv: ÇYİ"]
+```
+
+### Süreç sorumluluğu kontrol notları
+- P01–P23 kodlarının tüm adım sahipleri matriste tanımlıdır; yukarıdaki Mermaid akışları görsel özettir.
+- Dış idare kutuları, belediyenin karar yetkisini temsil etmez. İzin/karar/kurul sekretaryası yetkisi ilgili kurumda kalır.
+- İsim bazlı görevlendirme yerine birim rolü yazılmıştır; resmi görev tanımı ve imza yönergesi yürürlüğe girince personel atamaları ayrıca yapılır.
