@@ -6,7 +6,7 @@ Bu klasörde, önerilen Çevre Koruma ve Kontrol organizasyonu ile P01–P23 sü
 
 **CKK.FR.001_0–CKK.FR.016_0 kodları taslak referans kodlarıdır; belediyenin resmi doküman kodu veya yürürlükteki form numarası değildir.** Yayımlamadan önce QDMS/EBYS ve yürürlükteki D30.FR formlarıyla mükerrerlik kontrolü yapın; kurumun doküman kontrol, imza, saklama ve kişisel veri kurallarına göre resmi kod/sürüm verin. Mevcut onaylı form veya sistem kaydı aynı ihtiyacı karşılıyorsa bu taslak yerine mevcut kaydı kullanın.
 
-Ulaşım Dairesinin **D37.FR.099 Yol Daraltma Müracaat Dilekçesi** ve **D37.FR.101 Yol Daraltma Müracaat Dilekçesi Günlük Çalışma** formları yeniden üretilmemiştir. Trafik etkisi olan işte, güncel sürümleri ilgili Ulaşım biriminden temin edip CKK.FR.002’ye ekleyin. UKOME, yol izni, ihale, muayene-kabul, ödeme veya yaptırım yetkisi bu formlarla devredilmiş olmaz.
+Ulaşım Dairesinin **D37.FR.099** ve **D37.FR.101** formları kaynak depodaki dosyalarla aynı içerikte ikili dosya olarak bu klasöre eklenmiştir. Bunlar ortak koordinasyon formu değil, Ulaşımın kendi başvuru formlarıdır; kullanılmadan önce kaynak depodaki güncel sürüm ve revizyon bilgisi kontrol edilir. UKOME, yol izni, ihale, muayene-kabul, ödeme veya yaptırım yetkisi bu formlarla devredilmiş olmaz.
 
 ## Form kataloğu
 
@@ -47,3 +47,13 @@ Ulaşım Dairesinin **D37.FR.099 Yol Daraltma Müracaat Dilekçesi** ve **D37.FR
 | [CKK.FR.021 Tesis Günlük İşletme ve Çevre Kontrolü](CKK.FR.021_Tesis_Gunluk_Isletme_Cevre_Kontrol.md) | P10/P11/P12 / Günlük işletme, güvenlik, çevresel kontrol ve arıza takibi | Aktarma İstasyonları ve Lojistik / Bertaraf Tesisleri İşletme |
 | [CKK.FR.022 Kompost Parti İşletme Kaydı](CKK.FR.022_Kompost_Parti_Isletme_Kaydi.md) | P14 / Günlük sıcaklık, aktarma, eleme, tane boyutu ve ürün/kalıntı kapanışı | Geri Kazanım, Kompost ve Biyogaz Birimi |
 | [CKK.FR.023 Biyogaz Ölçüm ve Tahakkuk](CKK.FR.023_Biyogaz_Aylik_Olculum_Tahakkuk.md) | P14 / Aylık üretim, şebeke ölçümü, tahakkuk ve mali mutabakat | Sözleşme sahibi teknik birim + Mali Hizmetler |
+
+
+## Çevre–Ulaşım ortak süreçlerinde kullanılan kaynak formlar
+
+| Kaynak form | Yerel kopya | Ortak süreç ve kullanım adımı | Form sahibi |
+|---|---|---|---|
+| D37.FR.099 Yol Daraltma Müracaat Dilekçesi | [D37.FR.099 .docx](D37.FR.099_0_Yol_Daraltma_Muracaat_Dilekcesi.docx) | ÇU-02 / P17-P18 işinin trafik etkisi varsa yol daraltma talebinin resmi başvurusu | Ulaşım Dairesi; TP-03 |
+| D37.FR.101 Yol Daraltma Müracaat Dilekçesi Günlük Çalışma | [D37.FR.101 .docx](D37.FR.101_0_Yol_Daraltma_Muracaat_Dilekcesi_Gunluk_Calisma.docx) | ÇU-02 / Onaylı yol çalışmasının günlük çalışma ve saha uygulama kaydı | Ulaşım Dairesi; TP-03 |
+
+**Kaynak ve revizyon kontrolü:** [Ulaşım Dairesi trafik planlama kaynak klasörü](https://github.com/merdaergen-create/Ulasim_Dairesi_Is_Analizi/tree/main/Trafik%20Planlama). Bu depodaki D37 dosyaları kolay erişim için alınmış kopyalardır; resmi kaynak ve güncel sürüm Ulaşım deposu/ilgili Ulaşım birimidir. Çevre’nin CKK.FR.002 formu bunların yerine geçmez; gerektiğinde bu formlar eki olarak kullanılır.
