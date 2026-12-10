@@ -174,3 +174,20 @@ flowchart TD
 | İstisna ve gecikme | Eksik evrak, dış kurum bekleme, teknik uygunsuzluk, teminat süresi ve gecikme nedeni sorumlu/terminle kaydedilir. |
 | Kişisel veri | Personel ve başvuru sahibi verileri işlem için gerekli en az kapsamda tutulur; erişim rol bazlıdır. |
 | Yetki | Taslak formlar harcama, ihale, imza, kabul, taşınır elden çıkarma veya araç tahsis yetkisi vermez. |
+
+
+## Süreç-form eşlemesi
+
+| Alt süreç | Ana kayıt/form bağlantıları |
+|---|---|
+| ID-01 Satın alma ihtiyacı ve dosya hazırlığı | [CKK.FR.016 ihtiyaç ve teknik kabul](../04%20Formlar/00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.016_Satin_Alma_Ihtiyac_ve_Teknik_Kabul.md); [CKK.FR.024 dosya tamlık kontrolü](../04%20Formlar/00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.024_Satin_Alma_Dosya_Tamlik_Kontrol.md); CKK.FR.015 bütçe referansı. |
+| ID-02 Sözleşme, hakediş ve ödeme | [CKK.FR.025 sözleşme/teminat takibi](../04%20Formlar/00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.025_Sozlesme_Teminat_Takip.md); [CKK.FR.010 teknik gerçekleşme/hakediş](../04%20Formlar/00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.010_Teknik_Gerceklesme_ve_Hakedis.md); resmî kabul ve ödeme kayıtları. |
+| ID-03 Bütçe, performans ve raporlama | [CKK.FR.015 yıllık plan ve performans](../04%20Formlar/00_Daire_Ortak/00_Cok_Birimli_Saha_Kontrol_ve_Iyilestirme/CKK.FR.015_Yillik_Plan_Aylik_Performans.md). |
+| ID-04 EBYS, evrak süresi ve arşiv | EBYS ana kayıt; [CKK.FR.026 süre ve kapanış takibi](../04%20Formlar/00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.026_EBYS_Evrak_Sure_ve_Kapanis_Takip.md); vatandaş başvurularında [CKK.FR.001 başvuru/havale](../04%20Formlar/00_Daire_Ortak/01_Strateji_Mevzuat_ve_Cevresel_Veri/CKK.FR.001_Basvuru_ve_Is_Havale_Formu.md). |
+| ID-05 Taşınır, ambar, zimmet ve sayım | [CKK.FR.027 taşınır kontrolü](../04%20Formlar/00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.027_Tasinir_Zimmet_Devir_Sayim_Kontrol.md); resmî TİF ve taşınır sistemi. |
+| ID-06 Kontrollü doküman revizyonu | [CKK.FR.017 mevzuat/yetki/doküman değişikliği](../04%20Formlar/00_Daire_Ortak/01_Strateji_Mevzuat_ve_Cevresel_Veri/CKK.FR.017_Mevzuat_Yetki_Dokuman_Degisikligi.md). |
+| ID-07 Daire aracı görev ve kapanış | [CKK.FR.028 görev/kapanış takibi](../04%20Formlar/00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.028_Daire_Araci_Gorev_Emri_Takip.md); varsa resmî taşıt görev emri sistemi. |
+
+## Kaynak eşlemesi
+
+Kaynak süreç mantığı [Ulaşım Dairesi ID-01–ID-06 süreç haritaları](https://github.com/merdaergen-create/Ulasim_Dairesi_Is_Analizi/tree/main/11_yalin_surec_haritalari_sorumlulari_belirtilmis/idari_isler), [ek süreçler](https://github.com/merdaergen-create/Ulasim_Dairesi_Is_Analizi/blob/main/11_yalin_surec_haritalari_sorumlulari_belirtilmis/idari_isler/ek_surecler.md) ve [idari-mali form seti](https://github.com/merdaergen-create/Ulasim_Dairesi_Is_Analizi/blob/main/12_formlar/07_idari_mali_isler_formlari.md) ile karşılaştırılmıştır. ID-01–ID-06 iş adımları uyarlanmış; ID-07 araç görevi akışı yalnız daire içi talep ve kayıt sınırında yeniden tanımlanmıştır. Ulaşımın teknik pozisyonları, yetkileri ve şube isimleri Çevre Koruma yapısına aktarılmamıştır.

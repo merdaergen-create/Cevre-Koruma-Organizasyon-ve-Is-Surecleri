@@ -160,3 +160,8 @@
 | ID-05 | Taşınır Kayıt ve Zimmet Sorumlusu | Teslim alan teknik birim; yetkili taşınır amiri |
 | ID-06 / P02 | Kontrollü Doküman ve Dağıtım Sorumlusu | Süreç sahibi şube; SMÇVB; Hukuk Müşavirliği |
 | ID-07 | Daire Aracı Görev Koordinatörü | Talep eden teknik şube; Destek Hizmetleri/araç havuzu |
+
+
+## Kaynak ve uyarlama notu
+
+Pozisyon görev dağılımı, [Ulaşım Dairesi idari-mali pozisyon tanımları](https://github.com/merdaergen-create/Ulasim_Dairesi_Is_Analizi/blob/main/10_yalin_pozisyon_gorev_tanimlari/08_idari_mali_isler_yalin_gorev_tanimlari.md) incelenerek Çevre Koruma ve Kontrol Dairesindeki mevcut İdari ve Mali İşler Şefliği, teknik şube sahipliği ve yetki sınırlarına göre yeniden kurulmuştur. Ulaşım Dairesine özgü rol adları ve görevler aynen aktarılmamıştır.
