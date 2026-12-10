@@ -33,6 +33,7 @@ flowchart LR
 ## Klasör içeriği
 
 - [Görsel süreç akış diyagramları](05_Surec_Akis_Diyagramlari.md): P01–P23 ile ID-01–ID-07 süreçlerini adım, sorumlu birim, görevli pozisyon, kullanılan form/kayıt ve adım çıktısı ile görselleştirir.
+- [19 formatında süreç haritaları, sorumlular ve kullanılan formlar](../19_surec_haritalari_sorumlular_kullanilan_formlar/README.md): Her süreç için süreç kartı ve adım kutularında sorumlu pozisyon/form eşleştirmesi; toplu eşleştirme listesiyle birlikte.
 
 - [Süreç Kataloğu](02_Surec_Katalogu.md): Daire görevlerinin tamamı için süreç sahibi, tetikleyici, ana adımlar, ortak kurumlar ve kapanış çıktısı.
 - [05 Organizasyon Görev Tanımları](../05%20Organizasyon%20G%C3%B6rev%20Tan%C4%B1mlar%C4%B1/README.md): P01–P23 ve ID-01–ID-07 adımlarındaki pozisyon sorumlulukları, yetki sınırları ve süreç-form eşlemesi.
