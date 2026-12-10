@@ -1,68 +1,89 @@
 # İdari ve Mali İşler Süreç Haritaları
 
-Bu haritalar 19_surec_haritalari_sorumlular_kullanilan_formlar gösterim düzenine göre düzenlenmiştir. Her süreç kartında şube/birim ataması ve süreç sahibi; her diyagram düğümünde işlem sorumlusu pozisyonu, yalnız ilgili adımda kullanılan form ve gerekiyorsa sistem kaydı yer alır.
+Bu bölüm, İMİŞ'in satın alma, sözleşme, bütçe, EBYS, taşınır, doküman ve araç koordinasyonu süreçlerini Ulaşım deposundaki 19 formatına uygun biçimde gösterir. Teknik ihtiyaç ve gerçekleşme ilgili şubenin; idari takip İMİŞ'in; kanuni kararlar yetkili makamların sorumluluğundadır.
 
 ---
 
 ## ID-01 — Satın alma ihtiyacı ve dosya hazırlığı
 
-**Atanan şube:** İdari ve Mali İşler Şefliği
-**Atanan ana birim:** Satın Alma Dosyası Koordinasyonu
+**Atanan şube:** İdari ve Mali İşler Şefliği  
+**Atanan ana birim:** Satın Alma Dosyası Koordinasyonu  
 **Organizasyon kaynağı:** [01_Organizasyon Yapısı](../../01_Organizasyon%20Yap%C4%B1s%C4%B1/README.md) ve [05 Organizasyon Görev Tanımları](../../05%20Organizasyon%20G%C3%B6rev%20Tan%C4%B1mlar%C4%B1/README.md)
-**Süreç sahibi:** İdari ve Mali İşler Şefliği – Satın Alma Dosyası Koordinasyonu
-**Hesap verebilir:** Harcama yetkilisi ve görevli komisyonlar (yetki ve görev alanlarına göre)
-**Girdiler:** Talep sahibi teknik birim.
-**Çıktılar:** EBYS/sistem kaydı.
+
+**Süreç sahibi:** İMİŞ idari dosya koordinatörü  
+**Teknik sahibi:** İhtiyacı doğuran teknik şube  
+**Hesap verebilir:** Harcama yetkilisi ve yetkili satın alma/ihale makamı  
+**Girdiler:** Onaylı iş programı/iş ihtiyacı veya mevzuat kaynaklı satın alma gereği; teknik kapsam, miktar ve bütçe girdileri.  
+**Çıktılar:** Tam dosyanın yetkili satın alma birimine devri ve izleme numarası.
 
 ```mermaid
 %%{init: {"themeVariables": {"fontSize": "11px", "fontFamily": "Arial, sans-serif"}, "flowchart": {"htmlLabels": true, "nodeSpacing": 42, "rankSpacing": 52, "diagramPadding": 16, "useMaxWidth": false}}}%%
 flowchart TD
-    A["Talep sahibi teknik birim<br/>Sorumlu:<br/>İMİŞ ilgili süreç koordinatörü / yetkili kayıt görevlisi<br/>Kayıt/Sistem:<br/>EBYS / sistem kaydı"]
-    B["Talep sahibi teknik birim<br/>Sorumlu:<br/>İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Kayıt/Sistem:<br/>EBYS / sistem kaydı"]
+    A["Teknik birim ihtiyacı tanımlar<br/>Sorumlu:<br/>Talep sahibi teknik şube yöneticisi / teknik uzman<br/>Kullanılan Form:<br/>CKK.FR.016 — Satın Alma İhtiyaç ve Teknik Kabul Formu"]
     A --> B
-    C["İMİŞ bütçe rolü<br/>Sorumlu:<br/>Koordinasyon Birim Sorumlusu / Süreç-Veri Kalitesi Uzmanı<br/>Kayıt/Sistem:<br/>EBYS / sistem kaydı"]
+    B["Şartname, miktar ve kabul ölçütü<br/>Sorumlu:<br/>Talep sahibi teknik şube teknik uzmanı<br/>Kullanılan Form:<br/>CKK.FR.016 — Satın Alma İhtiyaç ve Teknik Kabul Formu"]
     B --> C
-    D["İMİŞ satın alma koordinatörü<br/>Sorumlu:<br/>İMİŞ ilgili süreç koordinatörü / yetkili kayıt görevlisi<br/>Kayıt/Sistem:<br/>EBYS / sistem kaydı"]
+    C["İMİŞ ödenek ve dosya kontrolü<br/>Sorumlu:<br/>Bütçe-Performans Sorumlusu; Satın Alma Dosyası Koordinatörü<br/>Kullanılan Form:<br/>CKK.FR.015 — Yıllık Plan ve Aylık Performans Formu"]
     C --> D
-    E["İMİŞ<br/>Sorumlu:<br/>İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Kayıt/Sistem:<br/>EBYS / sistem kaydı"]
-    D --> E
-    F["İMİŞ<br/>Sorumlu:<br/>İMİŞ ilgili süreç koordinatörü / yetkili kayıt görevlisi<br/>Kayıt/Sistem:<br/>EBYS / sistem kaydı"]
-    E --> F
-    G["Yetkili satın alma birimi/komisyon<br/>Sorumlu:<br/>İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Kayıt/Sistem:<br/>EBYS / sistem kaydı"]
+    D{"Dosya tam mı?<br/>Sorumlu:<br/>Satın Alma Dosyası Koordinatörü<br/>Kullanılan Form:<br/>CKK.FR.024 — Satın Alma Dosya Tamlık Kontrol Formu"}
+    D -->|"Hayır"| E
+    E["Eksik için teknik birime iade<br/>Sorumlu:<br/>Satın Alma Dosyası Koordinatörü; teknik şube sorumlusu<br/>Kullanılan Form:<br/>CKK.FR.024 — Satın Alma Dosya Tamlık Kontrol Formu"]
+    E --> B
+    D -->|"Evet"| F
+    F["Yetkili satın alma birimine devir<br/>Sorumlu:<br/>EBYS/Evrak Görevlisi; Satın Alma Dosyası Koordinatörü<br/>Kayıt/Sistem:<br/>EBYS devir no / EKAP referansı"]
     F --> G
-    H["Yetkili imza/satın alma makamı<br/>Sorumlu:<br/>İMİŞ ilgili süreç koordinatörü / yetkili kayıt görevlisi<br/>Kayıt/Sistem:<br/>EBYS / sistem kaydı"]
+    G["İhale veya temin ve yetkili karar<br/>Sorumlu:<br/>Yetkili satın alma/ihale personeli; görevlendirilmiş komisyon<br/>Kayıt/Sistem:<br/>İhale dosyası / komisyon kararı"]
     G --> H
+    H["Sözleşme/sipariş ve uygulama ekibine devir<br/>Sorumlu:<br/>Yetkili imza makamı; Sözleşme ve Hakediş Takip Sorumlusu<br/>Kullanılan Form:<br/>CKK.FR.025 — Sözleşme, Teminat ve Kilometre Taşı Takip Formu"]
 ```
+
+**Görev ayrılığı:** Teknik şartnameyi ve kabul ölçütünü talep sahibi şube hazırlar; ihale/temin kararı yetkili makam ve komisyonlarda kalır.
+
+---
 
 ## ID-02 — Sözleşme, gerçekleşme, hakediş ve ödeme dosyası
 
-**Atanan şube:** İdari ve Mali İşler Şefliği
-**Atanan ana birim:** Sözleşme ve Hakediş Dosyası Takibi
+**Atanan şube:** İdari ve Mali İşler Şefliği  
+**Atanan ana birim:** Sözleşme ve Hakediş Dosyası Takibi  
 **Organizasyon kaynağı:** [01_Organizasyon Yapısı](../../01_Organizasyon%20Yap%C4%B1s%C4%B1/README.md) ve [05 Organizasyon Görev Tanımları](../../05%20Organizasyon%20G%C3%B6rev%20Tan%C4%B1mlar%C4%B1/README.md)
-**Süreç sahibi:** İdari ve Mali İşler Şefliği – Sözleşme ve Hakediş Dosyası Takibi
-**Hesap verebilir:** Harcama yetkilisi ve görevli komisyonlar (yetki ve görev alanlarına göre)
-**Girdiler:** İMİŞ sözleşme takip rolü.
-**Çıktılar:** EBYS/sistem kaydı.
+
+**Süreç sahibi:** İMİŞ idari takip rolü  
+**Teknik kontrol sahibi:** Sözleşme sahibi şube ve görevlendirilmiş kontrol teşkilatı  
+**Hesap verebilir:** Harcama yetkilisi ve görevli muayene-kabul/hakediş komisyonu  
+**Girdiler:** İmzalı sözleşme/sipariş, iş programı, saha/teslim kayıtları, metraj, fatura ve teminat bilgileri.  
+**Çıktılar:** Teknik gerçekleşme/kabul kaydı, tam ödeme dosyasının Mali Hizmetlere devri ve sözleşme kapanış takibi.
 
 ```mermaid
 %%{init: {"themeVariables": {"fontSize": "11px", "fontFamily": "Arial, sans-serif"}, "flowchart": {"htmlLabels": true, "nodeSpacing": 42, "rankSpacing": 52, "diagramPadding": 16, "useMaxWidth": false}}}%%
 flowchart TD
-    A["İMİŞ sözleşme takip rolü<br/>Sorumlu:<br/>İMİŞ ilgili süreç koordinatörü / yetkili kayıt görevlisi<br/>Kayıt/Sistem:<br/>EBYS / sistem kaydı"]
-    B["Sözleşme sahibi teknik şube<br/>Sorumlu:<br/>İMİŞ ilgili süreç koordinatörü / yetkili kayıt görevlisi<br/>Kayıt/Sistem:<br/>EBYS / sistem kaydı"]
+    A["İmzalı sözleşme ve teminat kaydı<br/>Sorumlu:<br/>Sözleşme ve Teminat Takip Sorumlusu<br/>Kullanılan Form:<br/>CKK.FR.025 — Sözleşme, Teminat ve Kilometre Taşı Takip Formu"]
     A --> B
-    C["Görevlendirilmiş kontrol teşkilatı/teknik şube<br/>Sorumlu:<br/>İMİŞ ilgili süreç koordinatörü / yetkili kayıt görevlisi<br/>Kayıt/Sistem:<br/>EBYS / sistem kaydı"]
+    B["Teknik şube kontrol planı<br/>Sorumlu:<br/>Sözleşme sahibi teknik şube müdürü / kontrol görevlisi<br/>Kayıt/Sistem:<br/>İş emri, kontrol planı ve görevli ataması"]
     B --> C
-    D["Teknik şube ve yetkili kontrol görevlisi<br/>Sorumlu:<br/>İMİŞ ilgili süreç koordinatörü / yetkili kayıt görevlisi<br/>Kayıt/Sistem:<br/>EBYS / sistem kaydı"]
+    C["Uygulama ve gerçekleşme kanıtı<br/>Sorumlu:<br/>Görevlendirilmiş kontrol teşkilatı / teknik uzman<br/>Kullanılan Form:<br/>CKK.FR.010 — Teknik Gerçekleşme ve Hakediş Formu"]
     C --> D
-    E["Yetkili kontrol/hakediş/muayene-kabul komisyonu<br/>Sorumlu:<br/>İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Kayıt/Sistem:<br/>EBYS / sistem kaydı"]
-    D --> E
-    F["İMİŞ ödeme dosyası rolü<br/>Sorumlu:<br/>İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Kayıt/Sistem:<br/>EBYS / sistem kaydı"]
-    E --> F
-    G["İMİŞ<br/>Sorumlu:<br/>İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Kayıt/Sistem:<br/>EBYS / sistem kaydı"]
+    D{"Teknik sonuç uygun mu?<br/>Sorumlu:<br/>Kontrol teşkilatı / teknik şube yöneticisi<br/>Kullanılan Form:<br/>CKK.FR.010 — Teknik Gerçekleşme ve Hakediş Formu"}
+    D -->|"Hayır"| E
+    E["Düzeltme, termin ve yeniden kontrol<br/>Sorumlu:<br/>Teknik şube / yetkili kontrol görevlisi<br/>Kullanılan Form:<br/>CKK.FR.010 — Teknik Gerçekleşme ve Hakediş Formu<br/>CKK.FR.013 — Olay, Uygunsuzluk ve Düzeltici Faaliyet Formu"]
+    E --> C
+    D -->|"Evet"| F
+    F["Yetkili kontrol/kabul imzası<br/>Sorumlu:<br/>Yetkili hakediş / muayene-kabul komisyonu<br/>Kullanılan Form:<br/>CKK.FR.010 — Teknik Gerçekleşme ve Hakediş Formu"]
     F --> G
-    H["İMİŞ sözleşme rolü<br/>Sorumlu:<br/>İMİŞ ilgili süreç koordinatörü / yetkili kayıt görevlisi<br/>Kayıt/Sistem:<br/>EBYS / sistem kaydı"]
+    G["İMİŞ belge tamlık kontrolü<br/>Sorumlu:<br/>İMİŞ Ödeme Dosyası Sorumlusu<br/>Kayıt/Sistem:<br/>Fatura ve ödeme eki kontrol listesi"]
     G --> H
+    H{"Ödeme dosyası tam mı?<br/>Sorumlu:<br/>İMİŞ Ödeme Dosyası Sorumlusu<br/>Kayıt/Sistem:<br/>EBYS ek ve belge kontrol kaydı"}
+    H -->|"Hayır"| I
+    I["Eksik evrakın tamamlanması<br/>Sorumlu:<br/>İMİŞ Ödeme Dosyası Sorumlusu; ilgili teknik birim<br/>Kayıt/Sistem:<br/>Eksik evrak listesi"]
+    I --> G
+    H -->|"Evet"| J
+    J["EBYS ile Mali Hizmetlere devir<br/>Sorumlu:<br/>İMİŞ Ödeme Dosyası Sorumlusu; yetkili harcama yetkilisi<br/>Kayıt/Sistem:<br/>EBYS gönderi numarası / iade takibi"]
+    J --> K
+    K["Garanti ve sözleşme kapanış takibi<br/>Sorumlu:<br/>Sözleşme ve Teminat Takip Sorumlusu<br/>Kullanılan Form:<br/>CKK.FR.025 — Sözleşme, Teminat ve Kilometre Taşı Takip Formu"]
 ```
+
+**Görev ayrılığı:** Teknik kontrol/kabul, idari evrak tamlığı, harcama onayı ve ödeme farklı yetkili roller tarafından yürütülür.
+
+---
 
 ## ID-03 — Bütçe, performans programı ve faaliyet raporu
 
