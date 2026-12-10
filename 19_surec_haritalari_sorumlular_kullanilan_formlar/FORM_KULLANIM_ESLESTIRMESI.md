@@ -198,3 +198,15 @@ Bu tablo, 19_surec_haritalari_sorumlular_kullanilan_formlar içindeki diyagram d
 | ID-07 | Bitiş km/yakıt, araç teslimi ve görev sonucunu kaydetme | CKK.FR.028 — Daire Aracı Görev ve Kapanış Kaydı |
 
 Ulaşım Dairesine ait D37.FR.099 ve D37.FR.101 yalnız Çevre–Ulaşım ortak çalışma adımlarında Ulaşımın kaynak formu olarak gösterilir; formun sahibi ve resmî sürümü Ulaşım Dairesindedir.
+| ID-01 | Teknik birim ihtiyacı tanımlar | CKK.FR.016 — Satın Alma İhtiyaç ve Teknik Kabul Formu |
+| ID-01 | Şartname, miktar ve kabul ölçütü | CKK.FR.016 — Satın Alma İhtiyaç ve Teknik Kabul Formu |
+| ID-01 | İMİŞ ödenek ve dosya kontrolü | CKK.FR.015 — Yıllık Plan ve Aylık Performans Formu |
+| ID-01 | Dosya tam mı? | CKK.FR.024 — Satın Alma Dosya Tamlık Kontrol Formu |
+| ID-01 | Eksik için teknik birime iade | CKK.FR.024 — Satın Alma Dosya Tamlık Kontrol Formu |
+| ID-01 | Sözleşme/sipariş ve uygulama ekibine devir | CKK.FR.025 — Sözleşme, Teminat ve Kilometre Taşı Takip Formu |
+| ID-02 | İmzalı sözleşme ve teminat kaydı | CKK.FR.025 — Sözleşme, Teminat ve Kilometre Taşı Takip Formu |
+| ID-02 | Uygulama ve gerçekleşme kanıtı | CKK.FR.010 — Teknik Gerçekleşme ve Hakediş Formu |
+| ID-02 | Teknik sonuç uygun mu? | CKK.FR.010 — Teknik Gerçekleşme ve Hakediş Formu |
+| ID-02 | Düzeltme, termin ve yeniden kontrol | CKK.FR.010 — Teknik Gerçekleşme ve Hakediş Formu; CKK.FR.013 — Olay, Uygunsuzluk ve Düzeltici Faaliyet Formu |
+| ID-02 | Yetkili kontrol/kabul imzası | CKK.FR.010 — Teknik Gerçekleşme ve Hakediş Formu |
+| ID-02 | Garanti ve sözleşme kapanış takibi | CKK.FR.025 — Sözleşme, Teminat ve Kilometre Taşı Takip Formu |
