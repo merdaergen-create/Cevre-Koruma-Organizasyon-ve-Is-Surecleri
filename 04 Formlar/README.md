@@ -1,59 +1,124 @@
-# 04 — Süreç ve Saha Formları
+# 04 Formlar — Şube ve Birim Bazlı Form Kütüphanesi
 
-Bu klasörde, önerilen Çevre Koruma ve Kontrol organizasyonu ile P01–P23 süreçlerine bağlı, doldurulabilir form taslakları bulunur. Her form üst bilgisinde bağlı süreç kodu, kullanım adımı, sorumlu şube/birim, onay/katkı ve kayıt çıktısı gösterilmiştir. Çevre–Ulaşım ortak işlerindeki ara yüzler de forma bağlanmıştır.
+Bu klasördeki formlar, önerilen organizasyon yapısına göre önce **daire ortakları ve şube müdürlükleri**, sonra **birimler** altında sınıflandırılmıştır. Her form tek bir ana konumda tutulur; birden çok birimin kullandığı formlar kopyalanmaz, ortak kullanıcıları bu katalogda ayrıca gösterilir.
 
-## Kod ve yürürlük durumu
+## Kullanım ve doküman kontrolü
 
-**CKK.FR.001_0–CKK.FR.016_0 kodları taslak referans kodlarıdır; belediyenin resmi doküman kodu veya yürürlükteki form numarası değildir.** Yayımlamadan önce QDMS/EBYS ve yürürlükteki D30.FR formlarıyla mükerrerlik kontrolü yapın; kurumun doküman kontrol, imza, saklama ve kişisel veri kurallarına göre resmi kod/sürüm verin. Mevcut onaylı form veya sistem kaydı aynı ihtiyacı karşılıyorsa bu taslak yerine mevcut kaydı kullanın.
+- **CKK.FR.001_0–CKK.FR.023_0** kodları taslak referans kodlarıdır; resmi doküman kodu veya yürürlükteki belediye form numarası değildir. Yayımlamadan önce D30.FR/QDMS envanteriyle mükerrerlik kontrolü, resmi kod, sürüm, onay, saklama ve imza kuralları uygulanmalıdır.
+- Mevcut onaylı form veya bilgi sistemi kaydı aynı amacı karşılıyorsa mevcut kontrollü kayıt kullanılır; taslak form eski formun yerine kendiliğinden geçmez.
+- **D37.FR.099** ve **D37.FR.101** Ulaşım Dairesi kaynak deposundan kopyalanmış mevcut formlardır. Kopyalar düzenlenmemelidir; en güncel sürüm Ulaşım deposu ve ilgili Ulaşım biriminden teyit edilir.
+- Genel formlara sadece iş için gerekli kişisel/veri alanları yazılır. Özel nitelikli sağlık verisi toplanmaz.
+- Mevzuat, imza, harcama, izin, kurul, ihale, kabul ve yaptırım yetkileri yürürlükteki düzenlemeye göre doğrulanır.
 
-Ulaşım Dairesinin **D37.FR.099** ve **D37.FR.101** formları kaynak depodaki dosyalarla aynı içerikte ikili dosya olarak bu klasöre eklenmiştir. Bunlar ortak koordinasyon formu değil, Ulaşımın kendi başvuru formlarıdır; kullanılmadan önce kaynak depodaki güncel sürüm ve revizyon bilgisi kontrol edilir. UKOME, yol izni, ihale, muayene-kabul, ödeme veya yaptırım yetkisi bu formlarla devredilmiş olmaz.
+## 1. Daire ortakları
 
-## Form kataloğu
+### 1.1 Çok birimli saha kontrolü ve iyileştirme
 
-| Kod / form | Süreç ve kullanım adımı | Sorumlu birim |
+| Form | Süreç / kullanım adımı | Ana sahip ve ortak kullanıcılar |
 |---|---|---|
-| [CKK.FR.001 Başvuru ve İş Havale Formu](CKK.FR.001_Basvuru_ve_Is_Havale_Formu.md) | P03, ÇU-01 / Başvuruyu kaydetme, yetki-süre ayrımı, yönlendirme ve kapatma | Strateji, Mevzuat ve Çevresel Veri Koordinasyon Birimi |
-| [CKK.FR.002 Trafik Etki ve Ortak Saha Koordinasyon Kontrolü](CKK.FR.002_Trafik_Etki_ve_Ortak_Saha_Koordinasyonu.md) | P17/P18, ÇU-02 / Trafik etkisini tarama, yol çalışma başvurusu ve saha hazırlığı | Çevre iş sahibi birimi; Ulaşım Planlama teknik katkısı |
-| [CKK.FR.003 Trafik Olayı ve Döküntü/Kirlilik Müdahale Formu](CKK.FR.003_Trafik_Olayi_Dokuntu_Mudahale.md) | P18/P20, ÇU-03 / Olay kaydı, trafik/çevre müdahalesi ve normale dönüş | Olayın teknik sahibi; trafik için Ulaşım TKM |
-| [CKK.FR.004 Saha İnceleme ve Kanıt Formu](CKK.FR.004_Saha_Inceleme_ve_Kanit.md) | P07/P13/P17/P18 / Saha tespiti, denetim, kabul ve kapanış kanıtı | İlgili teknik saha birimi |
-| [CKK.FR.005 Atık Kabul, Tartım ve Sevk Teslim Formu](CKK.FR.005_Atik_Kabul_Tartim_Sevk.md) | P10/P12/P14 / Giriş-çıkış, kantar, kabul-ret ve tesis teslimi | Aktarma İstasyonları ve Lojistik / Bertaraf Tesisleri / Geri Kazanım |
-| [CKK.FR.006 Tıbbi Atık Üretici ve Hizmet Zinciri Takip Formu](CKK.FR.006_Tibbi_Atik_Hizmet_Zinciri.md) | P15 / Üretici, sözleşme, toplama planı, taşıma, sterilizasyon ve bertaraf | Tıbbi Atık Hizmetleri Birimi |
-| [CKK.FR.007 Vektör Aylık Program ve Uygulama Formu](CKK.FR.007_Vektor_Aylik_Program_ve_Uygulama.md) | P16 / Aylık program, daire talepleri, biyosidal uygulama ve sonuç kaydı | Vektörle Mücadele ve Biyosidal Uygulama Birimi |
-| [CKK.FR.008 Hafriyat İzin-Taşıma-Teslim Kapanış Formu](CKK.FR.008_Hafriyat_Izin_Tasima_Teslim.md) | P17 / İzin, araç, HYBS, saha denetimi, kantar ve kapanış mutabakatı | Hafriyat İzin ve Bilgi Sistemi / Saha Denetimi / Geri Kazanım ve Depolama Sahaları |
-| [CKK.FR.009 Cadde-Bulvar Günlük Plan ve Saha Kontrol Formu](CKK.FR.009_Cadde_Bulvar_Gunluk_Saha_Kontrol.md) | P18 / Güzergâh, ekip/araç, PERAŞ işi, yeterlilik ve tekrar iş | Saha Programlama ve Temizlik Uygulamaları / Araç-Makine ve Saha Kontrol |
-| [CKK.FR.010 Teknik Gerçekleşme ve Hakediş Kontrol Formu](CKK.FR.010_Teknik_Gerceklesme_ve_Hakedis.md) | P04/P18, ÇU-04 / Teknik gerçekleşme, hakediş eki ve yetkili inceleme | Talep sahibi teknik şube; idari dosya İMİŞ |
-| [CKK.FR.011 Çevre İzin ve Uygunluk Takip Formu](CKK.FR.011_Cevre_Izin_Uygunluk_Takip.md) | P22 / Tesis envanteri, izin koşulları, tarihler, ölçüm ve düzeltici faaliyet | Çevre Yönetimi ve İzinler + tesis sahibi birim |
-| [CKK.FR.012 Mahalli Çevre Kurulu Karar Takip Formu](CKK.FR.012_MCK_Karar_Takip.md) | P23 / Görüş, karar, sorumlu birim, termin, uygulama ve kapanış | Çevre Yönetimi ve Uyum; karar sahibi teknik birim |
-| [CKK.FR.013 Olay, Uygunsuzluk ve Düzeltici Faaliyet Formu](CKK.FR.013_Olay_Uygunsuzluk_Duzeltici_Faaliyet.md) | P07/P20/P21 / Olay, risk, kök neden, aksiyon ve yeniden başlatma | Olay/süreç sahibi şube; koordinasyon SMÇVB |
-| [CKK.FR.014 Eğitim ve Materyal Talep-Teslim Formu](CKK.FR.014_Egitim_Materyal_Talep_Teslim.md) | P05/P19 / Eğitim ihtiyacı, materyal tasarımı, teslim ve katılım | İdari ve Mali İşler; teknik içerik sahibi ilgili birim |
-| [CKK.FR.015 Yıllık Plan ve Aylık Performans İzleme Formu](CKK.FR.015_Yillik_Plan_Aylik_Performans.md) | P01/P21, ÇU-05 / Hedef, bütçe, gerçekleşme, veri doğrulama ve sapma aksiyonu | SMÇVB + İMİŞ; kaynak veri sahibi şube |
-| [CKK.FR.016 Satın Alma İhtiyaç ve Teknik Kabul Formu](CKK.FR.016_Satin_Alma_Ihtiyac_ve_Teknik_Kabul.md) | P04, ÇU-04 / Teknik ihtiyaç, şartname, kabul ölçütü ve teknik kabul | Talep sahibi şube; satın alma/mali süreç yetkili idari birimde |
+| [CKK.FR.004_Saha_Inceleme_ve_Kanit.md](00_Daire_Ortak/00_Cok_Birimli_Saha_Kontrol_ve_Iyilestirme/CKK.FR.004_Saha_Inceleme_ve_Kanit.md) | Saha İnceleme ve Kanıt — P07/P13/P17/P18/P20; her teknik saha birimi kendi kaydını üretir. |
+| [CKK.FR.013_Olay_Uygunsuzluk_Duzeltici_Faaliyet.md](00_Daire_Ortak/00_Cok_Birimli_Saha_Kontrol_ve_Iyilestirme/CKK.FR.013_Olay_Uygunsuzluk_Duzeltici_Faaliyet.md) | Olay, Uygunsuzluk ve Düzeltici Faaliyet — P07/P20/P21; olay/süreç sahibi şube. |
+| [CKK.FR.015_Yillik_Plan_Aylik_Performans.md](00_Daire_Ortak/00_Cok_Birimli_Saha_Kontrol_ve_Iyilestirme/CKK.FR.015_Yillik_Plan_Aylik_Performans.md) | Yıllık Plan ve Aylık Performans — P01/P21, ÇU-05; SMÇVB, İMİŞ ve veri sahibi birimler. |
 
-## Doldurma ve kayıt ilkeleri
-1. Formda yalnızca işin yürütülmesi için gerekli kişisel/veri alanlarını toplayın; sağlık bilgisi gibi özel nitelikli verileri bu genel formlara yazmayın.
-2. Konum ve zaman kaydını; gerekiyorsa koordinat, yol/varlık referansı ve fotoğraf numarasıyla birlikte tutun.
-3. Birden fazla daire katılıyorsa ana kayıt numarasını ve her dairenin kendi iş adımı/kanıtını gösterin. Bir dairenin kaydı diğer dairenin onayını yerine geçirmez.
-4. Yetkili makam, süre, saklama süresi, resmi form kodu ve imza sırası yürürlükteki mevzuat/yetki belgesiyle teyit edilmelidir.
+### 1.2 Strateji, mevzuat ve çevresel veri koordinasyonu
 
-
-## İlave süreç kayıtları
-
-| Kod / form | Süreç ve kullanım adımı | Sorumlu birim |
+| Form | Süreç / kullanım adımı | Ana sahip ve ortak kullanıcılar |
 |---|---|---|
-| [CKK.FR.017 Mevzuat, Yetki ve Doküman Değişikliği](CKK.FR.017_Mevzuat_Yetki_Dokuman_Degisikligi.md) | P02 / Mevzuat ve yetki değişikliği, etki analizi, revizyon ve duyuru | SMÇVB + etkilenen birim |
-| [CKK.FR.018 ÇED/PTD/ÇBD Görüş Konsolidasyonu](CKK.FR.018_CED_Kurum_Gorusu_Konsolidasyon.md) | P06 / Dosya tamlık, iç görüş, konsolidasyon, imza ve nihai karar takibi | ÇED ve Kurum Görüşleri Birimi |
-| [CKK.FR.019 Atık Karakterizasyonu ve Kapasite](CKK.FR.019_Atik_Karakterizasyon_Ornekleme_Kapasite.md) | P08 / Veri toplama, numune zinciri, analiz ve kapasite hesabı | Atık Planlama ve Karakterizasyon Birimi |
-| [CKK.FR.020 Atık Tesisi Proje ve Devreye Alma](CKK.FR.020_Tesis_Proje_Devreye_Alma_Kontrol.md) | P09/P11 / Yer seçimi, proje/izin, yapım, kabul ve işletmeye devir | Aktarma İstasyonları ve Lojistik / Bertaraf Tesisleri İşletme |
-| [CKK.FR.021 Tesis Günlük İşletme ve Çevre Kontrolü](CKK.FR.021_Tesis_Gunluk_Isletme_Cevre_Kontrol.md) | P10/P11/P12 / Günlük işletme, güvenlik, çevresel kontrol ve arıza takibi | Aktarma İstasyonları ve Lojistik / Bertaraf Tesisleri İşletme |
-| [CKK.FR.022 Kompost Parti İşletme Kaydı](CKK.FR.022_Kompost_Parti_Isletme_Kaydi.md) | P14 / Günlük sıcaklık, aktarma, eleme, tane boyutu ve ürün/kalıntı kapanışı | Geri Kazanım, Kompost ve Biyogaz Birimi |
-| [CKK.FR.023 Biyogaz Ölçüm ve Tahakkuk](CKK.FR.023_Biyogaz_Aylik_Olculum_Tahakkuk.md) | P14 / Aylık üretim, şebeke ölçümü, tahakkuk ve mali mutabakat | Sözleşme sahibi teknik birim + Mali Hizmetler |
+| [CKK.FR.001_Basvuru_ve_Is_Havale_Formu.md](00_Daire_Ortak/01_Strateji_Mevzuat_ve_Cevresel_Veri/CKK.FR.001_Basvuru_ve_Is_Havale_Formu.md) | Başvuru ve İş Havale — P03; SMÇVB. |
+| [CKK.FR.017_Mevzuat_Yetki_Dokuman_Degisikligi.md](00_Daire_Ortak/01_Strateji_Mevzuat_ve_Cevresel_Veri/CKK.FR.017_Mevzuat_Yetki_Dokuman_Degisikligi.md) | Mevzuat, Yetki ve Doküman Değişikliği — P02; SMÇVB ve etkilenen birim. |
 
+### 1.3 İdari ve mali işler, satın alma ve eğitim
 
-## Çevre–Ulaşım ortak süreçlerinde kullanılan kaynak formlar
+| Form | Süreç / kullanım adımı | Ana sahip ve ortak kullanıcılar |
+|---|---|---|
+| [CKK.FR.010_Teknik_Gerceklesme_ve_Hakedis.md](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.010_Teknik_Gerceklesme_ve_Hakedis.md) | Teknik Gerçekleşme ve Hakediş — P04/P18, ÇU-04; teknik sahibi ilgili şube, idari dosya İMİŞ. |
+| [CKK.FR.014_Egitim_Materyal_Talep_Teslim.md](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.014_Egitim_Materyal_Talep_Teslim.md) | Eğitim ve Materyal Talep-Teslim — P05/P19; İMİŞ/İnsan Kaynakları ve içerik sahibi birim. |
+| [CKK.FR.016_Satin_Alma_Ihtiyac_ve_Teknik_Kabul.md](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.016_Satin_Alma_Ihtiyac_ve_Teknik_Kabul.md) | Satın Alma İhtiyaç ve Teknik Kabul — P04, ÇU-04; talep sahibi teknik birim. |
 
-| Kaynak form | Yerel kopya | Ortak süreç ve kullanım adımı | Form sahibi |
-|---|---|---|---|
-| D37.FR.099 Yol Daraltma Müracaat Dilekçesi | [D37.FR.099 .docx](D37.FR.099_0_Yol_Daraltma_Muracaat_Dilekcesi.docx) | ÇU-02 / P17-P18 işinin trafik etkisi varsa yol daraltma talebinin resmi başvurusu | Ulaşım Dairesi; TP-03 |
-| D37.FR.101 Yol Daraltma Müracaat Dilekçesi Günlük Çalışma | [D37.FR.101 .docx](D37.FR.101_0_Yol_Daraltma_Muracaat_Dilekcesi_Gunluk_Calisma.docx) | ÇU-02 / Onaylı yol çalışmasının günlük çalışma ve saha uygulama kaydı | Ulaşım Dairesi; TP-03 |
+## 2. Çevre Yönetimi ve Uyum Şube Müdürlüğü
 
-**Kaynak ve revizyon kontrolü:** [Ulaşım Dairesi trafik planlama kaynak klasörü](https://github.com/merdaergen-create/Ulasim_Dairesi_Is_Analizi/tree/main/Trafik%20Planlama). Bu depodaki D37 dosyaları kolay erişim için alınmış kopyalardır; resmi kaynak ve güncel sürüm Ulaşım deposu/ilgili Ulaşım birimidir. Çevre’nin CKK.FR.002 formu bunların yerine geçmez; gerektiğinde bu formlar eki olarak kullanılır.
+### 2.1 Çevre Yönetimi ve İzinler Birimi
+
+| Form | Süreç / kullanım adımı | Ana sahip ve ortak kullanıcılar |
+|---|---|---|
+| [CKK.FR.011_Cevre_Izin_Uygunluk_Takip.md](01_Cevre_Yonetimi_ve_Uyum/01_Cevre_Yonetimi_ve_Izinler/CKK.FR.011_Cevre_Izin_Uygunluk_Takip.md) | Çevre İzin ve Uygunluk Takip — P22; Çevre Yönetimi ve İzinler Birimi + tesis sahibi birim. |
+| [CKK.FR.012_MCK_Karar_Takip.md](01_Cevre_Yonetimi_ve_Uyum/01_Cevre_Yonetimi_ve_Izinler/CKK.FR.012_MCK_Karar_Takip.md) | Mahalli Çevre Kurulu Karar Takip — P23; Çevre Yönetimi ve İzinler koordinasyonu + karar sahibi teknik birim. |
+
+### 2.2 ÇED ve Kurum Görüşleri Birimi
+
+| Form | Süreç / kullanım adımı | Ana sahip ve ortak kullanıcılar |
+|---|---|---|
+| [CKK.FR.018_CED_Kurum_Gorusu_Konsolidasyon.md](01_Cevre_Yonetimi_ve_Uyum/02_CED_ve_Kurum_Gorusleri/CKK.FR.018_CED_Kurum_Gorusu_Konsolidasyon.md) | ÇED/PTD/ÇBD Görüş Konsolidasyonu — P06; ÇED ve Kurum Görüşleri Birimi. |
+
+## 3. Atık Yönetimi Şube Müdürlüğü
+
+### 3.1 Aktarma, bertaraf ve tesis işletimi — şube ortak formları
+
+| Form | Süreç / kullanım adımı | Ana sahip ve ortak kullanıcılar |
+|---|---|---|
+| [CKK.FR.005_Atik_Kabul_Tartim_Sevk.md](02_Atik_Yonetimi/00_Sube_Ortak_Aktarma_ve_Bertaraf/CKK.FR.005_Atik_Kabul_Tartim_Sevk.md) | Atık Kabul, Tartım ve Sevk-Teslim — P10/P12/P14; AİL, BTİ, GKB. |
+| [CKK.FR.020_Tesis_Proje_Devreye_Alma_Kontrol.md](02_Atik_Yonetimi/00_Sube_Ortak_Aktarma_ve_Bertaraf/CKK.FR.020_Tesis_Proje_Devreye_Alma_Kontrol.md) | Atık Tesisi Proje ve Devreye Alma — P09/P11; AİL ve BTİ. |
+| [CKK.FR.021_Tesis_Gunluk_Isletme_Cevre_Kontrol.md](02_Atik_Yonetimi/00_Sube_Ortak_Aktarma_ve_Bertaraf/CKK.FR.021_Tesis_Gunluk_Isletme_Cevre_Kontrol.md) | Atık Tesisi Günlük İşletme ve Çevre Kontrolü — P10/P11/P12; AİL ve BTİ. |
+
+### 3.2 Atık Planlama ve Karakterizasyon Birimi
+
+| Form | Süreç / kullanım adımı | Ana sahip ve ortak kullanıcılar |
+|---|---|---|
+| [CKK.FR.019_Atik_Karakterizasyon_Ornekleme_Kapasite.md](02_Atik_Yonetimi/01_Atik_Planlama_ve_Karakterizasyon/CKK.FR.019_Atik_Karakterizasyon_Ornekleme_Kapasite.md) | Atık Karakterizasyonu, Numune ve Kapasite — P08; Atık Planlama ve Karakterizasyon Birimi. |
+
+### 3.3 Tıbbi Atık Hizmetleri Birimi
+
+| Form | Süreç / kullanım adımı | Ana sahip ve ortak kullanıcılar |
+|---|---|---|
+| [CKK.FR.006_Tibbi_Atik_Hizmet_Zinciri.md](02_Atik_Yonetimi/02_Tibbi_Atik_Hizmetleri/CKK.FR.006_Tibbi_Atik_Hizmet_Zinciri.md) | Tıbbi Atık Üretici ve Hizmet Zinciri — P15; Tıbbi Atık Hizmetleri Birimi. |
+
+### 3.4 Vektörle Mücadele ve Biyosidal Uygulama Birimi
+
+| Form | Süreç / kullanım adımı | Ana sahip ve ortak kullanıcılar |
+|---|---|---|
+| [CKK.FR.007_Vektor_Aylik_Program_ve_Uygulama.md](02_Atik_Yonetimi/03_Vektor_Mucadele_ve_Biyosidal_Uygulama/CKK.FR.007_Vektor_Aylik_Program_ve_Uygulama.md) | Vektör Aylık Program ve Uygulama — P16; Vektörle Mücadele ve Biyosidal Uygulama Birimi. |
+
+### 3.5 Geri Kazanım, Kompost ve Biyogaz Birimi
+
+| Form | Süreç / kullanım adımı | Ana sahip ve ortak kullanıcılar |
+|---|---|---|
+| [CKK.FR.022_Kompost_Parti_Isletme_Kaydi.md](02_Atik_Yonetimi/04_Geri_Kazanim_Kompost_ve_Biyogaz/CKK.FR.022_Kompost_Parti_Isletme_Kaydi.md) | Kompost Parti İşletme ve Olgunlaşma — P14; Geri Kazanım, Kompost ve Biyogaz Birimi. |
+| [CKK.FR.023_Biyogaz_Aylik_Olculum_Tahakkuk.md](02_Atik_Yonetimi/04_Geri_Kazanim_Kompost_ve_Biyogaz/CKK.FR.023_Biyogaz_Aylik_Olculum_Tahakkuk.md) | Biyogaz Aylık Ölçüm, Üretim ve Tahakkuk — P14; teknik sözleşme sahibi birim + Mali Hizmetler. |
+
+## 4. Hafriyat Yönetimi Şube Müdürlüğü
+
+### 4.1 Hafriyat İzin ve Bilgi Sistemi Birimi
+
+| Form | Süreç / kullanım adımı | Ana sahip ve ortak kullanıcılar |
+|---|---|---|
+| [CKK.FR.008_Hafriyat_Izin_Tasima_Teslim.md](03_Hafriyat_Yonetimi/01_Hafriyat_Izin_ve_Bilgi_Sistemi/CKK.FR.008_Hafriyat_Izin_Tasima_Teslim.md) | Hafriyat İzin-Taşıma-Teslim Kapanış — P17; Hafriyat İzin ve Bilgi Sistemi Birimi, saha ve tesis katkısıyla. |
+
+## 5. Cadde ve Bulvar Temizlik Şube Müdürlüğü
+
+### 5.1 Saha Programlama ve Temizlik Uygulamaları Birimi
+
+| Form | Süreç / kullanım adımı | Ana sahip ve ortak kullanıcılar |
+|---|---|---|
+| [CKK.FR.009_Cadde_Bulvar_Gunluk_Saha_Kontrol.md](04_Cadde_ve_Bulvar_Temizlik/01_Saha_Programlama_ve_Temizlik_Uygulamalari/CKK.FR.009_Cadde_Bulvar_Gunluk_Saha_Kontrol.md) | Cadde-Bulvar Günlük Plan ve Saha Kontrol — P18; Saha Programlama ve Temizlik Uygulamaları, Araç-Makine ve Saha Kontrol. |
+
+## 6. Çevre–Ulaşım ortak süreçleri
+
+### 6.1 Ortak saha ve trafik koordinasyonu
+
+| Form | Süreç / kullanım adımı | Ana sahip ve ortak kullanıcılar |
+|---|---|---|
+| [CKK.FR.002_Trafik_Etki_ve_Ortak_Saha_Koordinasyonu.md](05_Cevre_Ulasim_Ortak/01_Ortak_Saha_ve_Trafik_Koordinasyonu/CKK.FR.002_Trafik_Etki_ve_Ortak_Saha_Koordinasyonu.md) | Trafik Etki ve Ortak Saha Koordinasyon — P17/P18, ÇU-02; Çevre iş sahibi birimi + Ulaşım TP-03. |
+| [CKK.FR.003_Trafik_Olayi_Dokuntu_Mudahale.md](05_Cevre_Ulasim_Ortak/01_Ortak_Saha_ve_Trafik_Koordinasyonu/CKK.FR.003_Trafik_Olayi_Dokuntu_Mudahale.md) | Trafik Olayı ve Döküntü/Kirlilik Müdahale — P18/P20, ÇU-03; Çevre teknik sahibi + Ulaşım TKM/TP-06. |
+
+### 6.2 Ulaşım Dairesi kaynak formları
+
+| Kaynak form | Süreç / kullanım adımı | Form sahibi |
+|---|---|---|
+| [D37.FR.099_0_Yol_Daraltma_Muracaat_Dilekcesi.docx](05_Cevre_Ulasim_Ortak/02_Ulasim_Kaynak_Formlari/D37.FR.099_0_Yol_Daraltma_Muracaat_Dilekcesi.docx) | D37.FR.099 Yol Daraltma Müracaat Dilekçesi — ÇU-02 resmi başvuru eki; Ulaşım TP-03 form sahibi. |  Ulaşım TP-03 form sahibi. |
+| [D37.FR.101_0_Yol_Daraltma_Muracaat_Dilekcesi_Gunluk_Calisma.docx](05_Cevre_Ulasim_Ortak/02_Ulasim_Kaynak_Formlari/D37.FR.101_0_Yol_Daraltma_Muracaat_Dilekcesi_Gunluk_Calisma.docx) | D37.FR.101 Günlük Çalışma — ÇU-02 günlük saha uygulama eki; Ulaşım TP-03 form sahibi. |  Ulaşım TP-03 form sahibi. |
+
+## Formların süreç adımlarıyla ilişkisi
+
+Form üst bilgisinde ayrıntılı kullanım adımı yazılıdır. Süreç sahibi ve ortak roller için [02_Organizasyon İş süreçleri/06 Süreç Adımları ve Sorumluluk Matrisi](../02_Organizasyon%20%C4%B0%C5%9F%20s%C3%BCre%C3%A7leri/06_Surec_Adim_Sorumluluk_Matrisi.md) ile [03 Çevre–Ulaşım Ortak süreçleri](../03%20%C3%87evre-Ula%C5%9F%C4%B1m%20Ortak/01_Ortak_Surecler.md) esas alınır.
+
+**Çevre–Ulaşım sınırı:** CKK.FR.002 trafik etkisi ve ortak saha hazırlığını kaydeder; Ulaşımın resmi yol daraltma başvurusu yerine geçmez. D37.FR.099 resmi müracaatta, D37.FR.101 onaylı günlük çalışma kaydında kullanılır. Ulaşımın trafik planı ve izin kararları ile Çevrenin atık/temizlik/hafriyat saha kararları kendi yetkili birimlerinde kalır.
