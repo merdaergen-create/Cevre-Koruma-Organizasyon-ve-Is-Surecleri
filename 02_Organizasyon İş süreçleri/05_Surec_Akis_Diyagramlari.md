@@ -721,35 +721,18 @@ flowchart TB
 **Süreç sahibi:** Strateji, Mevzuat ve Çevresel Veri Koordinasyon Birimi.
 ```mermaid
 flowchart TB
-    N1["P21.1: Süreç göstergesi ve veri tanımını oluşturma<br/>Sorumlu birim: SMÇVB<br/>Pozisyon: Koordinasyon Birim Sorumlusu / Süreç-Veri Kalitesi Uzmanı<br/>Katkı pozisyonu: İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Form/kayıt: CKK.FR.015 / KPI sözlüğü<br/>Adım çıktısı: KPI sözlüğü"]
-    N2["P21.2: Aylık süreç verisi, kanıt ve dış kurum beklemesini toplama<br/>Sorumlu birim: SMÇVB<br/>Pozisyon: Koordinasyon Birim Sorumlusu / Süreç-Veri Kalitesi Uzmanı<br/>Katkı pozisyonu: İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Form/kayıt: CKK.FR.015 / aylık veri seti<br/>Adım çıktısı: Aylık veri seti"]
+    N1["P21.1: Süreç göstergesi ve veri tanımını oluşturma<br/>Sorumlu birim: SMÇVB<br/>Pozisyon: Koordinasyon Birim Sorumlusu / Süreç-Veri Kalitesi Uzmanı<br/>Katkı pozisyonu: İlgili veri sahibi birim sorumlusu / teknik uzman<br/>Form/kayıt: CKK.FR.015 / KPI sözlüğü<br/>Adım çıktısı: KPI sözlüğü"]
+    N2["P21.2: Aylık süreç verisi, kanıt ve dış kurum beklemesini toplama<br/>Sorumlu birim: SMÇVB<br/>Pozisyon: Koordinasyon Birim Sorumlusu / Süreç-Veri Kalitesi Uzmanı<br/>Katkı pozisyonu: İlgili veri sahibi birim sorumlusu / teknik uzman<br/>Form/kayıt: CKK.FR.015 / aylık veri seti<br/>Adım çıktısı: Aylık veri seti"]
     N1 --> N2
-    N3["P21.3: Tutarlılık, eksik kayıt ve tekrar iş analizi<br/>Sorumlu birim: SMÇVB<br/>Pozisyon: Koordinasyon Birim Sorumlusu / Süreç-Veri Kalitesi Uzmanı<br/>Katkı pozisyonu: İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Form/kayıt: CKK.FR.015 / veri kalite kontrolü<br/>Adım çıktısı: Veri kalite kontrolü"]
+    N3["P21.3: Tutarlılık, eksik kayıt ve tekrar iş analizi<br/>Sorumlu birim: SMÇVB<br/>Pozisyon: Koordinasyon Birim Sorumlusu / Süreç-Veri Kalitesi Uzmanı<br/>Katkı pozisyonu: İlgili veri sahibi birim sorumlusu / teknik uzman<br/>Form/kayıt: CKK.FR.015 / veri kalite kontrolü<br/>Adım çıktısı: Veri kalite kontrolü"]
     N2 --> N3
-    N4["P21.4: Süre, maliyet, hacim, kapasite ve şikâyet göstergelerini hesaplama<br/>Sorumlu birim: SMÇVB<br/>Pozisyon: Koordinasyon Birim Sorumlusu / Süreç-Veri Kalitesi Uzmanı<br/>Katkı pozisyonu: İMİŞ ilgili süreç koordinatörü / yetkili kayıt görevlisi<br/>Form/kayıt: CKK.FR.015 / performans panosu<br/>Adım çıktısı: Performans panosu"]
+    N4["P21.4: Süre, maliyet, hacim, kapasite ve şikâyet göstergelerini hesaplama<br/>Sorumlu birim: SMÇVB<br/>Pozisyon: Koordinasyon Birim Sorumlusu / Süreç-Veri Kalitesi Uzmanı<br/>Katkı pozisyonu: İlgili veri sahibi birim sorumlusu / teknik uzman<br/>Form/kayıt: CKK.FR.015 / performans panosu<br/>Adım çıktısı: Performans panosu"]
     N3 --> N4
-    N5["P21.5: Kök neden ve düzeltici iş sahibi/tarihini belirleme<br/>Sorumlu birim: Süreç sahibi şube müdürü<br/>Pozisyon: İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Katkı pozisyonu: Daire Başkanı<br/>Form/kayıt: CKK.FR.013 / iyileştirme kaydı<br/>Adım çıktısı: Terminli iyileştirme kaydı"]
+    N5["P21.5: Kök neden ve düzeltici iş sahibi/tarihini belirleme<br/>Sorumlu birim: Süreç sahibi şube müdürü<br/>Pozisyon: İlgili süreç sahibi Şube Müdürü<br/>Katkı pozisyonu: Koordinasyon Birim Sorumlusu / Süreç-Veri Kalitesi Uzmanı<br/>Form/kayıt: CKK.FR.013 / iyileştirme kaydı<br/>Adım çıktısı: Terminli iyileştirme kaydı"]
     N4 --> N5
     N6["P21.6: Kapanış kanıtı, hedef revizyonu ve raporlama<br/>Sorumlu birim: DB<br/>Pozisyon: Daire Başkanı<br/>Katkı pozisyonu: Koordinasyon Birim Sorumlusu / Süreç-Veri Kalitesi Uzmanı<br/>Form/kayıt: CKK.FR.015 / kapanış kanıtı<br/>Adım çıktısı: Dönem raporu ve karar"]
     N5 --> N6
-    N7["P21.7: Alt süreç<br/>Sorumlu birim: Süreç yürütücüsü<br/>Pozisyon: İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Katkı pozisyonu: İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Form/kayıt: Süreç adım kaydı / ilgili resmî sistem<br/>Adım çıktısı: Yetkili karar veya onay"]
-    N6 --> N7
-    N8["P21.8: ID-01 Satın alma dosyası<br/>Sorumlu birim: İMİŞ satın alma koordinasyonu<br/>Pozisyon: İMİŞ ilgili süreç koordinatörü / yetkili kayıt görevlisi<br/>Katkı pozisyonu: İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Form/kayıt: Süreç adım kaydı / ilgili resmî sistem<br/>Adım çıktısı: Harcama yetkilisi, ihale/satın alma yetkilisi ve komisyon (görevine göre)"]
-    N7 --> N8
-    N9["P21.9: ID-02 Sözleşme, hakediş ve ödeme dosyası<br/>Sorumlu birim: İMİŞ sözleşme ve ödeme evrak takibi<br/>Pozisyon: İMİŞ ilgili süreç koordinatörü / yetkili kayıt görevlisi<br/>Katkı pozisyonu: İMİŞ ilgili süreç koordinatörü / yetkili kayıt görevlisi<br/>Form/kayıt: Süreç adım kaydı / ilgili resmî sistem<br/>Adım çıktısı: Muayene-kabul/hakediş komisyonu; harcama yetkilisi; ödeme Mali Hizmetler"]
-    N8 --> N9
-    N10["P21.10: ID-03 Bütçe, performans ve faaliyet raporu<br/>Sorumlu birim: İMİŞ konsolidasyon<br/>Pozisyon: İMİŞ ilgili süreç koordinatörü / yetkili kayıt görevlisi<br/>Katkı pozisyonu: Koordinasyon Birim Sorumlusu / Süreç-Veri Kalitesi Uzmanı<br/>Form/kayıt: Süreç adım kaydı / ilgili resmî sistem<br/>Adım çıktısı: Daire Başkanı ve yetkili üst mali/stratejik makamlar"]
-    N9 --> N10
-    N11["P21.11: ID-04 EBYS, evrak ve arşiv<br/>Sorumlu birim: İMİŞ kayıt ve süre takibi<br/>Pozisyon: İMİŞ ilgili süreç koordinatörü / yetkili kayıt görevlisi<br/>Katkı pozisyonu: İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Form/kayıt: Süreç adım kaydı / ilgili resmî sistem<br/>Adım çıktısı: Yetkili imza makamı"]
-    N10 --> N11
-    N12["P21.12: ID-05 Taşınır ve zimmet<br/>Sorumlu birim: İMİŞ taşınır kayıt yetkilisi<br/>Pozisyon: İMİŞ ilgili süreç koordinatörü / yetkili kayıt görevlisi<br/>Katkı pozisyonu: İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Form/kayıt: Süreç adım kaydı / ilgili resmî sistem<br/>Adım çıktısı: Taşınır mevzuatına göre yetkili kişiler"]
-    N11 --> N12
-    N13["P21.13: ID-06 Kontrollü doküman revizyonu<br/>Sorumlu birim: İMİŞ sürüm ve dağıtım kaydı<br/>Pozisyon: İMİŞ ilgili süreç koordinatörü / yetkili kayıt görevlisi<br/>Katkı pozisyonu: Koordinasyon Birim Sorumlusu / Süreç-Veri Kalitesi Uzmanı<br/>Form/kayıt: Süreç adım kaydı / ilgili resmî sistem<br/>Adım çıktısı: Mevzuat ve imza/onay düzenine göre yetkili makam"]
-    N12 --> N13
-    N14["P21.14: ID-07 Daire aracı görevi<br/>Sorumlu birim: İMİŞ talep ve görev emri takibi<br/>Pozisyon: İMİŞ ilgili süreç koordinatörü / yetkili kayıt görevlisi<br/>Katkı pozisyonu: İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Form/kayıt: Süreç adım kaydı / ilgili resmî sistem<br/>Adım çıktısı: Yetkili amir ve araç tahsis yetkilisi"]
-    N13 --> N14
 ```
-
 ### ID-01 — Satın alma ihtiyacı ve dosya hazırlığı
 **Süreç sahibi:** İdari ve Mali İşler Şefliği – Satın Alma Dosyası Koordinasyonu.
 **Not:** Harcama, teknik kabul, imza ve ödeme yetkileri yetkili makam ve komisyonlarda kalır.
