@@ -141,3 +141,18 @@ Aşağıdaki göstergelerde **veri sahibi** ilgili teknik birimdir; SMÇVB veri 
 | P23 | ÇYİ + karar sahibi teknik birim | Kurul kararlarının sorumlu/terminle dağıtımı; belediye yükümlülüğü zamanında kapanışı |
 
 Adım bazında sorumlu, katkı veren kurum, kayıt ve karar kapısı için [Süreç Adımları ve Sorumluluk Matrisi](06_Surec_Adim_Sorumluluk_Matrisi.md) esas alınır. Yeni kurulan P22 ve P23 de aylık yönetim izlemesine dahil edilir.
+
+
+## İdari ve mali işler göstergeleri
+
+| Alt süreç | Gösterge | Veri kaynağı / gözden geçirme |
+|---|---|---|
+| ID-01 Satın alma dosyası | İlk sunumda tam dosya oranı; ihtiyaçtan dosya devrine kadar geçen süre; iptal/yenileme ve rekabet göstergeleri | EBYS/EKAP ve CKK.FR.024; aylık/üç aylık |
+| ID-02 Sözleşme/hakediş | Teminat ve kilometre taşı uyarılarının zamanında yapılması; eksik/iadeli ödeme dosyası; onaylı teknik gerçekleşme ile hakediş uyumu | Sözleşme ve hakediş kayıtları; aylık |
+| ID-03 Bütçe/performans | Zamanında veri sunma; hedef ve ödenek gerçekleşmesi; rapor düzeltme sayısı | CKK.FR.015 ve yetkili mali sistem; aylık/üç aylık |
+| ID-04 EBYS/arşiv | Süresinde cevaplanan evrak; yanlış havale; açık/gecikmiş iş; arşiv dosya tamlığı | EBYS; aylık |
+| ID-05 Taşınır | TİF kayıt süresi; zimmet tamlığı; sayım farkı ve fark kapanış süresi | Taşınır sistemi ve sayım tutanağı; dönemsel |
+| ID-06 Doküman revizyonu | Eski sürüm kullanımı; değişiklikten duyuruya geçen süre; etkilenen personele bildirim tamlığı | QDMS/EBYS ve CKK.FR.017; üç aylık |
+| ID-07 Araç görevi | Onaylı görev kaydı tamlığı; kilometre/yakıt/teslim bilgisi tamlığı; iptal ve olay kayıtlarının kapanması | Taşıt sistemi/CKK.FR.028; aylık |
+
+Hedef oranlar ilk ölçüm dönemi tamamlanıp mevcut değerler doğrulandıktan sonra yönetimce belirlenir. Merkezi Destek Hizmetleri veya Mali Hizmetler sistemlerinde tutulan verilerde kayıt sahibi ilgili dairedir.

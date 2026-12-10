@@ -308,3 +308,20 @@ Bu matris, süreç kataloğundaki üst düzey akışları adım sahibi, katkı v
 Önceki süreç setinde her adımın birim sahibi yeterince görünür değildi. Bu matris adım sahiplerini atamıştır. Ayrıca belediye tesislerinin çevre izin/uyum yaşam döngüsü ile Mahalli Çevre Kurulu karar takibi katalogda ayrı uçtan uca süreçler olarak açık değildi; P22 ve P23 olarak eklenmiştir. Depodaki eski görev tanımlarında sağlık/veteriner/vektör bağlantılı tarihî görev adları bulunabilir; yeni yapı yürürlüğe girdiğinde görev tanımları, imza yetkileri, hizmet sözleşmeleri ve süreç kartları aynı sınırlarla revize edilmelidir.
 
 **Kullanım:** Katalog sürecin amacı ve başlangıç/bitişini, bu matris adım sahipliği ve kayıtları, akış diyagramları ise ana karar yollarını gösterir. Süreç kartı kesinleşirken her satır için yasal süre, kullanılan mevcut D30.FR formu/sistem alanı, saklama yeri ve imza makamı ilgili mevzuatla teyit edilir.
+
+
+## İdari ve Mali İşler alt süreçleri — görev ve kayıt eşlemesi
+
+İMİŞ, dairenin idari koordinasyonunu yürütür; teknik işin, yetkili harcama makamının, komisyonun ve Mali Hizmetlerin yasal sorumluluğunu devralmaz. Aşağıdaki matris [ID-01–ID-07 süreç kartları](07_Idari_Mali_Isler_Surecleri.md) ile birlikte okunur.
+
+| Alt süreç | Süreç yürütücüsü | Teknik/iş sahibi | Yetkili karar veya onay | Asgari kayıt/form |
+|---|---|---|---|---|
+| ID-01 Satın alma dosyası | İMİŞ satın alma koordinasyonu | İhtiyaç sahibi teknik şube | Harcama yetkilisi, ihale/satın alma yetkilisi ve komisyon (görevine göre) | CKK.FR.016 ihtiyaç ve teknik kapsam; CKK.FR.024 dosya tamlık kontrolü; EBYS/EKAP kaydı |
+| ID-02 Sözleşme, hakediş ve ödeme dosyası | İMİŞ sözleşme ve ödeme evrak takibi | Sözleşme sahibi teknik şube; kontrol teşkilatı | Muayene-kabul/hakediş komisyonu; harcama yetkilisi; ödeme Mali Hizmetler | CKK.FR.025 sözleşme takibi; CKK.FR.010 teknik gerçekleşme/hakediş; resmî kabul ve ödeme kayıtları |
+| ID-03 Bütçe, performans ve faaliyet raporu | İMİŞ konsolidasyon | Her hedef ve hizmet için ilgili teknik şube; SMÇVB veri koordinasyonu | Daire Başkanı ve yetkili üst mali/stratejik makamlar | CKK.FR.015; EBYS ve bütçe/performans sistemi kayıtları |
+| ID-04 EBYS, evrak ve arşiv | İMİŞ kayıt ve süre takibi | Konu sahibi şube | Yetkili imza makamı | EBYS ana kaydı; başvuru işlerinde CKK.FR.001; takip çizelgesi CKK.FR.026 |
+| ID-05 Taşınır ve zimmet | İMİŞ taşınır kayıt yetkilisi | Teslim alan/kullanan teknik şube | Taşınır mevzuatına göre yetkili kişiler | CKK.FR.027 yardımcı kontrol; resmî TİF ve taşınır kayıt sistemi |
+| ID-06 Kontrollü doküman revizyonu | İMİŞ sürüm ve dağıtım kaydı | Dokümanın süreç sahibi; P02 koordinasyonunda SMÇVB | Mevzuat ve imza/onay düzenine göre yetkili makam | CKK.FR.017; QDMS/EBYS revizyon ve dağıtım kaydı |
+| ID-07 Daire aracı görevi | İMİŞ talep ve görev emri takibi | Görevi talep eden teknik şube; araç havuzu merkezîyse Destek Hizmetleri | Yetkili amir ve araç tahsis yetkilisi | CKK.FR.028 yardımcı görev kaydı; varsa resmî taşıt görev emri sistemi |
+
+**Görev ayrılığı:** İhtiyaç sahibi birim teknik şartname ve gerçekleşme kanıtını hazırlar; İMİŞ idari dosya tamlığını izler; ihale/harcama yetkilisi, komisyon ve Mali Hizmetler kendi mevzuat görevlerini yürütür. Bir personel aynı dosyada birbiriyle bağdaşmayan talep, teklif değerlendirme, teknik kontrol/kabul ve ödeme görevlerini üstlenmemelidir.

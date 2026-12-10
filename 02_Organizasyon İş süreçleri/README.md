@@ -35,6 +35,7 @@ flowchart LR
 - [Görsel süreç akış diyagramları](05_Surec_Akis_Diyagramlari.md): P01–P21 süreçlerini ana akış ve kurumlar arası karar noktalarıyla görselleştirir.
 
 - [Süreç Kataloğu](02_Surec_Katalogu.md): Daire görevlerinin tamamı için süreç sahibi, tetikleyici, ana adımlar, ortak kurumlar ve kapanış çıktısı.
+- [İdari ve Mali İşler süreç kartları](07_Idari_Mali_Isler_Surecleri.md): ID-01–ID-07 süreçleri; şeflik, teknik birim, İnsan Kaynakları, Destek Hizmetleri ve Mali Hizmetler arasındaki adım ve yetki sınırları.
 - [Birimler ve kurumlar arası ortak iş akışları](03_Ortak_Is_ve_Kurumlar_Arasi_Akislar.md): Şubeler, diğer daireler, il müdürlükleri, Bakanlıklar ve diğer paydaşlarla çalışmanın arayüzleri.
 - [Süreç kontrolü, göstergeler ve uygulama sırası](04_Surec_Kontrol_KPI_ve_Uygulama.md): Süreç formları, kontrol kapıları, performans göstergeleri, gecikme yönetimi ve uygulanabilir geçiş planı.
 - [Çevre-Ulaşım ortak işleri](../03%20%C3%87evre-Ula%C5%9F%C4%B1m%20Ortak/README.md): Ulaşım süreç kodları ve pozisyonlarıyla ayrıntılı eşleştirme.
@@ -73,4 +74,4 @@ Süreç seti P01–P23 olarak güncellenmiştir. Her adımın sorumlu şube/biri
 
 ## Süreç formları
 
-P01–P23 süreç adımlarına bağlı doldurulabilir form taslakları [04 Formlar](../04%20Formlar/README.md) klasöründedir. Form kataloğu her formu süreç kodu, kullanım adımı, sorumlu birim ve kayıt çıktısıyla eşleştirir. Taslak kodları resmi doküman numarası değildir; yayımlamadan önce mevcut D30.FR kayıtları ve doküman kontrol sistemiyle mükerrerlik kontrolü yapılmalıdır.
+P01–P23 süreç adımlarına ve ilgili idari-mali alt süreçlere bağlı doldurulabilir form taslakları [04 Formlar](../04%20Formlar/README.md) klasöründedir. Form kataloğu her formu süreç kodu, kullanım adımı, sorumlu birim ve kayıt çıktısıyla eşleştirir. Taslak kodları resmi doküman numarası değildir; yayımlamadan önce mevcut D30.FR kayıtları ve doküman kontrol sistemiyle mükerrerlik kontrolü yapılmalıdır.

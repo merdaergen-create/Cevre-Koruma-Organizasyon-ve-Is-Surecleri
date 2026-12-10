@@ -107,7 +107,12 @@ Bu dosya, [önerilen organizasyon şemasındaki](README.md) görev dağılımın
 ## Daire Başkanına bağlı koordinasyon
 
 ### İdari ve Mali İşler Şefliği
-Evrak, yazışma, arşiv, bütçe ve faaliyet raporu hazırlığı, satın alma/ihale koordinasyonu, taşınır kayıtları ve personel işlerini yürütür. Teknik şartname, muayene-kabul ve saha performansının sorumlusu ilgili şubedir.
+İşlevsel görev kümeleri (ayrı birim kuruluşu anlamına gelmez):
+- Bütçe, performans programı, gerçekleşme ve faaliyet raporu verilerini şubelerden toplar; teknik verinin sahibi ilgili süreç şubesidir.
+- Satın alma dosyasının idari hazırlık, takvim ve belge tamlığını koordine eder; ihtiyaç gerekçesi, teknik şartname, kabul ölçütü ve gerçekleşme kontrolü talep sahibi teknik birimde kalır.
+- Sözleşme takvimi, teminat süresi, hakediş evrakı ve Mali Hizmetlere dosya devrini izler; teknik hakediş/kabul komisyonu ve ödeme yetkisini üstlenmez.
+- EBYS kayıt, süre, havale, arşiv, taşınır ve görevlendirme kayıtlarını yürütür; İnsan Kaynakları, Destek Hizmetleri, Bilgi İşlem ve Mali Hizmetlerle görev sınırında çalışır.
+- İdari görevler rol bazlı pozisyon kartlarına göre dağıtılır. Ayrıntı: [İdari ve Mali İşler pozisyon görev tanımları](04_Idari_Mali_Isler_Pozisyon_Gorev_Tanimlari.md).
 
 ### Strateji, Mevzuat ve Çevresel Veri Koordinasyon Birimi
 Mevzuat takip çizelgesi, yıllık iş programı, performans göstergeleri, risk kayıtları, süreç envanteri ve çevresel veri koordinasyonunu sağlar. Başvuru ve şikâyetleri doğru şubeye yönlendirir ve sonuçlanma sürelerini raporlar.

@@ -4,7 +4,7 @@ Bu klasördeki formlar, önerilen organizasyon yapısına göre önce **daire or
 
 ## Kullanım ve doküman kontrolü
 
-- **CKK.FR.001_0–CKK.FR.023_0** kodları taslak referans kodlarıdır; resmi doküman kodu veya yürürlükteki belediye form numarası değildir. Yayımlamadan önce D30.FR/QDMS envanteriyle mükerrerlik kontrolü, resmi kod, sürüm, onay, saklama ve imza kuralları uygulanmalıdır.
+- **CKK.FR.001_0–CKK.FR.028_0** kodları taslak referans kodlarıdır; resmi doküman kodu veya yürürlükteki belediye form numarası değildir. Yayımlamadan önce D30.FR/QDMS envanteriyle mükerrerlik kontrolü, resmi kod, sürüm, onay, saklama ve imza kuralları uygulanmalıdır.
 - Mevcut onaylı form veya bilgi sistemi kaydı aynı amacı karşılıyorsa mevcut kontrollü kayıt kullanılır; taslak form eski formun yerine kendiliğinden geçmez.
 - **D37.FR.099** ve **D37.FR.101** Ulaşım Dairesi kaynak deposundan kopyalanmış mevcut formlardır. Kopyalar düzenlenmemelidir; en güncel sürüm Ulaşım deposu ve ilgili Ulaşım biriminden teyit edilir.
 - Genel formlara sadece iş için gerekli kişisel/veri alanları yazılır. Özel nitelikli sağlık verisi toplanmaz.
@@ -18,22 +18,27 @@ Bu klasördeki formlar, önerilen organizasyon yapısına göre önce **daire or
 |---|---|---|
 | [CKK.FR.004_Saha_Inceleme_ve_Kanit.md](00_Daire_Ortak/00_Cok_Birimli_Saha_Kontrol_ve_Iyilestirme/CKK.FR.004_Saha_Inceleme_ve_Kanit.md) | Saha İnceleme ve Kanıt — P07/P13/P17/P18/P20; her teknik saha birimi kendi kaydını üretir. |
 | [CKK.FR.013_Olay_Uygunsuzluk_Duzeltici_Faaliyet.md](00_Daire_Ortak/00_Cok_Birimli_Saha_Kontrol_ve_Iyilestirme/CKK.FR.013_Olay_Uygunsuzluk_Duzeltici_Faaliyet.md) | Olay, Uygunsuzluk ve Düzeltici Faaliyet — P07/P20/P21; olay/süreç sahibi şube. |
-| [CKK.FR.015_Yillik_Plan_Aylik_Performans.md](00_Daire_Ortak/00_Cok_Birimli_Saha_Kontrol_ve_Iyilestirme/CKK.FR.015_Yillik_Plan_Aylik_Performans.md) | Yıllık Plan ve Aylık Performans — P01/P21, ÇU-05; SMÇVB, İMİŞ ve veri sahibi birimler. |
+| [CKK.FR.015_Yillik_Plan_Aylik_Performans.md](00_Daire_Ortak/00_Cok_Birimli_Saha_Kontrol_ve_Iyilestirme/CKK.FR.015_Yillik_Plan_Aylik_Performans.md) | Yıllık Plan ve Aylık Performans — P01/P21, ÇU-05, ID-03; SMÇVB, İMİŞ ve veri sahibi birimler. |
 
 ### 1.2 Strateji, mevzuat ve çevresel veri koordinasyonu
 
 | Form | Süreç / kullanım adımı | Ana sahip ve ortak kullanıcılar |
 |---|---|---|
 | [CKK.FR.001_Basvuru_ve_Is_Havale_Formu.md](00_Daire_Ortak/01_Strateji_Mevzuat_ve_Cevresel_Veri/CKK.FR.001_Basvuru_ve_Is_Havale_Formu.md) | Başvuru ve İş Havale — P03; SMÇVB. |
-| [CKK.FR.017_Mevzuat_Yetki_Dokuman_Degisikligi.md](00_Daire_Ortak/01_Strateji_Mevzuat_ve_Cevresel_Veri/CKK.FR.017_Mevzuat_Yetki_Dokuman_Degisikligi.md) | Mevzuat, Yetki ve Doküman Değişikliği — P02; SMÇVB ve etkilenen birim. |
+| [CKK.FR.017_Mevzuat_Yetki_Dokuman_Degisikligi.md](00_Daire_Ortak/01_Strateji_Mevzuat_ve_Cevresel_Veri/CKK.FR.017_Mevzuat_Yetki_Dokuman_Degisikligi.md) | Mevzuat, Yetki ve Doküman Değişikliği — P02/ID-06; SMÇVB ve etkilenen birim, İMİŞ sürüm/dağıtım kaydı. |
 
 ### 1.3 İdari ve mali işler, satın alma ve eğitim
 
 | Form | Süreç / kullanım adımı | Ana sahip ve ortak kullanıcılar |
 |---|---|---|
-| [CKK.FR.010_Teknik_Gerceklesme_ve_Hakedis.md](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.010_Teknik_Gerceklesme_ve_Hakedis.md) | Teknik Gerçekleşme ve Hakediş — P04/P18, ÇU-04; teknik sahibi ilgili şube, idari dosya İMİŞ. |
-| [CKK.FR.014_Egitim_Materyal_Talep_Teslim.md](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.014_Egitim_Materyal_Talep_Teslim.md) | Eğitim ve Materyal Talep-Teslim — P05/P19; İMİŞ/İnsan Kaynakları ve içerik sahibi birim. |
-| [CKK.FR.016_Satin_Alma_Ihtiyac_ve_Teknik_Kabul.md](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.016_Satin_Alma_Ihtiyac_ve_Teknik_Kabul.md) | Satın Alma İhtiyaç ve Teknik Kabul — P04, ÇU-04; talep sahibi teknik birim. |
+| [CKK.FR.010_Teknik_Gerceklesme_ve_Hakedis.md](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.010_Teknik_Gerceklesme_ve_Hakedis.md) | Teknik Gerçekleşme ve Hakediş — P04/P18, ÇU-04, ID-02; teknik sahibi ilgili şube/komisyon, idari dosya ve Mali Hizmetlere devir İMİŞ. |
+| [CKK.FR.014_Egitim_Materyal_Talep_Teslim.md](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.014_Egitim_Materyal_Talep_Teslim.md) | Eğitim ve Materyal Talep-Teslim — P05/P19; İMİŞ koordinasyonu, İnsan Kaynakları ve içerik sahibi teknik birim. |
+| [CKK.FR.016_Satin_Alma_Ihtiyac_ve_Teknik_Kabul.md](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.016_Satin_Alma_Ihtiyac_ve_Teknik_Kabul.md) | Satın Alma İhtiyaç ve Teknik Kabul — P04/ÇU-04, ID-01/02; talep ve teknik kabul sahibi ilgili şube, idari dosya koordinasyonu İMİŞ. |
+| [CKK.FR.024_Satin_Alma_Dosya_Tamlik_Kontrol.md](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.024_Satin_Alma_Dosya_Tamlik_Kontrol.md) | Satın alma dosya tamlık kontrolü — ID-01/P04; İMİŞ dosya kontrolü, teknik şartname ve gerekçe sahibi talep birimi. |
+| [CKK.FR.025_Sozlesme_Teminat_Takip.md](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.025_Sozlesme_Teminat_Takip.md) | Sözleşme, teminat ve kilometre taşı takibi — ID-02/P04/P18; İMİŞ takip, teknik gerçekleşme sahibi ilgili şube. |
+| [CKK.FR.026_EBYS_Evrak_Sure_ve_Kapanis_Takip.md](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.026_EBYS_Evrak_Sure_ve_Kapanis_Takip.md) | EBYS evrak süre ve kapanış takibi — ID-04/P03; EBYS asıl kayıt sistemi, form yardımcı çizelgedir. |
+| [CKK.FR.027_Tasinir_Zimmet_Devir_Sayim_Kontrol.md](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.027_Tasinir_Zimmet_Devir_Sayim_Kontrol.md) | Taşınır, zimmet, devir ve sayım kontrolü — ID-05; resmî TİF ve taşınır kayıt sistemi saklıdır. |
+| [CKK.FR.028_Daire_Araci_Gorev_Emri_Takip.md](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.028_Daire_Araci_Gorev_Emri_Takip.md) | Daire hizmet aracı görev ve kapanış kaydı — ID-07; araç tahsisi merkezî ise Destek Hizmetleriyle birlikte kullanılır. |
 
 ## 2. Çevre Yönetimi ve Uyum Şube Müdürlüğü
 
@@ -116,6 +121,8 @@ Bu klasördeki formlar, önerilen organizasyon yapısına göre önce **daire or
 |---|---|---|
 | [D37.FR.099_0_Yol_Daraltma_Muracaat_Dilekcesi.docx](05_Cevre_Ulasim_Ortak/02_Ulasim_Kaynak_Formlari/D37.FR.099_0_Yol_Daraltma_Muracaat_Dilekcesi.docx) | D37.FR.099 Yol Daraltma Müracaat Dilekçesi — ÇU-02 resmi başvuru eki; Ulaşım TP-03 form sahibi. |  Ulaşım TP-03 form sahibi. |
 | [D37.FR.101_0_Yol_Daraltma_Muracaat_Dilekcesi_Gunluk_Calisma.docx](05_Cevre_Ulasim_Ortak/02_Ulasim_Kaynak_Formlari/D37.FR.101_0_Yol_Daraltma_Muracaat_Dilekcesi_Gunluk_Calisma.docx) | D37.FR.101 Günlük Çalışma — ÇU-02 günlük saha uygulama eki; Ulaşım TP-03 form sahibi. |  Ulaşım TP-03 form sahibi. |
+
+ID-03 bütçe/performance için mevcut CKK.FR.015, ID-06 doküman revizyonu için CKK.FR.017 kullanılır; yeni form oluşturulmamıştır. ID-04'te CKK.FR.001 yalnız başvuru kaydı/havalesi içindir; EBYS asıl/resmî kayıttır. CKK.FR.010 teknik gerçekleşme/hakediş, CKK.FR.025 ise sözleşme takvimi ve teminat takibi içindir. Yeni CKK.FR.024–028 kodları taslak referanstır; yayımdan önce D30.FR/QDMS mükerrerlik kontrolü gerekir.
 
 ## Formların süreç adımlarıyla ilişkisi
 

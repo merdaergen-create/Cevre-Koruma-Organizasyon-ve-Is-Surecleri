@@ -1,7 +1,7 @@
 # Süreç Akış Diyagramları
 ## Organizasyon İş Süreçleri — görsel görünüm
 
-Bu haritalar [süreç kataloğundaki](02_Surec_Katalogu.md) P01–P21 kayıtlarını görsel olarak tamamlar. Her akışta süreç sahibi ilgili süreç kartındaki şubedir. İç veya dış kurum katkısı karar yetkisini kendiliğinden devretmez.
+Bu haritalar [süreç kataloğundaki](02_Surec_Katalogu.md) P01–P23 kayıtlarını görsel olarak tamamlar. Her akışta süreç sahibi ilgili süreç kartındaki şubedir. İMİŞ'in ID-01–ID-07 alt süreçleri ile rol bazlı görseller [İdari ve Mali İşler Süreç Kartları](07_Idari_Mali_Isler_Surecleri.md) dosyasındadır. İç veya dış kurum katkısı karar yetkisini kendiliğinden devretmez.
 
 ## 1. Ortak başvuru, yetki kontrolü ve kapanış
 **Kapsam:** P03, P06, P07. **Süreç sahibi:** Başvurunun konusundaki teknik şube; başvuru kaydı ve süre takibi koordinasyon biriminde.

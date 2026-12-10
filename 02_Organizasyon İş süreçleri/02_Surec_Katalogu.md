@@ -205,3 +205,10 @@ Adım bazında sorumlular [Süreç Adımları ve Sorumluluk Matrisi](06_Surec_Ad
 - **P06:** belediye kurum görüşü ile yetkili idarenin ÇED kararı birbirinden ayrılmıştır.
 
 Bu belge operasyon tasarımıdır. Yasal süre, imza/harcama yetkisi, güncel yetki devri, kullanılan form kodu ve resmi kurul sekretaryası uygulamaya geçmeden kurumun yürürlükteki mevzuat ve yetki belgeleriyle doğrulanmalıdır.
+
+
+## İdari ve mali işler alt süreçleri
+
+İdari ve Mali İşler Şefliğinin işleri yedi izlenebilir alt süreçte ayrıntılandırılmıştır: **ID-01** satın alma dosyası; **ID-02** sözleşme, hakediş ve ödeme dosyası; **ID-03** bütçe, performans ve faaliyet raporu; **ID-04** EBYS, evrak süresi ve arşiv; **ID-05** taşınır, ambar ve zimmet; **ID-06** kontrollü doküman revizyonu; **ID-07** daire hizmet aracı talep ve görev kaydı. Adımlar, süreç sahipleri, katkı verenler, kontrol noktaları, kayıtlar ve formlar [İdari ve Mali İşler Süreç Kartları](07_Idari_Mali_Isler_Surecleri.md) dosyasındadır.
+
+ID-01/02 mevcut P04'ün idari dosya ve sözleşme safhalarını; ID-03 P01/P21'i; ID-04 P03'ün evrak/süre/arşiv arayüzünü; ID-05 taşınır destek akışını; ID-06 P02'yi; ID-07 ise yalnız daire araç görevlendirme kaydını ayrıntılandırır. Aynı işi iki ayrı süreç gibi raporlamamak için ana P kodları korunur; ID kodları İMİŞ iş adımlarının alt süreç referansıdır.

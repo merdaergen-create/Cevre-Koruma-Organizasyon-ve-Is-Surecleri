@@ -64,7 +64,7 @@ Büyükşehir sorumluluk alanındaki cadde ve bulvarların temizlik programını
 
 ### İdari ve Mali İşler Şefliği
 
-Evrak, yazışma, dosyalama, bütçe ve performans programı hazırlığı, satın alma ve ihale koordinasyonu, taşınır kayıtları, personel ve idari işleri yürütür. Teknik şartname, muayene-kabul ve saha performansı sorumluluğu hizmeti yürüten şubede kalır.
+Evrak, bütçe-performans, satın alma dosyası koordinasyonu, sözleşme takibi, taşınır kayıtları ve idari destek işlevlerini yürütür. İşler bütçe-performans; satın alma-sözleşme-ödeme dosyası; EBYS-arşiv-taşınır-personel koordinasyonu kümelerinde dağıtılır. Bunlar ayrı şube/birim kuruluşu değil, işlevsel görev alanlarıdır. Teknik ihtiyaç, şartname, işin kontrolü ve teknik kabul talep sahibi teknik şubede; ihale/harcama onayı, komisyon kararı ve ödeme ise mevzuata göre yetkili makam/komisyon/Mali Hizmetlerdedir. Ayrıntılı görevler için [pozisyon görev tanımları](04_Idari_Mali_Isler_Pozisyon_Gorev_Tanimlari.md) ve [idari-mali süreç kartları](../02%20Organizasyon%20%C4%B0%C5%9F%20s%C3%BCre%C3%A7leri/07_Idari_Mali_Isler_Surecleri.md) esas alınır.
 
 ### Strateji, Mevzuat ve Çevresel Veri Koordinasyon Birimi
 
