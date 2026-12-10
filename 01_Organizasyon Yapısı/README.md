@@ -106,3 +106,8 @@ Mevzuat takip çizelgesi, daire geneli iş programı, performans göstergeleri, 
 - [ABB Çevre Koruma ve Kontrol teşkilat sayfası](https://www.ankara.bel.tr/teskilat-semasi/cevre-koruma-ve-kontrol-dairesi-baskanligi-14)
 
 Detaylı görev, mevzuat sınırları ve resmileştirme kontrol listesi: [Görev sınırları ve mevzuat matrisi](03_Gorev_Sinirları_ve_Mevzuat_Matrisi.md).
+
+
+## Görev tanımları
+
+Organizasyon şeması, süreç sahipliği ve birim görevleri için [05 Organizasyon Görev Tanımları](../05%20Organizasyon%20G%C3%B6rev%20Tan%C4%B1mlar%C4%B1/README.md) klasöründeki rol profilleri esas alınır. Bu profiller işlevsel öneridir; teşkilat, kadro ve imza yetkisi resmî onayla belirlenir.
