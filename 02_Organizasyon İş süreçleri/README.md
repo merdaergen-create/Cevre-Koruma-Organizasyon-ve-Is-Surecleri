@@ -32,7 +32,7 @@ flowchart LR
 
 ## Klasör içeriği
 
-- [Görsel süreç akış diyagramları](05_Surec_Akis_Diyagramlari.md): P01–P21 süreçlerini ana akış ve kurumlar arası karar noktalarıyla görselleştirir.
+- [Görsel süreç akış diyagramları](05_Surec_Akis_Diyagramlari.md): P01–P23 ile ID-01–ID-07 süreçlerini adım, sorumlu birim, görevli pozisyon, kullanılan form/kayıt ve adım çıktısı ile görselleştirir.
 
 - [Süreç Kataloğu](02_Surec_Katalogu.md): Daire görevlerinin tamamı için süreç sahibi, tetikleyici, ana adımlar, ortak kurumlar ve kapanış çıktısı.
 - [05 Organizasyon Görev Tanımları](../05%20Organizasyon%20G%C3%B6rev%20Tan%C4%B1mlar%C4%B1/README.md): P01–P23 ve ID-01–ID-07 adımlarındaki pozisyon sorumlulukları, yetki sınırları ve süreç-form eşlemesi.
@@ -68,7 +68,7 @@ flowchart LR
 Süreç seti P01–P23 olarak güncellenmiştir. Her adımın sorumlu şube/birim, katkı veren iç/dış paydaş, üretilmesi gereken kayıt ve karar kapısı [Süreç Adımları ve Sorumluluk Matrisi](06_Surec_Adim_Sorumluluk_Matrisi.md) dosyasındadır. P22 belediye tesislerinin çevre yönetimi/izin uyumunu; P23 Mahalli Çevre Kurulu gündem ve karar uygulama takibini kapsar.
 
 - [Süreç adımları ve sorumluluk matrisi](06_Surec_Adim_Sorumluluk_Matrisi.md): P01–P23 için adım bazında görev, paydaş, kayıt ve karar sınırı.
-- [Birim sahipli görsel süreç akışları](05_Surec_Akis_Diyagramlari.md): P12, P14, P15, P16, P18, P22 ve P23'ün operasyonel karar yolları birim adıyla gösterilir.
+- [Pozisyon ve form bilgili görsel süreç akışları](05_Surec_Akis_Diyagramlari.md): P12, P14, P15, P16, P18, P22 ve P23'ün operasyonel karar yolları birim adıyla gösterilir.
 
 **Okuma sırası:** 02 katalog (sürecin amacı ve kapsamı) → 06 matris (her adımın sahibi ve kaydı) → 05 görseller (karar ve geri dönüş yolları) → 03 kurum arayüzleri (ortakların görev/karar sınırı) → 04 KPI/uygulama (ölçme ve devreye alma).
 
