@@ -2,7 +2,7 @@
 
 **Süreç:** P01/P21 · **Ortak süreç:** ÇU-05 / Ulaşım ID-03  
 **Kullanım adımı:** Yıllık hedef/kaynak planı, dönemsel gerçekleşme, veri doğrulama, sapma ve aksiyon  
-**Koordinasyon:** SMÇVB · **Bütçe:** İMİŞ/Mali Hizmetler · **Veri sahibi:** Her teknik süreç birimi
+**Gösterge/veri sözlüğü koordinasyonu:** SMÇVB · **Bütçe, performans ve raporlama konsolidasyonu:** Bütçe, Performans ve Faaliyet Raporlama Sorumlusu · **Bütçe teyidi:** Mali Hizmetler · **Veri sahibi:** Her teknik süreç birimi
 
 ## A. Yıllık plan
 | Süreç kodu/hedef | Gösterge ve tanım | Başlangıç değeri | Yıllık hedef | Bütçe/personel/araç ihtiyacı | Sorumlu birim |
