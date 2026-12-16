@@ -29,16 +29,20 @@ Bu klasördeki formlar, önerilen organizasyon yapısına göre önce **daire or
 
 ### 1.3 İdari ve mali işler, satın alma ve eğitim
 
-| Form | Süreç / kullanım adımı | Ana sahip ve ortak kullanıcılar |
+Bu formlar İMİŞ'in kayıt, idari dosya tamlığı ve takvim takibini destekler. Teknik gereksinim/şartname/kabul kanıtı talep sahibi şubeye; ihale ve harcama kararları yetkili makamlara; ödeme Mali Hizmetlere aittir.
+
+| Form | Kullanım süreci/adımı | Form sürecindeki sorumlu pozisyon |
 |---|---|---|
-| [CKK.FR.010_Teknik_Gerceklesme_ve_Hakedis.md](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.010_Teknik_Gerceklesme_ve_Hakedis.md) | Teknik Gerçekleşme ve Hakediş — P04/P18, ÇU-04, ID-02; teknik sahibi ilgili şube/komisyon, idari dosya ve Mali Hizmetlere devir İMİŞ. |
-| [CKK.FR.014_Egitim_Materyal_Talep_Teslim.md](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.014_Egitim_Materyal_Talep_Teslim.md) | Eğitim ve Materyal Talep-Teslim — P05/P19; İMİŞ koordinasyonu, İnsan Kaynakları ve içerik sahibi teknik birim. |
-| [CKK.FR.016_Satin_Alma_Ihtiyac_ve_Teknik_Kabul.md](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.016_Satin_Alma_Ihtiyac_ve_Teknik_Kabul.md) | Satın Alma İhtiyaç ve Teknik Kabul — P04/ÇU-04, ID-01/02; talep ve teknik kabul sahibi ilgili şube, idari dosya koordinasyonu İMİŞ. |
-| [CKK.FR.024_Satin_Alma_Dosya_Tamlik_Kontrol.md](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.024_Satin_Alma_Dosya_Tamlik_Kontrol.md) | Satın alma dosya tamlık kontrolü — ID-01/P04; İMİŞ dosya kontrolü, teknik şartname ve gerekçe sahibi talep birimi. |
-| [CKK.FR.025_Sozlesme_Teminat_Takip.md](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.025_Sozlesme_Teminat_Takip.md) | Sözleşme, teminat ve kilometre taşı takibi — ID-02/P04/P18; İMİŞ takip, teknik gerçekleşme sahibi ilgili şube. |
-| [CKK.FR.026_EBYS_Evrak_Sure_ve_Kapanis_Takip.md](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.026_EBYS_Evrak_Sure_ve_Kapanis_Takip.md) | EBYS evrak süre ve kapanış takibi — ID-04/P03; EBYS asıl kayıt sistemi, form yardımcı çizelgedir. |
-| [CKK.FR.027_Tasinir_Zimmet_Devir_Sayim_Kontrol.md](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.027_Tasinir_Zimmet_Devir_Sayim_Kontrol.md) | Taşınır, zimmet, devir ve sayım kontrolü — ID-05; resmî TİF ve taşınır kayıt sistemi saklıdır. |
-| [CKK.FR.028_Daire_Araci_Gorev_Emri_Takip.md](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.028_Daire_Araci_Gorev_Emri_Takip.md) | Daire hizmet aracı görev ve kapanış kaydı — ID-07; araç tahsisi merkezî ise Destek Hizmetleriyle birlikte kullanılır. |
+| [CKK.FR.015 Yıllık Plan ve Aylık Performans](00_Daire_Ortak/00_Cok_Birimli_Saha_Kontrol_ve_Iyilestirme/CKK.FR.015_Yillik_Plan_Aylik_Performans.md) | P01/P21 ve ID-03: bütçe, hedef, performans, faaliyet raporu ve dönemsel sapma | Bütçe, Performans ve Faaliyet Raporlama Sorumlusu; teknik veri sahibi ilgili şube |
+| [CKK.FR.010 Teknik Gerçekleşme ve Hakediş](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.010_Teknik_Gerceklesme_ve_Hakedis.md) | P04/P18 ve ID-02: gerçekleşme kanıtı ve hakediş dosyası | Teknik kontrol/kabul ilgili şube ve yetkili komisyon; idari dosya takibi Hakediş Dosya Koordinatörü |
+| [CKK.FR.014 Eğitim ve Materyal Talep-Teslim](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.014_Egitim_Materyal_Talep_Teslim.md) | P05/P19: ihtiyaç, içerik, materyal teslimi ve katılım/etki | Eğitim ve Yetkinlik Koordinasyon Sorumlusu; içerik sahibi teknik birim; personel kaydı İK |
+| [CKK.FR.016 Satın Alma İhtiyaç ve Teknik Kabul](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.016_Satin_Alma_Ihtiyac_ve_Teknik_Kabul.md) | P04 ve ID-01/02: teknik ihtiyaç ve teslim/kabul kanıtı | Teknik ihtiyaç/kabul sahibi ilgili şube; idari dosya koordinasyonu İhale ve Satın Alma Koordinatörü |
+| [CKK.FR.024 Satın Alma Dosyası Tamlık Kontrol](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.024_Satin_Alma_Dosya_Tamlik_Kontrol.md) | ID-01/P04: satın alma birimine devir öncesi belge tamlığı | İhale ve Satın Alma Koordinatörü |
+| [CKK.FR.025 Sözleşme, Teminat ve Kilometre Taşı Takip](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.025_Sozlesme_Teminat_Takip.md) | P04/ID-02: yükümlülük, süre, teminat ve kapanış | Sözleşme ve Teminat Takip Sorumlusu; teknik gerçekleşme ilgili şube |
+| [CKK.FR.026 EBYS Evrak Süre ve Kapanış Takip](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.026_EBYS_Evrak_Sure_ve_Kapanis_Takip.md) | P03/ID-04: havale, termin, gecikme, kapanış ve arşiv referansı | EBYS, Evrak ve Süre Takip Sorumlusu; cevap sahibi ilgili birim |
+| [CKK.FR.027 Taşınır, Zimmet, Devir ve Sayım](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.027_Tasinir_Zimmet_Devir_Sayim_Kontrol.md) | ID-05: taşınır/ambar, kullanıcı zimmeti, devir ve sayım farkı | Taşınır Kayıt ve Ambar Sorumlusu; teslim alan kullanıcı birim |
+| [CKK.FR.028 Daire Aracı Görev ve Kapanış](00_Daire_Ortak/02_Idari_Mali_Isler_Satin_Alma_ve_Egitim/CKK.FR.028_Daire_Araci_Gorev_Emri_Takip.md) | ID-07: talep, tahsis teyidi, teslim ve görev kapanışı | Daire Aracı Görev ve İdari Destek Koordinatörü; merkezî araç havuzu kendi tahsis yetkisiyle |
+
 
 ## 2. Çevre Yönetimi ve Uyum Şube Müdürlüğü
 
