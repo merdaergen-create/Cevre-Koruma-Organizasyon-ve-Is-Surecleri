@@ -2,7 +2,7 @@
 
 **Alt süreç:** ID-02 · **Ana süreç:** P04/P18  
 **Kullanım:** İmzalı sözleşme sonrası süre, teminat, rapor, kabul ve kapanış yükümlülüklerinin izlenmesi  
-**Takip sahibi:** İMİŞ · **Teknik gerçekleşme:** Sözleşme sahibi şube ve yetkili kontrol teşkilatı
+**Takip sahibi:** Sözleşme ve Teminat Takip Sorumlusu · **Teknik gerçekleşme:** Sözleşme sahibi şube ve yetkili kontrol teşkilatı
 
 ## A. Sözleşme kaydı
 
@@ -46,6 +46,6 @@
 ☐ Garanti ve açık yükümlülükler kayda alındı  
 ☐ Mali Hizmetler/EBYS kapanış referansı işlendi
 
-İMİŞ takip sorumlusu: __________  Teknik şube teyidi: __________  Tarih: __________
+Sözleşme ve Teminat Takip Sorumlusu: __________  Teknik şube teyidi: __________  Tarih: __________
 
 > Bu form sözleşme değişikliği, süre uzatımı, ceza/kesinti, kabul, ödeme veya teminat iade kararı değildir; yetkili kayıtları ve kararları izler.
