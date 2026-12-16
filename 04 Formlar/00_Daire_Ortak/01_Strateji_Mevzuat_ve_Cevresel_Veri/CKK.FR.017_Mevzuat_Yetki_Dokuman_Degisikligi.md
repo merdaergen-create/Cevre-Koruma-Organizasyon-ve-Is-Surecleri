@@ -1,8 +1,8 @@
 # CKK.FR.017_0 — Mevzuat, Yetki ve Doküman Değişikliği Takip Formu
 
 **Süreç:** P02 · **Kullanım adımı:** Yeni/değişen mevzuatı kaydetme, etki analizi, doküman güncelleme ve duyuru  
-**Koordinasyon:** Strateji, Mevzuat ve Çevresel Veri Koordinasyon Birimi (SMÇVB)  
-**Teknik sahip:** Etkilenen şube/birim · **Katkı:** Hukuk Müşavirliği, İMİŞ, Bilgi İşlem, ilgili Bakanlık/İl Müdürlüğü
+**Mevzuat ve etki koordinasyonu:** Strateji, Mevzuat ve Çevresel Veri Koordinasyon Birimi (SMÇVB)  
+**Teknik içerik sahibi:** Etkilenen şube/birim · **Revizyon kaydı ve kontrollü dağıtım:** Kontrollü Doküman ve Dağıtım Sorumlusu · **Katkı:** Hukuk Müşavirliği, Bilgi İşlem, ilgili Bakanlık/İl Müdürlüğü
 
 | Alan | Bilgi |
 |---|---|
