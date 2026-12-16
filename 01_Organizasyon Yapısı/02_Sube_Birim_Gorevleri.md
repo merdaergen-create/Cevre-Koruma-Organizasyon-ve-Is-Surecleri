@@ -107,13 +107,20 @@ Bu dosya, [önerilen organizasyon şemasındaki](README.md) görev dağılımın
 ## Daire Başkanına bağlı koordinasyon
 
 ### İdari ve Mali İşler Şefliği
-İşlevsel görev kümeleri (ayrı birim kuruluşu anlamına gelmez):
-- Bütçe, performans programı, gerçekleşme ve faaliyet raporu verilerini şubelerden toplar; teknik verinin sahibi ilgili süreç şubesidir.
-- Satın alma dosyasının idari hazırlık, takvim ve belge tamlığını koordine eder; ihtiyaç gerekçesi, teknik şartname, kabul ölçütü ve gerçekleşme kontrolü talep sahibi teknik birimde kalır.
-- Sözleşme takvimi, teminat süresi, hakediş evrakı ve Mali Hizmetlere dosya devrini izler; teknik hakediş/kabul komisyonu ve ödeme yetkisini üstlenmez.
-- EBYS kayıt, süre, havale, arşiv, taşınır ve görevlendirme kayıtlarını yürütür; İnsan Kaynakları, Destek Hizmetleri, Bilgi İşlem ve Mali Hizmetlerle görev sınırında çalışır.
-- İdari görevler rol bazlı pozisyon kartlarına göre dağıtılır. Ayrıntı: [İdari ve Mali İşler pozisyon görev tanımları](04_Idari_Mali_Isler_Pozisyon_Gorev_Tanimlari.md).
+İdari ve Mali İşler Şefliği, daire genelindeki idari koordinasyon ve kayıt desteğini yürütür. Aşağıdaki işlev kümeleri iş dağılımı içindir; ayrı şube/birim, norm kadro veya harcama/imza yetkisi kurmaz.
 
+**İşlev kümeleri ve sorumlu pozisyonlar**
+- **Bütçe, performans ve raporlama:** Bütçe, Performans ve Faaliyet Raporlama Sorumlusu; teknik veri her şubenin kendi sorumluluğundadır.
+- **Satın alma ve sözleşme koordinasyonu:** İhale ve Satın Alma Koordinatörü; Sözleşme ve Teminat Takip Sorumlusu. Teknik ihtiyaç, şartname ve kabul ölçütü ilgili şubededir.
+- **Hakediş dosyası ve ödeme evrakı:** Hakediş Dosya Koordinatörü. Teknik gerçekleşme ve kabul ilgili şube/kontrol teşkilatında, ödeme ise yetkili Mali Hizmetler ve harcama makamındadır.
+- **Taşınır ve ambar:** Taşınır Kayıt ve Ambar Sorumlusu; teslim alan birim kullanıcı ve fizikî varlığın sorumlusudur.
+- **EBYS, evrak ve süre takibi:** EBYS, Evrak ve Süre Takip Sorumlusu; konu ve cevap sahibi ilgili birimdir.
+- **Kontrollü doküman ve dağıtım:** Kontrollü Doküman ve Dağıtım Sorumlusu; teknik/mevzuat içeriğinin sahibi ilgili teknik birim ve SMÇVB'dir.
+- **Risk ve iç kontrol:** İdari Risk ve İç Kontrol Sorumlusu; süreç sahipleri kendi risk ve kontrollerini yürütür.
+- **Eğitim ve yetkinlik koordinasyonu:** Eğitim ve Yetkinlik Koordinasyon Sorumlusu; içerik sahibi teknik birim, personel/eğitim mevzuatı yetkisi İnsan Kaynaklarıdır.
+- **Daire araç ve idari destek:** Daire Aracı Görev ve İdari Destek Koordinatörü; merkezî araç havuzu ve tahsis yetkisi ilgili yetkili birimdedir.
+
+İMİŞ, şubelerin bütçe ve performans girdilerini toplar; satın alma dosyasının idari tamlığını ve takvimini takip eder; sözleşme, teminat, hakediş evrakı, EBYS, taşınır ve görev kayıtlarını izler. Teknik şartname, teknik kontrol, komisyon kararı, yaptırım, ödeme ve imza yetkilerini üstlenmez. Ayrıntı: [İdari ve Mali İşler pozisyon görev tanımları](04_Idari_Mali_Isler_Pozisyon_Gorev_Tanimlari.md).
 ### Strateji, Mevzuat ve Çevresel Veri Koordinasyon Birimi
 Mevzuat takip çizelgesi, yıllık iş programı, performans göstergeleri, risk kayıtları, süreç envanteri ve çevresel veri koordinasyonunu sağlar. Başvuru ve şikâyetleri doğru şubeye yönlendirir ve sonuçlanma sürelerini raporlar.
 
