@@ -2,6 +2,7 @@
 
 **Alt süreç:** ID-05  
 **Kullanım:** Taşınır teslim/kullanıcı/konum bilgilerinin kontrolü, devir-iade ve sayım farklarının takibi  
+**Kayıt koordinasyon sahibi:** Taşınır Kayıt ve Ambar Sorumlusu · **Fizikî varlık/kullanıcı sorumlusu:** Teslim alan birim  
 **Resmî kayıt:** Yetkili taşınır sistemi ve TİF. Bu form yardımcı kontrol ve devir kanıtıdır; TİF veya mevzuat formlarının yerine geçmez.
 
 ## A. Taşınır kimliği ve işlem
