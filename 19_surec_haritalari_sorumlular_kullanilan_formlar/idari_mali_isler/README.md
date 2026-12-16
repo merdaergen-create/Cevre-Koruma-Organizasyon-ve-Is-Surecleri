@@ -120,7 +120,7 @@ flowchart TD
 **Atanan şube:** İdari ve Mali İşler Şefliği
 **İşlevsel görev kümesi:** EBYS, Evrak ve Süre Takibi
 **Organizasyon kaynağı:** [01_Organizasyon Yapısı](../../01_Organizasyon%20Yap%C4%B1s%C4%B1/README.md) ve [05 Organizasyon Görev Tanımları](../../05%20Organizasyon%20G%C3%B6rev%20Tan%C4%B1mlar%C4%B1/README.md)
-**Süreç sahibi:** İdari ve Mali İşler Şefliği – EBYS/Evrak ve Arşiv
+**Süreç sahibi:** EBYS, Evrak ve Süre Takip Sorumlusu
 **Hesap verebilir:** İlgili yetkili yönetici
 **Girdiler:** Gelen/giden evrakı EBYS'de kaydetme ve sınıflandırma.
 **Çıktılar:** Saklama ve arşiv referansı.
