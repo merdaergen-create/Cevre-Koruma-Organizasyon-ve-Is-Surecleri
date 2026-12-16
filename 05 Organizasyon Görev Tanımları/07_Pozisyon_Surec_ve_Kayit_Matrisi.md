@@ -5,7 +5,7 @@ Bu matris, 05 klasöründeki rol profillerini 02 süreç kataloğu, birim soruml
 | Süreç | Ana pozisyon sahibi | Katkı veren pozisyonlar | Asgari süreç kaydı |
 |---|---|---|---|
 | P01 Yıllık iş programı, hedef ve kaynak | Daire Başkanı | SMÇVB Sorumlusu; Süreç/Veri Kalitesi Uzmanı; İMİŞ Bütçe, Performans ve Faaliyet Raporlama Sorumlusu; tüm şube müdürleri | CKK.FR.015; EBYS ve bütçe/performans sistemi |
-| P02 Mevzuat, yetki ve doküman kontrolü | SMÇVB Sorumlusu | İlgili teknik şube/birim; Çevre Uyum; Doküman Kontrol Sorumlusu; Hukuk | CKK.FR.017; mevzuat/yetki envanteri |
+| P02 Mevzuat, yetki ve doküman kontrolü | SMÇVB Sorumlusu | İlgili teknik şube/birim; Çevre Uyum; Kontrollü Doküman ve Dağıtım Sorumlusu; Hukuk | CKK.FR.017; mevzuat/yetki envanteri |
 | P03 Başvuru ve yönlendirme | SMÇVB Sorumlusu | EBYS/Evrak Sorumlusu; başvuru konusu teknik birim | CKK.FR.001; EBYS/Bridge360 |
 | P04 Satın alma ve sözleşme yönetimi | Talep sahibi teknik şube | İMİŞ İhale ve Satın Alma Koordinatörü; Sözleşme ve Teminat Takip Sorumlusu; teknik kontrol/komisyon; Mali Hizmetler | CKK.FR.016/.024/.025; EBYS/EKAP |
 | P05 Eğitim ve yetkinlik | Eğitim ve Yetkinlik Koordinasyon Sorumlusu ile İnsan Kaynakları | İçeriği sağlayan teknik uzman; birim sorumlusu | CKK.FR.014; İK eğitim kaydı |
