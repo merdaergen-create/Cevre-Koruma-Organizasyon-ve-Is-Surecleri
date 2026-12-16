@@ -18,14 +18,14 @@ Bu klasördeki formlar, önerilen organizasyon yapısına göre önce **daire or
 |---|---|---|
 | [CKK.FR.004_Saha_Inceleme_ve_Kanit.md](00_Daire_Ortak/00_Cok_Birimli_Saha_Kontrol_ve_Iyilestirme/CKK.FR.004_Saha_Inceleme_ve_Kanit.md) | Saha İnceleme ve Kanıt — P07/P13/P17/P18/P20; her teknik saha birimi kendi kaydını üretir. |
 | [CKK.FR.013_Olay_Uygunsuzluk_Duzeltici_Faaliyet.md](00_Daire_Ortak/00_Cok_Birimli_Saha_Kontrol_ve_Iyilestirme/CKK.FR.013_Olay_Uygunsuzluk_Duzeltici_Faaliyet.md) | Olay, Uygunsuzluk ve Düzeltici Faaliyet — P07/P20/P21; olay/süreç sahibi şube. |
-| [CKK.FR.015_Yillik_Plan_Aylik_Performans.md](00_Daire_Ortak/00_Cok_Birimli_Saha_Kontrol_ve_Iyilestirme/CKK.FR.015_Yillik_Plan_Aylik_Performans.md) | Yıllık Plan ve Aylık Performans — P01/P21, ÇU-05, ID-03; SMÇVB, İMİŞ ve veri sahibi birimler. |
+| [CKK.FR.015_Yillik_Plan_Aylik_Performans.md](00_Daire_Ortak/00_Cok_Birimli_Saha_Kontrol_ve_Iyilestirme/CKK.FR.015_Yillik_Plan_Aylik_Performans.md) | Yıllık Plan ve Aylık Performans — P01/P21, ÇU-05, ID-03; gösterge/veri tanımı SMÇVB, bütçe ve performans konsolidasyonu Bütçe, Performans ve Faaliyet Raporlama Sorumlusu, kaynak veri sahibi ilgili teknik birimler. |
 
 ### 1.2 Strateji, mevzuat ve çevresel veri koordinasyonu
 
 | Form | Süreç / kullanım adımı | Ana sahip ve ortak kullanıcılar |
 |---|---|---|
 | [CKK.FR.001_Basvuru_ve_Is_Havale_Formu.md](00_Daire_Ortak/01_Strateji_Mevzuat_ve_Cevresel_Veri/CKK.FR.001_Basvuru_ve_Is_Havale_Formu.md) | Başvuru ve İş Havale — P03; SMÇVB. |
-| [CKK.FR.017_Mevzuat_Yetki_Dokuman_Degisikligi.md](00_Daire_Ortak/01_Strateji_Mevzuat_ve_Cevresel_Veri/CKK.FR.017_Mevzuat_Yetki_Dokuman_Degisikligi.md) | Mevzuat, Yetki ve Doküman Değişikliği — P02/ID-06; SMÇVB ve etkilenen birim, İMİŞ sürüm/dağıtım kaydı. |
+| [CKK.FR.017_Mevzuat_Yetki_Dokuman_Degisikligi.md](00_Daire_Ortak/01_Strateji_Mevzuat_ve_Cevresel_Veri/CKK.FR.017_Mevzuat_Yetki_Dokuman_Degisikligi.md) | Mevzuat, Yetki ve Doküman Değişikliği — P02/ID-06; mevzuat ve teknik içerik SMÇVB/etkilenen birim, sürüm ve kontrollü dağıtım Kontrollü Doküman ve Dağıtım Sorumlusu. |
 
 ### 1.3 İdari ve mali işler, satın alma ve eğitim
 
