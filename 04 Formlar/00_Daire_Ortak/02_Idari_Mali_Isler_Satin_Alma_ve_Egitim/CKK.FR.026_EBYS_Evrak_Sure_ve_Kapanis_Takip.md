@@ -2,6 +2,7 @@
 
 **Alt süreç:** ID-04 · **İlgili ana süreç:** P03/P02  
 **Kullanım:** Süreli daire içi/dışı yazı ve işlerin sorumlusu, terminleri ve kapanış kanıtını izleme  
+**İdari takip sahibi:** EBYS, Evrak ve Süre Takip Sorumlusu · **İçerik/cevap sahibi:** Konu birimi  
 **Asıl kayıt:** EBYS. Bu form yalnız takip çizelgesidir; EBYS yerine geçmez, paralel evrak kayıt defteri olarak kullanılmaz.
 
 | Alan | Bilgi |
@@ -26,6 +27,6 @@
 
 **Kapanış sonucu:** ☐ Yanıtlandı ☐ Gerekçeli sevk edildi ☐ Karar/görüş bekleniyor ☐ İptal/işlem yapılamadı  
 **Gecikme/eksik nedeni ve sorumlu aksiyon:** ____________________________________  
-**İMİŞ takip kontrolü:** __________ **Konu sahibi birim teyidi:** __________ **Kapanış tarihi:** __________
+**EBYS, Evrak ve Süre Takip Sorumlusu kontrolü:** __________ **Konu sahibi birim teyidi:** __________ **Kapanış tarihi:** __________
 
 > Vatandaş başvurularında CKK.FR.001 ile bağlantı kurulur. EBYS'nin resmî dosya planı, imza ve saklama kuralları aynen uygulanır; gereksiz kişisel veri kopyalanmaz.
