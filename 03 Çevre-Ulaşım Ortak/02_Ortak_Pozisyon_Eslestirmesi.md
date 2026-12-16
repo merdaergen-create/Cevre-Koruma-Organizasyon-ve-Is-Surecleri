@@ -25,9 +25,9 @@ Tablodaki “ortak ad”, süreç sözlüğünde kullanılması önerilen işlev
 | P18 günlük temizlik planı, rota ve ekip | Saha Programlama ve Temizlik Uygulamaları Birimi; Araç-Makine ve Saha Kontrol Birimi | Trafik etkisi varsa Trafik Saha Uygulama ve İSG Sorumlusu | Çevre temizliği planlar ve uygular; Ulaşım trafik güvenliği tedbirini koordine eder |
 | P17 hafriyat taşıma/saha işi | Hafriyat İzin ve Bilgi Sistemi, Saha Denetimi ve Kaçak Dökümle Mücadele, Geri Kazanım ve Depolama Sahaları birimleri | TP-03 için Ulaşım Planlama Şube Müdürlüğünün atanmış teknik sorumlusu | Çevre izin ve hafriyat işinin sahibi; Ulaşım yol/trafik etkisini inceler |
 | Trafik kazası sonrası temizlik | Çevre saha süreç sahibi (P18/P20) | Olay Yönetimi ve Trafik Bilgilendirme Sorumlusu / TKM Operasyon Sorumlusu | Ulaşım olay ve akışı yönetir; Çevre temizlik/atık işlemini yürütür |
-| İzin/kurum yazısı/başvuru | İMİŞ kayıt rolü ve ilgili teknik süreç sahibi | EBYS, Arşiv ve Personel İşleri Sorumlusu | İdari rol kayıt ve süreyi yönetir; teknik görüşü konu sahibi üretir |
+| İzin/kurum yazısı/başvuru | EBYS, Evrak ve Süre Takip Sorumlusu ve ilgili teknik süreç sahibi | EBYS, Arşiv ve Personel İşleri Sorumlusu | İdari rol kayıt ve süreyi yönetir; teknik görüşü konu sahibi üretir |
 | Teknik şartname ve kabul kriteri | Talep sahibi Çevre şubesi | Talep sahibi Ulaşım şubesi | Her daire kendi teknik ihtiyacının ve kabul kanıtının sahibi |
-| İhale ve sözleşme dosyası | İMİŞ ve yetkili satın alma birimi | İhale ve Satın Alma Koordinatörü / ilgili İdari ve Mali İşler birimi | İdari süreç ortak standartta yürür; harcama/ihale yetkisi yetkili makamda |
+| İhale ve sözleşme dosyası | İhale ve Satın Alma Koordinatörü ve yetkili satın alma birimi | İhale ve Satın Alma Koordinatörü / ilgili İdari ve Mali İşler birimi | İdari süreç ortak standartta yürür; harcama/ihale yetkisi yetkili makamda |
 | Gösterge üretimi ve rapor | Atık, Hafriyat, Cadde-Bulvar Temizlik veya ilgili süreç veri sahibi | İlgili Ulaşım süreci veri sahibi | Her daire kaynak verisini doğrular; bütçe/performans rolü konsolide eder |
 
 ## Ortak adlandırma ve görevlendirme ilkeleri
