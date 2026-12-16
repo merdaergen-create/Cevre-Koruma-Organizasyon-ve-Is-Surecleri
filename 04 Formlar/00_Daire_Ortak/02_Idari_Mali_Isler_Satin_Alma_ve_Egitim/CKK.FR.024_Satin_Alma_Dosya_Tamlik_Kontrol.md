@@ -2,7 +2,7 @@
 
 **Alt süreç:** ID-01 · **Ana süreç:** P04  
 **Kullanım:** İhtiyaç sahibi birimden yetkili satın alma/ihale birimine dosya devri öncesi idari tamlık kontrolü  
-**İdari kontrol:** İMİŞ · **Teknik içerik ve kabul ölçütü:** Talep sahibi şube  
+**İdari tamlık kontrolü:** İhale ve Satın Alma Koordinatörü · **Teknik içerik ve kabul ölçütü:** Talep sahibi şube  
 **Kayıt:** EBYS ve yetkili ihale/temin sistemi asıl kayıttır. Bu taslak kontrol listesi yetki veya ihale kararı oluşturmaz.
 
 ## A. Dosya kimliği
@@ -46,7 +46,7 @@
 - Sonuç: ☐ Tam — yetkili satın alma birimine devre hazır ☐ Eksik — tamamlanması için iade
 - Eksik belge/işlem, sorumlu ve termin: ____________________________________
 - Talep sahibi teknik birim teyidi: __________________ Tarih: __________
-- İMİŞ kontrol eden: __________________ Tarih: __________
+- İhale ve Satın Alma Koordinatörü kontrol eden: __________________ Tarih: __________
 - Yetkili satın alma birimine EBYS devir no/tarih: __________________
 - Yetkili satın alma/ihale referansı: __________________
 
