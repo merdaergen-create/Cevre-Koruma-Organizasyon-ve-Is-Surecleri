@@ -3,7 +3,7 @@
 **Süreç:** P04 · **Ortak süreç:** ÇU-04  
 **Kullanım adımı:** İhtiyaç tanımı, bütçe talebi, şartname/kabul kriteri, teslim/teknik uygunluk  
 **Talep ve teknik kabul sahibi:** İhtiyacı doğuran şube/birim  
-**İdari dosya:** İMİŞ ve yetkili satın alma/ihale birimi · **Ödeme:** Yetkili mali birim  
+**İdari dosya koordinasyonu:** İhale ve Satın Alma Koordinatörü · **Teknik ihtiyaç ve kabul sahibi:** Talep sahibi şube · **Ödeme:** Yetkili Mali Hizmetler  
 **Yetki notu:** Bu form ihale onayı, harcama yetkisi veya komisyon imzası yerine geçmez.
 
 ## A. İhtiyaç ve teknik kapsam
@@ -23,7 +23,7 @@ Teknik özellik / hizmet seviyesi / ölçülebilir kabul ölçütü: ______
 Yüklenici kontrol yöntemi, rapor ve kanıt türü: ______
 
 ## B. İdari devir ve teknik kabul
-İMİŞ dosya kontrolü/tarih: ______  Satın alma birimine devir no: ______  
+İhale ve Satın Alma Koordinatörü dosya kontrolü/tarih: ______  Satın alma birimine devir no: ______  
 İhale/sözleşme referansı: ______  Teknik kontrol görevlisi/komisyon: ______  
 Teslim/uygulama sonucu: ☐ Uygun ☐ Şartlı ☐ Uygun değil  
 Eksik/ayıp ve düzeltme termin: ______  Yeniden kontrol sonucu: ______  
