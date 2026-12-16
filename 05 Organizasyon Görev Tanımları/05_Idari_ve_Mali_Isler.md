@@ -2,7 +2,7 @@
 
 **Kapsam:** İdari ve Mali İşler Şefliğinin işlevsel görev profilleri. Organizasyon şemasında yeni şube/birim veya norm kadro önerisi değildir. Resmî kadro/unvan, harcama ve imza yetkileri yürürlükteki mevzuat ve görevlendirmeye göre belirlenir.
 
-**Görev ayrılığı:** İMİŞ idari dosya ve kayıt koordinasyonu yapar. Teknik ihtiyaç, şartname, saha gerçekleşmesi ve kabul talep sahibi şubededir. İhale/harcama, komisyon kararı ve ödeme yetkili makam ve Mali Hizmetlerdedir.
+**Görev ayrılığı:** İMİŞ idari dosya ve kayıt koordinasyonu yapar. Teknik ihtiyaç, şartname, saha gerçekleşmesi ve kabul talep sahibi şubededir. İhale/harcama, komisyon kararı ve ödeme yetkili makam ve Mali Hizmetlerdedir. İş dağılımı [01/04 pozisyon yapısı](../01_Organizasyon%20Yap%C4%B1s%C4%B1/04_Idari_Mali_Isler_Pozisyon_Gorev_Tanimlari.md) ve süreç adımı [ID-01–ID-07](../02_Organizasyon%20%C4%B0%C5%9F%20s%C3%BCre%C3%A7leri/07_Idari_Mali_Isler_Surecleri.md) ile uyumludur.
 
 ## 1. İdari ve Mali İşler Şefliği Sorumlusu
 
@@ -88,7 +88,7 @@ Zamanında veri sunumu; düzeltme sayısı; rapor üretim süresi.
 ### Kaynak dayanağı
 01_Organizasyon Yapısı/04_Idari_Mali_Isler_Pozisyon_Gorev_Tanimlari.md; 02_Organizasyon İş süreçleri/07_Idari_Mali_Isler_Surecleri.md; 04 Formlar/README.md.
 
-## 3. Satın Alma Dosyası Koordinatörü
+## 3. İhale ve Satın Alma Koordinatörü
 
 **Birim:** İdari ve Mali İşler Şefliği — işlevsel görev  
 **Pozisyonun amacı:** İhtiyaç dosyasının yetkili satın alma/ihale birimine eksiksiz ve zamanında aktarılmasını koordine etmek.  
@@ -130,7 +130,7 @@ Tamlık kontrolü, devir kaydı, eksik listesi ve satın alma takip referansı.
 ### Kaynak dayanağı
 01_Organizasyon Yapısı/04_Idari_Mali_Isler_Pozisyon_Gorev_Tanimlari.md; 02_Organizasyon İş süreçleri/07_Idari_Mali_Isler_Surecleri.md; 04 Formlar/README.md.
 
-## 4. Sözleşme ve Yükümlülük Takip Sorumlusu
+## 4. Sözleşme ve Teminat Takip Sorumlusu
 
 **Birim:** İdari ve Mali İşler Şefliği — işlevsel görev  
 **Pozisyonun amacı:** Sözleşme süresi, teminat, kilometre taşı ve kapanış yükümlülüklerini izlemek.  
@@ -171,7 +171,7 @@ Zamanında yapılan teminat/termin uyarısı; geciken yükümlülük kapanışı
 ### Kaynak dayanağı
 01_Organizasyon Yapısı/04_Idari_Mali_Isler_Pozisyon_Gorev_Tanimlari.md; 02_Organizasyon İş süreçleri/07_Idari_Mali_Isler_Surecleri.md; 04 Formlar/README.md.
 
-## 5. Hakediş ve Ödeme Dosyası Takip Sorumlusu
+## 5. Hakediş Dosya Koordinatörü
 
 **Birim:** İdari ve Mali İşler Şefliği — işlevsel görev  
 **Pozisyonun amacı:** Teknik gerçekleşme ve kabul dayanağı bulunan ödeme dosyasının idari tamlığını sağlayıp Mali Hizmetlere devretmek.  
@@ -212,7 +212,7 @@ Eksik/iadeli dosya oranı; tam dosyanın devre süresi; kapanış izlenebilirli�
 ### Kaynak dayanağı
 01_Organizasyon Yapısı/04_Idari_Mali_Isler_Pozisyon_Gorev_Tanimlari.md; 02_Organizasyon İş süreçleri/07_Idari_Mali_Isler_Surecleri.md; 04 Formlar/README.md.
 
-## 6. Taşınır Kayıt ve Zimmet Sorumlusu
+## 6. Taşınır Kayıt ve Ambar Sorumlusu
 
 **Birim:** İdari ve Mali İşler Şefliği — işlevsel görev  
 **Pozisyonun amacı:** Daire taşınırlarının yetkili kayıt sistemi, TİF, ambar, zimmet, devir ve sayım işlemlerini yürütmek.  
@@ -253,7 +253,7 @@ Zamanında kayıt; zimmet tamlığı; sayım farkı ve kapanış süresi.
 ### Kaynak dayanağı
 01_Organizasyon Yapısı/04_Idari_Mali_Isler_Pozisyon_Gorev_Tanimlari.md; 02_Organizasyon İş süreçleri/07_Idari_Mali_Isler_Surecleri.md; 04 Formlar/README.md.
 
-## 7. EBYS, Evrak ve Arşiv Sorumlusu
+## 7. EBYS, Evrak ve Süre Takip Sorumlusu
 
 **Birim:** İdari ve Mali İşler Şefliği — işlevsel görev  
 **Pozisyonun amacı:** Daire evrakını EBYS ana kaydına, doğru havaleye, süre takibine ve arşiv planına bağlamak.  
