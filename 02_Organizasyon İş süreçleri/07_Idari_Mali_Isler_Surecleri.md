@@ -4,7 +4,7 @@ Bu dosya, Ulaşım Dairesi deposundaki idari-mali süreç yaklaşımını Çevre
 
 ## Süreç sınırları ve ortak kurallar
 
-- İMİŞ idari koordinasyon, dosya tamlığı, takvim, EBYS bağlantısı ve merkezi kayıtları yürütür.
+- İdari ve Mali İşler Şefliği Sorumlusu görev dağılımı ve takvimi koordine eder; ilgili İMİŞ pozisyonları dosya, kayıt ve süre adımlarını yürütür.
 - Talep sahibi teknik şube ihtiyacı, gerekçeyi, teknik şartnameyi, kabul ölçütünü, saha kontrolünü ve teknik gerçekleşme kanıtını üretir.
 - Mali Hizmetler bütçe kayıtları, ödeme ve kendisine mevzuatla verilen mali işlemleri yürütür.
 - Destek Hizmetleri araç havuzu, merkezi satın alma veya ambar gibi kendi görev alanındaki işleri yürütür; görev sınırı yazılı olarak teyit edilir.
@@ -33,14 +33,14 @@ Bu dosya, Ulaşım Dairesi deposundaki idari-mali süreç yaklaşımını Çevre
 
 | Adım | Sorumlu birim/rol | Katkı | Kayıt ve kontrol |
 |---|---|---|---|
-| 1. İhtiyacı ve hizmet riskini tanımlama | Talep sahibi teknik birim | İMİŞ | CKK.FR.016; mevcut sözleşme/ambar mükerrerlik kontrolü |
+| 1. İhtiyacı ve hizmet riskini tanımlama | Talep sahibi teknik birim | İhale ve Satın Alma Koordinatörü (dosya planı/önceki alım bilgisi) | CKK.FR.016; mevcut sözleşme/ambar mükerrerlik kontrolü |
 | 2. Miktar, şartname, ölçülebilir kabul ölçütü ve teslim programı hazırlama | Talep sahibi teknik birim | İlgili saha/tesis birimi | Teknik ek; teknik sahibi ve sürüm |
 | 3. Bütçe/ödenek ve yatırım planı eşleştirme | Bütçe, Performans ve Faaliyet Raporlama Sorumlusu | Mali Hizmetler; SMÇVB | CKK.FR.015/EBYS bütçe referansı |
 | 4. İdari dosya tamlığını kontrol etme | İhale ve Satın Alma Koordinatörü | Hukuk ve yetkili satın alma birimi | CKK.FR.024 kontrol listesi |
 | 5. Eksik varsa talep sahibine düzeltme için iade | İhale ve Satın Alma Koordinatörü | Talep sahibi teknik birim | Eksik, sorumlu ve termin; dosya kapanmaz |
 | 6. Tam dosyayı yetkili satın alma/ihale birimine aktarma | İhale ve Satın Alma Koordinatörü | Yetkili satın alma birimi | EBYS devir no; gerekiyorsa EKAP referansı |
 | 7. İhale/temin, teklif değerlendirme ve karar | Yetkili satın alma birimi/komisyon | Talep sahibi teknik şube teknik açıklama sunar | Yetkili dosya ve komisyon kararları |
-| 8. Sözleşme/sipariş ve teknik uygulama ekibine devir | Yetkili imza/satın alma makamı | İMİŞ; talep sahibi şube | İmzalı sözleşme/sipariş, iş programı ve kontrol görevlisi |
+| 8. Sözleşme/sipariş ve teknik uygulama ekibine devir | Yetkili imza/satın alma makamı | Sözleşme ve Teminat Takip Sorumlusu; talep sahibi şube | İmzalı sözleşme/sipariş, iş programı ve kontrol görevlisi |
 
 ```mermaid
 %%{init: {"themeVariables": {"fontSize": "11px", "fontFamily": "Arial, sans-serif"}, "flowchart": {"htmlLabels": true, "nodeSpacing": 42, "rankSpacing": 52, "diagramPadding": 16, "useMaxWidth": false}}}%%
@@ -67,17 +67,17 @@ flowchart TD
 
 ## ID-02 — Sözleşme, gerçekleşme, hakediş ve ödeme dosyası
 
-**Başlangıç:** İmzalı sözleşme/sipariş. **İdari takip:** İMİŞ. **Teknik gerçekleşme:** Sözleşme sahibi şube ve görevlendirilmiş kontrol teşkilatı. **Mali işlem:** Harcama yetkilisi ve yetkili Mali Hizmetler. **Formlar:** CKK.FR.025 sözleşme/teminat takibi; CKK.FR.010 teknik gerçekleşme/hakediş; CKK.FR.016 teknik kabul alanları gerektiğinde.
+**Başlangıç:** İmzalı sözleşme/sipariş. **İdari takip:** Sözleşme ve Teminat Takip Sorumlusu (yükümlülük/takvim) ve Hakediş Dosya Koordinatörü (evrak/devir). **Teknik gerçekleşme:** Sözleşme sahibi şube ve görevlendirilmiş kontrol teşkilatı. **Mali işlem:** Harcama yetkilisi ve yetkili Mali Hizmetler. **Formlar:** CKK.FR.025 sözleşme/teminat takibi; CKK.FR.010 teknik gerçekleşme/hakediş; CKK.FR.016 teknik kabul alanları gerektiğinde.
 
 | Adım | Sorumlu birim/rol | Katkı | Kayıt ve kontrol |
 |---|---|---|---|
 | 1. Sözleşme, iş programı, teminat ve bitiş tarihini kaydetme | Sözleşme ve Teminat Takip Sorumlusu | Yetkili satın alma birimi | CKK.FR.025; teminat/termin uyarıları |
-| 2. Başlangıç toplantısı ve teknik kontrol planı | Sözleşme sahibi teknik şube | Yüklenici; İMİŞ | İş emri, kontrol planı ve görevli ataması |
-| 3. İşi/teslimi teknik olarak kontrol etme | Görevlendirilmiş kontrol teşkilatı/teknik şube | İMİŞ sözleşme referansı | Ölçüm, metraj, fotoğraf/kanıt; CKK.FR.010 |
-| 4. Eksik/ayıp/uygunsuzluk varsa düzeltme isteme | Teknik şube ve yetkili kontrol görevlisi | İMİŞ termin takibi | Tutanak, bildirim ve yeniden kontrol |
+| 2. Başlangıç toplantısı ve teknik kontrol planı | Sözleşme sahibi teknik şube | Yüklenici; Sözleşme ve Teminat Takip Sorumlusu (takvim kaydı) | İş emri, kontrol planı ve görevli ataması |
+| 3. İşi/teslimi teknik olarak kontrol etme | Görevlendirilmiş kontrol teşkilatı/teknik şube | Sözleşme ve Teminat Takip Sorumlusu (sözleşme referansı) | Ölçüm, metraj, fotoğraf/kanıt; CKK.FR.010 |
+| 4. Eksik/ayıp/uygunsuzluk varsa düzeltme isteme | Teknik şube ve yetkili kontrol görevlisi | Sözleşme ve Teminat Takip Sorumlusu (termin takibi) | Tutanak, bildirim ve yeniden kontrol |
 | 5. Hakediş veya teslim dosyasını teknik olarak onaylama | Yetkili kontrol/hakediş/muayene-kabul komisyonu | Teknik şube | İmzalı teknik rapor ve kabul dayanağı |
 | 6. Fatura ve ödeme eklerinin tamlığını kontrol etme | Hakediş Dosya Koordinatörü | Yetkili birimler | Ek listesi ve eksik kaydı |
-| 7. Tam dosyayı yetkili Mali Hizmetlere gönderme | İMİŞ | Harcama yetkilisi; Mali Hizmetler | EBYS gönderi no/tarih; iade takibi |
+| 7. Tam dosyayı yetkili Mali Hizmetlere gönderme | Hakediş Dosya Koordinatörü | Harcama yetkilisi; Mali Hizmetler | EBYS gönderi no/tarih; iade takibi |
 | 8. Garanti, kesin kabul, kesin hesap ve teminat kapanışını izleme | Sözleşme ve Teminat Takip Sorumlusu | Teknik şube, yetkili satın alma/Mali Hizmetler | CKK.FR.025 kapanış alanları |
 
 ```mermaid
@@ -112,7 +112,7 @@ flowchart TD
 
 ## ID-03 — Bütçe, performans programı ve faaliyet raporu
 
-**Bağlantı:** P01/P21. **Koordinasyon:** İMİŞ; teknik veri sahipliği SMÇVB ve ilgili şubelerde; resmî bütçe ve performans onayı yetkili üst makam/Mali Hizmetlerdedir. **Form:** CKK.FR.015.
+**Bağlantı:** P01/P21. **Konsolidasyon sahibi:** Bütçe, Performans ve Faaliyet Raporlama Sorumlusu; teknik veri sahipliği SMÇVB ve ilgili şubelerde; resmî bütçe ve performans onayı yetkili üst makam/Mali Hizmetlerdedir. **Form:** CKK.FR.015.
 
 | Adım | Sorumlu | Kayıt / kontrol |
 |---|---|---|
@@ -157,7 +157,7 @@ flowchart TD
 
 ## ID-06 — Kontrollü doküman revizyonu ve dağıtım
 
-**Bağlantı:** P02. Mevzuat/teknik içerik sahibi ilgili süreç birimi ve SMÇVB; İMİŞ doküman sürümü, dağıtım ve eski kopyaların arşiv koordinasyonunu yapar. **Form:** CKK.FR.017.
+**Bağlantı:** P02. Mevzuat/teknik içerik sahibi ilgili süreç birimi ve SMÇVB; Kontrollü Doküman ve Dağıtım Sorumlusu sürüm, kontrollü dağıtım ve eski kopyaların çekilmesini yürütür. **Form:** CKK.FR.017.
 
 | Adım | Sorumlu | Kayıt / kontrol |
 |---|---|---|
@@ -171,7 +171,7 @@ flowchart TD
 
 ## ID-07 — Daire hizmet aracı talebi ve görev kapanışı
 
-**Kapsam sınırı:** Bu süreç daire personelinin hizmet görevi için araç talebi ve kullanım kaydını düzenler. Araç havuzu, bakım, sigorta, yakıt tedariki veya sürücü görevlendirmesi Destek Hizmetleri ya da başka yetkili birimdeyse İMİŞ yalnız talep/devir arayüzünü yürütür. **Yardımcı form:** CKK.FR.028; resmî taşıt emri sistemi varsa o kayıt önceliklidir.
+**Kapsam sınırı:** Bu süreç daire personelinin hizmet görevi için araç talebi ve kullanım kaydını düzenler. Araç havuzu, bakım, sigorta, yakıt tedariki veya sürücü görevlendirmesi Destek Hizmetleri ya da başka yetkili birimdeyse Daire Aracı Görev ve İdari Destek Koordinatörü talep/devir kaydını yürütür. **Yardımcı form:** CKK.FR.028; resmî taşıt emri sistemi varsa o kayıt önceliklidir.
 
 | Adım | Sorumlu | Kayıt / kontrol |
 |---|---|---|
