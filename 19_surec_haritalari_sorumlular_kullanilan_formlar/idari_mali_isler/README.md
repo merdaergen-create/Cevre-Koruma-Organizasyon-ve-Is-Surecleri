@@ -23,7 +23,7 @@ flowchart TD
     A --> B
     B["Şartname, miktar ve kabul ölçütü<br/>Sorumlu:<br/>Talep sahibi teknik şube teknik uzmanı<br/>Kullanılan Form:<br/>CKK.FR.016 — Satın Alma İhtiyaç ve Teknik Kabul Formu"]
     B --> C
-    C["İMİŞ ödenek ve dosya kontrolü<br/>Sorumlu:<br/>Bütçe, Performans ve Faaliyet Raporlama Sorumlusu; İhale ve Satın Alma Koordinatörü<br/>Kullanılan Form:<br/>CKK.FR.015 — Yıllık Plan ve Aylık Performans Formu"]
+    C["İhale ve Satın Alma Koordinatörü (dosya) / Bütçe, Performans ve Faaliyet Raporlama Sorumlusu (ödenek girdisi)<br/>Sorumlu:<br/>Bütçe, Performans ve Faaliyet Raporlama Sorumlusu; İhale ve Satın Alma Koordinatörü<br/>Kullanılan Form:<br/>CKK.FR.015 — Yıllık Plan ve Aylık Performans Formu"]
     C --> D
     D{"Dosya tam mı?<br/>Sorumlu:<br/>İhale ve Satın Alma Koordinatörü<br/>Kullanılan Form:<br/>CKK.FR.024 — Satın Alma Dosya Tamlık Kontrol Formu"}
     D -->|"Hayır"| E
