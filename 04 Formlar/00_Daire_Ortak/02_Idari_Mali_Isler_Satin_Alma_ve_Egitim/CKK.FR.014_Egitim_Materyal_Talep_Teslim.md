@@ -1,6 +1,7 @@
 # CKK.FR.014_0 — Eğitim ve Materyal Talep-Teslim Formu
 
 **Süreç:** P05/P19 · **Kullanım adımı:** Yetkinlik ihtiyacı, materyal talebi, içerik kontrolü, tasarım/temin, eğitim ve değerlendirme  
+**Koordinasyon sahibi:** Eğitim ve Yetkinlik Koordinasyon Sorumlusu · **Teknik içerik sahibi:** İlgili şube/birim · **Personel eğitim kaydı:** İnsan Kaynakları  
 **Lojistik sahibi:** İdari ve Mali İşler Şefliği / İnsan Kaynakları iş birliği  
 **İçerik sahibi:** İlgili teknik birim
 
@@ -26,4 +27,4 @@ Tasarım gerekiyorsa iletişim birimi prova onayı: ______
 | | | | | |
 
 Geri bildirim/değerlendirme sonucu ve revizyon ihtiyacı: ______  
-Talep sahibi teyidi: ______  İMİŞ/İK kayıt sorumlusu: ______
+Talep sahibi teyidi: ______  Eğitim ve Yetkinlik Koordinasyon Sorumlusu / İnsan Kaynakları kayıt sorumlusu: ______
