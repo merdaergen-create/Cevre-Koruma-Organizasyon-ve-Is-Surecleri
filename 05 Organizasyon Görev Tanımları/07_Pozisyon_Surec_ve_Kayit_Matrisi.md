@@ -7,8 +7,8 @@ Bu matris, 05 klasöründeki rol profillerini 02 süreç kataloğu, birim soruml
 | P01 Yıllık iş programı, hedef ve kaynak | Daire Başkanı | SMÇVB Sorumlusu; Süreç/Veri Kalitesi Uzmanı; İMİŞ Bütçe, Performans ve Faaliyet Raporlama Sorumlusu; tüm şube müdürleri | CKK.FR.015; EBYS ve bütçe/performans sistemi |
 | P02 Mevzuat, yetki ve doküman kontrolü | SMÇVB Sorumlusu | İlgili teknik şube/birim; Çevre Uyum; Doküman Kontrol Sorumlusu; Hukuk | CKK.FR.017; mevzuat/yetki envanteri |
 | P03 Başvuru ve yönlendirme | SMÇVB Sorumlusu | EBYS/Evrak Sorumlusu; başvuru konusu teknik birim | CKK.FR.001; EBYS/Bridge360 |
-| P04 Satın alma ve sözleşme yönetimi | Talep sahibi teknik şube | İMİŞ İhale ve Satın Alma Koordinatörü; Sözleşme Takip Sorumlusu; teknik kontrol/komisyon; Mali Hizmetler | CKK.FR.016/.024/.025; EBYS/EKAP |
-| P05 Eğitim ve yetkinlik | İMİŞ Eğitim Koordinatörü ile İnsan Kaynakları | İçeriği sağlayan teknik uzman; birim sorumlusu | CKK.FR.014; İK eğitim kaydı |
+| P04 Satın alma ve sözleşme yönetimi | Talep sahibi teknik şube | İMİŞ İhale ve Satın Alma Koordinatörü; Sözleşme ve Teminat Takip Sorumlusu; teknik kontrol/komisyon; Mali Hizmetler | CKK.FR.016/.024/.025; EBYS/EKAP |
+| P05 Eğitim ve yetkinlik | Eğitim ve Yetkinlik Koordinasyon Sorumlusu ile İnsan Kaynakları | İçeriği sağlayan teknik uzman; birim sorumlusu | CKK.FR.014; İK eğitim kaydı |
 | P06 ÇED ve çevresel kurum görüşü | ÇED ve Kurum Görüşleri Birim Sorumlusu | Etkilenen teknik şube; Çevre Teknik Uzmanı; SMÇVB; Hukuk | CKK.FR.018; EBYS/E-ÇED |
 | P07 Yetki devriyle çevresel denetim | Çevre İzleme ve Yetki Devri Denetimi Birim Sorumlusu | Saha İzleme/Numune Uzmanı; yetki alanındaki teknik birim | CKK.FR.004/.013; yetki devri ve EBYS kaydı |
 | P08 Atık planı, karakterizasyon ve kapasite | Atık Planlama ve Karakterizasyon Birim Sorumlusu | Karakterizasyon Teknik Uzmanı; AİL/BTİ/GKB | CKK.FR.019; kantar/laboratuvar verisi |
@@ -33,12 +33,12 @@ Bu matris, 05 klasöründeki rol profillerini 02 süreç kataloğu, birim soruml
 | Alt süreç | Ana rol | Teknik/iş sahibi | Kayıt/form |
 |---|---|---|---|
 | ID-01 Satın alma dosyası | İhale ve Satın Alma Koordinatörü | İhtiyaç sahibi teknik şube | CKK.FR.016/.024; EBYS/EKAP |
-| ID-02 Sözleşme/hakediş/ödeme dosyası | Sözleşme ve Hakediş Dosyası Takip rolleri | Sözleşme sahibi teknik şube ve yetkili komisyon | CKK.FR.010/.025; Mali Hizmetler kaydı |
-| ID-03 Bütçe/performans/faaliyet raporu | Bütçe ve Performans Sorumlusu | Veri sahibi teknik birimler, SMÇVB | CKK.FR.015 |
+| ID-02 Sözleşme/hakediş/ödeme dosyası | Sözleşme ve Teminat Takip Sorumlusu; Hakediş Dosya Koordinatörü | Sözleşme sahibi teknik şube ve yetkili komisyon | CKK.FR.010/.025; Mali Hizmetler kaydı |
+| ID-03 Bütçe/performans/faaliyet raporu | Bütçe, Performans ve Faaliyet Raporlama Sorumlusu | Veri sahibi teknik birimler, SMÇVB | CKK.FR.015 |
 | ID-04 EBYS ve arşiv | EBYS, Evrak ve Süre Takip Sorumlusu | Konu sahibi birim | EBYS; CKK.FR.001/.026 |
 | ID-05 Taşınır/zimmet/sayım | Taşınır Kayıt ve Ambar Sorumlusu | Teslim alan kullanıcı birim | TİF; CKK.FR.027 |
-| ID-06 Kontrollü doküman revizyonu | Doküman Kontrol ve Dağıtım Sorumlusu | Süreç sahibi teknik birim/SMÇVB | CKK.FR.017; QDMS/EBYS |
-| ID-07 Daire aracı görev kaydı | Daire Aracı Görev Koordinatörü | Talep eden birim/araç havuzu | CKK.FR.028; resmî taşıt sistemi |
+| ID-06 Kontrollü doküman revizyonu | Kontrollü Doküman ve Dağıtım Sorumlusu | Süreç sahibi teknik birim/SMÇVB | CKK.FR.017; QDMS/EBYS |
+| ID-07 Daire aracı görev kaydı | Daire Aracı Görev ve İdari Destek Koordinatörü | Talep eden birim/araç havuzu | CKK.FR.028; resmî taşıt sistemi |
 
 ## Ortak süreçlerde sorumluluk
 
