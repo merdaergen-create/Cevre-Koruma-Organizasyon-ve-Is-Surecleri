@@ -554,3 +554,19 @@ Kayıt tamlığı; planlı görevlerin güvenli tamamlanması; olayların zaman�
 ### Kaynak dayanağı
 01_Organizasyon Yapısı/02_Sube_Birim_Gorevleri.md; 02_Organizasyon İş süreçleri/02_Surec_Katalogu.md ve 06_Surec_Adim_Sorumluluk_Matrisi.md; depodaki atık tesis, tıbbi atık, biyogaz ve vektör talimat/süreçleri.
 
+
+
+## İdari ve mali işlerle süreç arayüzü
+
+Atık Yönetimi teknik ihtiyacın, teknik şartnamenin, miktarın, saha/tesis gerçekleşme kanıtının ve kabul ölçütünün sahibidir. İdari ve Mali İşler Şefliği dosya, takvim, kayıt ve devir koordinasyonunu sağlar; ihale, kabul, harcama ve ödeme yetkilerini üstlenmez.
+
+| Atık süreci | Atık Yönetimi teknik sahibi | İdari-mali katkı | Kayıt ve form |
+|---|---|---|---|
+| P09/P11 tesis yatırımı, proje ve yapım | AİL/BTİ birim sorumlusu ve proje teknik ekibi | İhale ve Satın Alma Koordinatörü; Sözleşme ve Teminat Takip Sorumlusu; Hakediş Dosya Koordinatörü | CKK.FR.020, CKK.FR.016, CKK.FR.024, CKK.FR.025, CKK.FR.010; EBYS/EKAP |
+| P10/P12 günlük kabul ve bertaraf | AİL/BTİ birimi, kantar ve tesis görevlileri | Gerektiğinde Taşınır Kayıt ve Ambar Sorumlusu; bütçe/performans raporlamasında Bütçe, Performans ve Faaliyet Raporlama Sorumlusu | CKK.FR.005, CKK.FR.021; kantar ve sevk sistemleri |
+| P14 biyogaz üretimi ve gelir/tahakkuk verisi | BTİ/GKB teknik sözleşme sahibi birim | Sözleşme ve Teminat Takip Sorumlusu; Bütçe, Performans ve Faaliyet Raporlama Sorumlusu; Mali Hizmetler | CKK.FR.023; sayaç, sözleşme, EBYS ve Mali Hizmetler kaydı |
+| P15 tıbbi atık hizmet sözleşmesi | Tıbbi Atık Hizmetleri Birim Sorumlusu | İhale ve Satın Alma Koordinatörü; Sözleşme ve Teminat Takip Sorumlusu; Hakediş Dosya Koordinatörü | CKK.FR.006, CKK.FR.025; üretici/taşıyıcı/tesis belgeleri |
+| P16 vektör uygulama için alım ve stok | Vektörle Mücadele ve Biyosidal Uygulama Birim Sorumlusu | İhale ve Satın Alma Koordinatörü; Taşınır Kayıt ve Ambar Sorumlusu | CKK.FR.007, CKK.FR.016, CKK.FR.027; ürün ve depo kayıtları |
+| P01/P21 plan, bütçe ve sonuç | Teknik şube ve birimler kendi kaynak verisinin sahibidir | Bütçe, Performans ve Faaliyet Raporlama Sorumlusu | CKK.FR.015; bütçe/performans sistemi |
+
+**Kontrol noktası:** Teknik gerçekleşme ve muayene-kabul, yetkili görevlilerce; idari tamlık ve sözleşme takvimi ilgili İMİŞ rolleriyle; ödeme yetkili Mali Hizmetler ve harcama makamınca tamamlanır. Acil alım, yüklenici veya kamu kurumu işbirliği bu görev ayrılığını ortadan kaldırmaz.
