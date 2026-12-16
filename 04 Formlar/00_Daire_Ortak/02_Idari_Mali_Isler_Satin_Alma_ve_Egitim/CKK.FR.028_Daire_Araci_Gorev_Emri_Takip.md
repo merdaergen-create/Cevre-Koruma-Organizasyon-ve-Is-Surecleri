@@ -1,5 +1,7 @@
 # CKK.FR.028_0 — Daire Hizmet Aracı Görev ve Kapanış Takip Formu
 
+**Daire kayıt koordinasyonu:** Daire Aracı Görev ve İdari Destek Koordinatörü · **Talep sahibi:** Görevlendirilen birim · **Araç tahsisi:** Yetkili araç havuzu  
+
 **Alt süreç:** ID-07  
 **Kullanım:** Daire hizmet görevi araç talebi, tahsis, başlangıç/bitiş ve kapanış kaydını izleme  
 **Yetki notu:** Resmî taşıt görev emri ve araç havuzu sistemi varsa bunlar esas alınır. Bu form yardımcı kayıttır; araç satın alma/tahsis, bakım, yakıt veya sürücü yetkisi vermez.
