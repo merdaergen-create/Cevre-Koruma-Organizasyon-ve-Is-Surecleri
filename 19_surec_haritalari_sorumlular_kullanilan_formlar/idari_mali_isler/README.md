@@ -7,10 +7,10 @@ Bu bölüm, İMİŞ'in satın alma, sözleşme, bütçe, EBYS, taşınır, dokü
 ## ID-01 — Satın alma ihtiyacı ve dosya hazırlığı
 
 **Atanan şube:** İdari ve Mali İşler Şefliği  
-**Atanan ana birim:** Satın Alma Dosyası Koordinasyonu  
+**İşlevsel görev kümesi:** İhale ve Satın Alma Koordinasyonu  
 **Organizasyon kaynağı:** [01_Organizasyon Yapısı](../../01_Organizasyon%20Yap%C4%B1s%C4%B1/README.md) ve [05 Organizasyon Görev Tanımları](../../05%20Organizasyon%20G%C3%B6rev%20Tan%C4%B1mlar%C4%B1/README.md)
 
-**Süreç sahibi:** İMİŞ idari dosya koordinatörü  
+**Süreç sahibi:** İdari ve Mali İşler Şefliği Sorumlusu; dosya tamlık adımı İhale ve Satın Alma Koordinatöründedir  
 **Teknik sahibi:** İhtiyacı doğuran teknik şube  
 **Hesap verebilir:** Harcama yetkilisi ve yetkili satın alma/ihale makamı  
 **Girdiler:** Onaylı iş programı/iş ihtiyacı veya mevzuat kaynaklı satın alma gereği; teknik kapsam, miktar ve bütçe girdileri.  
@@ -44,10 +44,10 @@ flowchart TD
 ## ID-02 — Sözleşme, gerçekleşme, hakediş ve ödeme dosyası
 
 **Atanan şube:** İdari ve Mali İşler Şefliği  
-**Atanan ana birim:** Sözleşme ve Hakediş Dosyası Takibi  
+**İşlevsel görev kümesi:** Sözleşme/Teminat ve Hakediş Dosyası Koordinasyonu  
 **Organizasyon kaynağı:** [01_Organizasyon Yapısı](../../01_Organizasyon%20Yap%C4%B1s%C4%B1/README.md) ve [05 Organizasyon Görev Tanımları](../../05%20Organizasyon%20G%C3%B6rev%20Tan%C4%B1mlar%C4%B1/README.md)
 
-**Süreç sahibi:** İMİŞ idari takip rolü  
+**Süreç sahibi:** İdari ve Mali İşler Şefliği Sorumlusu; sözleşme ve hakediş adımları ilgili takip pozisyonlarınca yürütülür  
 **Teknik kontrol sahibi:** Sözleşme sahibi şube ve görevlendirilmiş kontrol teşkilatı  
 **Hesap verebilir:** Harcama yetkilisi ve görevli muayene-kabul/hakediş komisyonu  
 **Girdiler:** İmzalı sözleşme/sipariş, iş programı, saha/teslim kayıtları, metraj, fatura ve teminat bilgileri.  
@@ -88,9 +88,9 @@ flowchart TD
 ## ID-03 — Bütçe, performans programı ve faaliyet raporu
 
 **Atanan şube:** İdari ve Mali İşler Şefliği
-**Atanan ana birim:** Bütçe ve Performans Koordinasyonu
+**İşlevsel görev kümesi:** Bütçe, Performans ve Raporlama
 **Organizasyon kaynağı:** [01_Organizasyon Yapısı](../../01_Organizasyon%20Yap%C4%B1s%C4%B1/README.md) ve [05 Organizasyon Görev Tanımları](../../05%20Organizasyon%20G%C3%B6rev%20Tan%C4%B1mlar%C4%B1/README.md)
-**Süreç sahibi:** İdari ve Mali İşler Şefliği – Bütçe ve Performans
+**Süreç sahibi:** Bütçe, Performans ve Faaliyet Raporlama Sorumlusu; teknik veri sahibi her şube
 **Hesap verebilir:** İlgili yetkili yönetici
 **Girdiler:** Bütçe ve raporlama takvimini duyurma.
 **Çıktılar:** Yıl sonu rapor kayıtları.
@@ -98,27 +98,27 @@ flowchart TD
 ```mermaid
 %%{init: {"themeVariables": {"fontSize": "11px", "fontFamily": "Arial, sans-serif"}, "flowchart": {"htmlLabels": true, "nodeSpacing": 42, "rankSpacing": 52, "diagramPadding": 16, "useMaxWidth": false}}}%%
 flowchart TD
-    A["Bütçe ve raporlama takvimini duyurma<br/>Sorumlu:<br/>EBYS, Evrak ve Süre Takip Sorumlusu<br/>Kayıt/Sistem:<br/>EBYS takvim ve şablon sürümü"]
+    A["Bütçe ve raporlama takvimini duyurma<br/>Sorumlu:<br/>Bütçe, Performans ve Faaliyet Raporlama Sorumlusu<br/>Kayıt/Sistem:<br/>EBYS takvim ve şablon sürümü"]
     B["Hedef, faaliyet, bütçe ve KPI verisini hazırlama<br/>Sorumlu:<br/>İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Kullanılan Form:<br/>CKK.FR.015 — Yıllık Plan ve Aylık Performans Formu"]
     A --> B
-    C["Verinin tamlık/tutarlılık ve teknik sahip teyidini alma<br/>Sorumlu:<br/>İMİŞ ilgili süreç koordinatörü; içerik için ilgili teknik birim<br/>Kayıt/Sistem:<br/>Eksik veri listesi; teknik birim teyidi"]
+    C["Verinin tamlık/tutarlılık ve teknik sahip teyidini alma<br/>Sorumlu:<br/>Bütçe, Performans ve Faaliyet Raporlama Sorumlusu; veri sahibi ilgili teknik birim<br/>Kayıt/Sistem:<br/>Eksik veri listesi; teknik birim teyidi"]
     B --> C
-    D["Şube taslaklarını konsolide etme ve geçmiş dönemle karşılaştırma<br/>Sorumlu:<br/>EBYS, Evrak ve Süre Takip Sorumlusu<br/>Kayıt/Sistem:<br/>Konsolide taslak ve varsayımlar"]
+    D["Şube taslaklarını konsolide etme ve geçmiş dönemle karşılaştırma<br/>Sorumlu:<br/>Bütçe, Performans ve Faaliyet Raporlama Sorumlusu<br/>Kayıt/Sistem:<br/>Konsolide taslak ve varsayımlar"]
     C --> D
     E["Kaynak, öncelik ve bütçe uyumunu değerlendirme<br/>Sorumlu:<br/>Daire Başkanı<br/>Kayıt/Sistem:<br/>Üst yönetime sunuş kaydı"]
     D --> E
-    F["Yetkili takvime göre dosyayı gönderme<br/>Sorumlu:<br/>EBYS, Evrak ve Süre Takip Sorumlusu<br/>Kayıt/Sistem:<br/>EBYS ve bütçe sistemi kaydı"]
+    F["Yetkili takvime göre dosyayı gönderme<br/>Sorumlu:<br/>Bütçe, Performans ve Faaliyet Raporlama Sorumlusu<br/>Kayıt/Sistem:<br/>EBYS ve bütçe sistemi kaydı"]
     E --> F
-    G["Dönemsel gerçekleşme, sapma ve düzeltici işi izleme<br/>Sorumlu:<br/>İMİŞ ilgili süreç koordinatörü; içerik için ilgili teknik birim<br/>Kayıt/Sistem:<br/>Sorumlu, termin ve kapanış kanıtı"]
+    G["Dönemsel gerçekleşme, sapma ve düzeltici işi izleme<br/>Sorumlu:<br/>Bütçe, Performans ve Faaliyet Raporlama Sorumlusu; veri sahibi ilgili teknik birim<br/>Kayıt/Sistem:<br/>Sorumlu, termin ve kapanış kanıtı"]
     F --> G
-    H["Faaliyet raporu girdisini konsolide etme<br/>Sorumlu:<br/>İMİŞ ilgili süreç koordinatörü; içerik için ilgili teknik birim<br/>Kayıt/Sistem:<br/>Yıl sonu rapor kayıtları"]
+    H["Faaliyet raporu girdisini konsolide etme<br/>Sorumlu:<br/>Bütçe, Performans ve Faaliyet Raporlama Sorumlusu; veri sahibi ilgili teknik birim<br/>Kayıt/Sistem:<br/>Yıl sonu rapor kayıtları"]
     G --> H
 ```
 
 ## ID-04 — EBYS, evrak süresi ve arşiv
 
 **Atanan şube:** İdari ve Mali İşler Şefliği
-**Atanan ana birim:** EBYS/Evrak ve Arşiv Koordinasyonu
+**İşlevsel görev kümesi:** EBYS, Evrak ve Süre Takibi
 **Organizasyon kaynağı:** [01_Organizasyon Yapısı](../../01_Organizasyon%20Yap%C4%B1s%C4%B1/README.md) ve [05 Organizasyon Görev Tanımları](../../05%20Organizasyon%20G%C3%B6rev%20Tan%C4%B1mlar%C4%B1/README.md)
 **Süreç sahibi:** İdari ve Mali İşler Şefliği – EBYS/Evrak ve Arşiv
 **Hesap verebilir:** İlgili yetkili yönetici
@@ -148,9 +148,9 @@ flowchart TD
 ## ID-05 — Taşınır, ambar, zimmet ve sayım
 
 **Atanan şube:** İdari ve Mali İşler Şefliği
-**Atanan ana birim:** Taşınır Kayıt ve Zimmet Koordinasyonu
+**İşlevsel görev kümesi:** Taşınır ve Ambar Kayıtları
 **Organizasyon kaynağı:** [01_Organizasyon Yapısı](../../01_Organizasyon%20Yap%C4%B1s%C4%B1/README.md) ve [05 Organizasyon Görev Tanımları](../../05%20Organizasyon%20G%C3%B6rev%20Tan%C4%B1mlar%C4%B1/README.md)
-**Süreç sahibi:** İdari ve Mali İşler Şefliği – Taşınır Kayıt ve Zimmet
+**Süreç sahibi:** Taşınır Kayıt ve Ambar Sorumlusu
 **Hesap verebilir:** İlgili yetkili yönetici
 **Girdiler:** Mal teslimi ve teknik muayene-kabulün tamamlandığını doğrulama.
 **Çıktılar:** Mutabakat ve cetvel.
@@ -159,17 +159,17 @@ flowchart TD
 %%{init: {"themeVariables": {"fontSize": "11px", "fontFamily": "Arial, sans-serif"}, "flowchart": {"htmlLabels": true, "nodeSpacing": 42, "rankSpacing": 52, "diagramPadding": 16, "useMaxWidth": false}}}%%
 flowchart TD
     A["Mal teslimi ve teknik muayene-kabulün tamamlandığını doğrulama<br/>Sorumlu:<br/>İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Kayıt/Sistem:<br/>Kabul tutanağı ve teslim belgesi"]
-    B["TİF ve taşınır sistemi kaydını yapma<br/>Sorumlu:<br/>EBYS, Evrak ve Süre Takip Sorumlusu<br/>Kayıt/Sistem:<br/>Resmî TİF / taşınır kodu"]
+    B["TİF ve taşınır sistemi kaydını yapma<br/>Sorumlu:<br/>Taşınır Kayıt ve Ambar Sorumlusu<br/>Kayıt/Sistem:<br/>Resmî TİF / taşınır kodu"]
     A --> B
-    C["Etiket, seri numarası, ambar ve yer bilgisini kaydetme<br/>Sorumlu:<br/>EBYS, Evrak ve Süre Takip Sorumlusu<br/>Kayıt/Sistem:<br/>Envanter ana kaydı"]
+    C["Etiket, seri numarası, ambar ve yer bilgisini kaydetme<br/>Sorumlu:<br/>Taşınır Kayıt ve Ambar Sorumlusu<br/>Kayıt/Sistem:<br/>Envanter ana kaydı"]
     B --> C
-    D["Kullanıcıya zimmet veya ambar stokuna alma<br/>Sorumlu:<br/>EBYS, Evrak ve Süre Takip Sorumlusu<br/>Kullanılan Form:<br/>CKK.FR.027 — Taşınır, Zimmet, Devir ve Sayım Kontrol Formu"]
+    D["Kullanıcıya zimmet veya ambar stokuna alma<br/>Sorumlu:<br/>Taşınır Kayıt ve Ambar Sorumlusu<br/>Kullanılan Form:<br/>CKK.FR.027 — Taşınır, Zimmet, Devir ve Sayım Kontrol Formu"]
     C --> D
     E["Devir, iade, arıza, kayıp veya hurda bildirimini işleme<br/>Sorumlu:<br/>İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Kayıt/Sistem:<br/>Olay / devir belgesi; yetkili karar"]
     D --> E
-    F["Planlı sayımı ve kayıt eşleştirmesini yapma<br/>Sorumlu:<br/>EBYS, Evrak ve Süre Takip Sorumlusu<br/>Kayıt/Sistem:<br/>Sayım listesi ve fark tutanağı"]
+    F["Planlı sayımı ve kayıt eşleştirmesini yapma<br/>Sorumlu:<br/>Taşınır Kayıt ve Ambar Sorumlusu<br/>Kayıt/Sistem:<br/>Sayım listesi ve fark tutanağı"]
     E --> F
-    G["Farkı inceleme ve yetkiliye bildirme<br/>Sorumlu:<br/>EBYS, Evrak ve Süre Takip Sorumlusu<br/>Kayıt/Sistem:<br/>Düzeltme / inceleme kararı"]
+    G["Farkı inceleme ve yetkiliye bildirme<br/>Sorumlu:<br/>Taşınır Kayıt ve Ambar Sorumlusu<br/>Kayıt/Sistem:<br/>Düzeltme / inceleme kararı"]
     F --> G
     H["Dönem sonu kayıtlarını yetkili sisteme iletme<br/>Sorumlu:<br/>İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Kayıt/Sistem:<br/>Mutabakat ve cetvel"]
     G --> H
@@ -178,9 +178,9 @@ flowchart TD
 ## ID-06 — Kontrollü doküman revizyonu ve dağıtım
 
 **Atanan şube:** İdari ve Mali İşler Şefliği
-**Atanan ana birim:** Doküman Kontrol ve Dağıtım Koordinasyonu
+**İşlevsel görev kümesi:** Kontrollü Doküman ve Dağıtım
 **Organizasyon kaynağı:** [01_Organizasyon Yapısı](../../01_Organizasyon%20Yap%C4%B1s%C4%B1/README.md) ve [05 Organizasyon Görev Tanımları](../../05%20Organizasyon%20G%C3%B6rev%20Tan%C4%B1mlar%C4%B1/README.md)
-**Süreç sahibi:** İdari ve Mali İşler Şefliği – Doküman Kontrol ve Dağıtım
+**Süreç sahibi:** Süreç sahibi teknik birim; revizyon kaydı/dağıtımı Kontrollü Doküman ve Dağıtım Sorumlusu
 **Hesap verebilir:** İlgili yetkili yönetici
 **Girdiler:** Mevzuat, görev veya süreç değişikliğini kaydetme; başlangıç kaydı: CKK.FR.017 — Mevzuat, Yetki ve Doküman Değişikliği Formu.
 **Çıktılar:** Arşiv sürümü ve erişim kontrolü.
@@ -188,27 +188,27 @@ flowchart TD
 ```mermaid
 %%{init: {"themeVariables": {"fontSize": "11px", "fontFamily": "Arial, sans-serif"}, "flowchart": {"htmlLabels": true, "nodeSpacing": 42, "rankSpacing": 52, "diagramPadding": 16, "useMaxWidth": false}}}%%
 flowchart TD
-    A["Mevzuat, görev veya süreç değişikliğini kaydetme<br/>Sorumlu:<br/>İMİŞ ilgili süreç koordinatörü; içerik için ilgili teknik birim<br/>Kullanılan Form:<br/>CKK.FR.017 — Mevzuat, Yetki ve Doküman Değişikliği Formu"]
+    A["Mevzuat, görev veya süreç değişikliğini kaydetme<br/>Sorumlu:<br/>Kontrollü Doküman ve Dağıtım Sorumlusu; teknik içerik sahibi ilgili süreç birimi/SMÇVB<br/>Kullanılan Form:<br/>CKK.FR.017 — Mevzuat, Yetki ve Doküman Değişikliği Formu"]
     B["Etkilenen süreç, form, görev ve sistemleri belirleme<br/>Sorumlu:<br/>İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Kayıt/Sistem:<br/>Etki analizi ve doküman listesi"]
     A --> B
-    C["Teknik içerik ve yetki sınırını doğrulama<br/>Sorumlu:<br/>İMİŞ ilgili süreç koordinatörü; içerik için ilgili teknik birim<br/>Kayıt/Sistem:<br/>Görüş ve mevzuat / yetki referansı"]
+    C["Teknik içerik ve yetki sınırını doğrulama<br/>Sorumlu:<br/>Kontrollü Doküman ve Dağıtım Sorumlusu; teknik içerik sahibi ilgili süreç birimi/SMÇVB<br/>Kayıt/Sistem:<br/>Görüş ve mevzuat / yetki referansı"]
     B --> C
     D["Değişiklik taslağını oluşturma<br/>Sorumlu:<br/>İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Kayıt/Sistem:<br/>Revizyon taslağı ve değişiklik izi"]
     C --> D
     E["Yetkili kontrol/onay<br/>Sorumlu:<br/>İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Kayıt/Sistem:<br/>Onay izi ve yürürlük tarihi"]
     D --> E
-    F["Kontrollü yayımlama ve etkilenenlere duyuru/eğitim<br/>Sorumlu:<br/>EBYS, Evrak ve Süre Takip Sorumlusu<br/>Kayıt/Sistem:<br/>Dağıtım / katılım kaydı"]
+    F["Kontrollü yayımlama ve etkilenenlere duyuru/eğitim<br/>Sorumlu:<br/>Kontrollü Doküman ve Dağıtım Sorumlusu<br/>Kayıt/Sistem:<br/>Dağıtım / katılım kaydı"]
     E --> F
-    G["Eski kopyayı kullanımdan çekme ve arşivleme<br/>Sorumlu:<br/>EBYS, Evrak ve Süre Takip Sorumlusu<br/>Kayıt/Sistem:<br/>Arşiv sürümü ve erişim kontrolü"]
+    G["Eski kopyayı kullanımdan çekme ve arşivleme<br/>Sorumlu:<br/>Kontrollü Doküman ve Dağıtım Sorumlusu<br/>Kayıt/Sistem:<br/>Arşiv sürümü ve erişim kontrolü"]
     F --> G
 ```
 
 ## ID-07 — Daire hizmet aracı talebi ve görev kapanışı
 
 **Atanan şube:** İdari ve Mali İşler Şefliği
-**Atanan ana birim:** Daire Aracı Görev Koordinasyonu
+**İşlevsel görev kümesi:** Daire Aracı ve İdari Destek
 **Organizasyon kaynağı:** [01_Organizasyon Yapısı](../../01_Organizasyon%20Yap%C4%B1s%C4%B1/README.md) ve [05 Organizasyon Görev Tanımları](../../05%20Organizasyon%20G%C3%B6rev%20Tan%C4%B1mlar%C4%B1/README.md)
-**Süreç sahibi:** İdari ve Mali İşler Şefliği – Daire Aracı Görev Koordinasyonu
+**Süreç sahibi:** Daire Aracı Görev ve İdari Destek Koordinatörü
 **Hesap verebilir:** İlgili yetkili yönetici
 **Girdiler:** Görev talebini amaç, tarih, güzergâh ve yolcu/yük ihtiyacıyla açma; başlangıç kaydı: CKK.FR.028 — Daire Aracı Görev ve Kapanış Kaydı.
 **Çıktılar:** Kapanmış görev emri ve rapor.
@@ -219,7 +219,7 @@ flowchart TD
     A["Görev talebini amaç, tarih, güzergâh ve yolcu/yük ihtiyacıyla açma<br/>Sorumlu:<br/>İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Kullanılan Form:<br/>CKK.FR.028 — Daire Aracı Görev ve Kapanış Kaydı"]
     B["Kurumsal görev ve öncelik uygunluğunu doğrulama<br/>Sorumlu:<br/>İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Kayıt/Sistem:<br/>Onay / ret gerekçesi"]
     A --> B
-    C["Araç ve sürücü uygunluğu/tahsisini araç havuzundan teyit etme<br/>Sorumlu:<br/>EBYS, Evrak ve Süre Takip Sorumlusu<br/>Kayıt/Sistem:<br/>Tahsis ve sürücü kaydı"]
+    C["Araç ve sürücü uygunluğu/tahsisini araç havuzundan teyit etme<br/>Sorumlu:<br/>Daire Aracı Görev ve İdari Destek Koordinatörü<br/>Kayıt/Sistem:<br/>Tahsis ve sürücü kaydı"]
     B --> C
     D["Yetkili taşıt görev emrini oluşturma/onaylatma<br/>Sorumlu:<br/>İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Kayıt/Sistem:<br/>Resmî görev emri"]
     C --> D
@@ -227,9 +227,9 @@ flowchart TD
     D --> E
     F["Olay/arıza/güzergâh değişikliğini bildirme<br/>Sorumlu:<br/>İlgili birim sorumlusu / teknik uzman / saha veya işletme görevlisi<br/>Kayıt/Sistem:<br/>EBYS / olay kaydı; gerekli bildirim"]
     E --> F
-    G["Bitiş km/yakıt, araç teslimi ve görev sonucunu kaydetme<br/>Sorumlu:<br/>EBYS, Evrak ve Süre Takip Sorumlusu<br/>Kullanılan Form:<br/>CKK.FR.028 — Daire Aracı Görev ve Kapanış Kaydı"]
+    G["Bitiş km/yakıt, araç teslimi ve görev sonucunu kaydetme<br/>Sorumlu:<br/>Daire Aracı Görev ve İdari Destek Koordinatörü<br/>Kullanılan Form:<br/>CKK.FR.028 — Daire Aracı Görev ve Kapanış Kaydı"]
     F --> G
-    H["Kayıt eksiklerini tamamlatıp dönem raporunu kapatma<br/>Sorumlu:<br/>EBYS, Evrak ve Süre Takip Sorumlusu<br/>Kayıt/Sistem:<br/>Kapanmış görev emri ve rapor"]
+    H["Kayıt eksiklerini tamamlatıp dönem raporunu kapatma<br/>Sorumlu:<br/>Daire Aracı Görev ve İdari Destek Koordinatörü<br/>Kayıt/Sistem:<br/>Kapanmış görev emri ve rapor"]
     G --> H
 ```
 **Görev ayrılığı:** Teknik ihtiyacı ve gerçekleşmeyi teknik şube; idari dosya takibini İMİŞ; ihale, harcama, komisyon ve ödeme kararlarını ilgili yetkili makamlar yürütür.
