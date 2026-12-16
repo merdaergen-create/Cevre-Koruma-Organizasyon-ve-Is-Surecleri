@@ -16,7 +16,7 @@
 ## ÇU-01 — Talep, olay ve resmi yazının kaydı/yönlendirilmesi
 
 1. EBYS, çağrı merkezi veya saha bildirimi tek ana kayıt numarasıyla kaydedilir. Konum, konu, risk, geliş zamanı, yasal/kurumsal son tarih ve ekler yazılır.
-2. İdari kayıt rolü konuyu ilk sınıflandırır; teknik karar vermez.
+2. Çevre tarafında EBYS, Evrak ve Süre Takip Sorumlusu idari kaydı ve süre takibini koordine eder; Ulaşım kendi EBYS/idari kayıt rolünü yürütür. Teknik karar ilgili iş sahibi birimdedir.
 3. Trafik düzeni, yol kapatma/daraltma, sinyalizasyon veya güzergâh etkisi varsa Ulaşımın teknik birimine; atık, hafriyat, temizlik veya çevre tesis işi ise Çevrenin ilgili süreç sahibine atanır.
 4. İki daire gerekiyorsa ana kayıt numarası iki sistemde de referanslanır. Her daire kendi iş adımını, sorumlusunu, son tarihini ve kanıtını kaydeder.
 5. Ana iş sahibi bütünleşik yanıtı koordine eder; her dairenin imza ve karar yetkisi kendi yetkili makamında kalır.
@@ -63,10 +63,10 @@ flowchart TD
 ## ÇU-04 — Satın alma, sözleşme, teknik kontrol ve kabul
 
 1. Talep sahibi daire ihtiyaç, miktar, teknik şartname ve ölçülebilir kabul kriterini hazırlar.
-2. Çevre İdari ve Mali İşler Şefliği veya Ulaşım İdari ve Mali İşler yapısı evrak ve dosya tamlığını kontrol eder; işlemi yetkili satın alma/ihale birimine aktarır.
-3. İhale/temin, sözleşme, teminat ve takvim yetkili idari/mali görevlerde yürütülür.
-4. İşin teknik kontrolü ve teknik uygunluk/kabul değerlendirmesi talep sahibi teknik şubededir. İdari takip rolü teknik kabul vermez.
-5. Mali kontrol ve ödeme yetkili mali birimdedir. Teknik kabul, sözleşme evrakı ve mali kontrol görev ayrılığı korunur.
+2. Çevre İdari ve Mali İşler Şefliğinde İhale ve Satın Alma Koordinatörü dosya tamlığını ve idari akışı takip eder; Ulaşım kendi eşdeğer pozisyonunu görevlendirir. İhale/temin işlemini yetkili satın alma birimi yürütür.
+3. İhale/temin yetkili satın alma birimince yürütülür; Çevrede Sözleşme ve Teminat Takip Sorumlusu sözleşme kayıtlarını, süre ve teminat izlemesini koordine eder. Ulaşım kendi karşılık gelen rolünü kullanır.
+4. İşin teknik kontrolü ve teknik uygunluk/kabul değerlendirmesi talep sahibi teknik şube ve görevlendirilmiş komisyonlardadır. Hakediş Dosya Koordinatörü dosya bütünlüğü ve idari teslimi izler; teknik kabul kararı vermez.
+5. Mali kontrol ve ödeme Mali Hizmetler ve yetkili harcama makamındadır. Teknik kabul, idari sözleşme takibi ve mali kontrol görev ayrılığı korunur.
 
 **Bağlantı:** Çevre P04; Ulaşım ID-01 ve ID-02.
 
@@ -74,7 +74,7 @@ flowchart TD
 
 1. Daireler ortak raporlama takvimi ve alanları belirler.
 2. Her daire kendi iş/hizmet verisini üretir, dönem ve kaynak bilgisini doğrular.
-3. Koordinasyon rolü biçim, eksik alan ve teslim tarihini kontrol eder; teknik veri sahibinin onayı olmadan içeriği değiştirmez.
+3. Çevrede Bütçe, Performans ve Faaliyet Raporlama Sorumlusu biçim, eksik alan ve teslim tarihini koordine eder; Ulaşım kendi raporlama sorumlusunu belirler. Teknik veri sahibinin onayı olmadan içerik değiştirilmez.
 4. Konsolide rapor yetkili makama sunulur; veri sözlüğü, onay ve gönderim kanıtları saklanır.
 
 **Bağlantı:** Çevre P01/P21; Ulaşım ID-03.
